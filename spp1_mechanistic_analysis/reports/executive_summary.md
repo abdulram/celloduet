@@ -9,9 +9,12 @@
 | Lower after Spp1 silencing | Unchanged |
 |---|---|
 | Lipid-associated DAM genes: Apoe -22%, Gpnmb -40%, Fabp5 -19%, Cd63, Igf1 | Core DAM / TREM2 receptor module genes |
+| ER-to-Golgi secretory transport (strongest sample-level signal, camera p 0.003) | SPP1's own receptors and intracellular partners |
 | Cholesterol synthesis (SREBP2 programme) and Ch25h (-29%, padj 0.011) | Fatty-acid synthesis, triglycerides, lipid droplets, FAO, PPAR |
 | Lysosomal proteases, V-ATPase, TFEB/CLEAR targets | Endosome maturation, recycling, retromer, autophagy, LANDO |
-| ER-to-Golgi secretory transport (strongest sample-level signal, camera p 0.003) | Interferon, inflammasome, MHC-II, proliferation |
+| | Interferon, inflammasome, MHC-II, proliferation |
+
+Besides Spp1, only seven microglia-intrinsic protein-coding genes reach FDR < 0.05 going down (Ch25h, Fabp5, Chst1, Mrc2, Lat2, Mcoln3, H4c4) and three going up (Gpr165, Pmel, Lifr, which share no pathway and are unexplained). The directional picture above is module-level evidence, not a long list of significant genes.
 
 **What this means for the amyloid phenotype.** The data are most consistent with **less APOE-rich lipid and secretory output from plaque-associated microglia**, which plausibly reduces seeding and growth of diffuse deposits while leaving established compact cores alone. They are **not** consistent with the simplest "better clearance" story: neither uptake receptors nor degradation machinery goes up, and lysosomal transcripts actually go down.
 
