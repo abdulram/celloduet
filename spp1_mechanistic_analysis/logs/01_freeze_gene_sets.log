@@ -1,0 +1,27 @@
+hypothesis
+AMY        2
+CONTAM     9
+H1         8
+H2        15
+H3        30
+H4        14
+H5        14
+H6         8
+H7         9
+H8        16
+H9        22
+STATE     20
+TF        14
+dtype: int64
+unresolved:                 module gene_symbol_mouse
+1635  ST_proliferative         Hist1h2ap
+blind_status
+blind                                                     98
+not blind (>=50% overlap with a previously tested set)    44
+partly seen (20-50% overlap)                              39
+Name: count, dtype: int64
+                       module  n_resolved
+35   H3c_lipolysis_inhibitors           2
+59           H4_TAM_receptors           3
+84  H6_IFN_signaling_feedback           3
+88            H6_IFITM_family           3

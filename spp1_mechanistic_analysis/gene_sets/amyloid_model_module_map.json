@@ -1,0 +1,55 @@
+{
+ "A_enhanced_uptake": [
+  "H4_Abeta_scavenger_receptors",
+  "H4_TAM_receptors",
+  "H4_phagocytic_cup_Arp23_WAVE",
+  "H4_Rho_GTPase_actin_signaling",
+  "H4_complement_mediated_engulfment",
+  "H1_TREM2_TYROBP_ITAM_proximal"
+ ],
+ "B_post_uptake_degradation": [
+  "H2_lysosomal_proteolysis",
+  "H2_V_ATPase_acidification",
+  "H2_early_to_late_endosome_maturation",
+  "H2_TFEB_TFE3_CLEAR_targets",
+  "H2_lysosome_membrane_structural",
+  "H2_LAP_LANDO_specific",
+  "H3f_lysosomal_lipid_processing"
+ ],
+ "C_compaction_barrier": [
+  "H4_plaque_barrier_compaction",
+  "H1_TREM2_TYROBP_ITAM_proximal",
+  "H4_TAM_receptors",
+  "H4_migration_chemotaxis_receptors",
+  "H4_focal_adhesion_structural",
+  "H4_SPP1_receptors_integrins_CD44"
+ ],
+ "D_nucleation_aggregation": [
+  "H5_inflammasome_assembly_pyroptosis",
+  "H5_inflammasome_sensors",
+  "H7_lipoprotein_secretion_APOE",
+  "H7_ECM_glycoproteins_proteoglycans",
+  "H7_CD44_hyaluronan",
+  "H7_EV_biogenesis"
+ ],
+ "E_reduced_production": [
+  "AMY_E_APP_secretases",
+  "AMY_E_APP_trafficking",
+  "H6_IFITM_family"
+ ],
+ "F_extracellular_clearance": [
+  "H7_Abeta_degrading_proteases_extracellular",
+  "H7_MMPs",
+  "H7_plasminogen_activation",
+  "H7_protease_inhibitors",
+  "H3b_cholesterol_lipoprotein_uptake"
+ ],
+ "G_substrate_preference": [
+  "H4_complement_mediated_engulfment",
+  "H4_synapse_engulfment_signals",
+  "H4_PS_bridging_ligands",
+  "H4_direct_PS_receptors",
+  "H4_myelin_debris_uptake",
+  "H4_Abeta_scavenger_receptors"
+ ]
+}

@@ -1,0 +1,4 @@
+Frozen: 2026-12-01T22:40:58.406437Z
+SHA256 (definitions + outputs): 61838e80427592d3f24ba3c789b7261ab1ad2beaac7f5066005b954ae47d4674
+Modules: 181; gene-module rows: 1978; unresolved symbols: 1
+No enrichment result had been computed when these sets were frozen. See gene_set_definitions.py docstring for the blindness disclosure.

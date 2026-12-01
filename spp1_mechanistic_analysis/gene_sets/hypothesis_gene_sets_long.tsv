@@ -1,0 +1,1979 @@
+module	hypothesis	subhypothesis	gene_symbol_mouse	ensembl_gene_id	mapping	species	evidence_class	role
+H1_iOPN_SYK_TLR2_Dectin1_complex	H1	H1-intracellular	Syk	ENSMUSG00000021457	exact	Mus musculus	A	mixed
+H1_iOPN_SYK_TLR2_Dectin1_complex	H1	H1-intracellular	Clec7a	ENSMUSG00000079293	exact	Mus musculus	A	mixed
+H1_iOPN_SYK_TLR2_Dectin1_complex	H1	H1-intracellular	Tlr2	ENSMUSG00000027995	exact	Mus musculus	A	mixed
+H1_iOPN_SYK_TLR2_Dectin1_complex	H1	H1-intracellular	Mrc1	ENSMUSG00000026712	exact	Mus musculus	A	mixed
+H1_iOPN_SYK_TLR2_Dectin1_complex	H1	H1-intracellular	Myd88	ENSMUSG00000032508	exact	Mus musculus	A	mixed
+H1_iOPN_SYK_TLR2_Dectin1_complex	H1	H1-intracellular	Card9	ENSMUSG00000026928	exact	Mus musculus	A	mixed
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Trem2	ENSMUSG00000023992	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Tyrobp	ENSMUSG00000030579	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Fcer1g	ENSMUSG00000058715	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Syk	ENSMUSG00000021457	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Lyn	ENSMUSG00000042228	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Hck	ENSMUSG00000003283	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Fyn	ENSMUSG00000019843	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Btk	ENSMUSG00000031264	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Vav1	ENSMUSG00000034116	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Vav3	ENSMUSG00000033721	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Lcp2	ENSMUSG00000002699	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Lat2	ENSMUSG00000040751	exact	Mus musculus	C	activating
+H1_TREM2_TYROBP_ITAM_proximal	H1	H1-receptor	Plcg2	ENSMUSG00000034330	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Syk	ENSMUSG00000021457	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Card9	ENSMUSG00000026928	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Bcl10	ENSMUSG00000028191	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Malt1	ENSMUSG00000032688	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Plcg2	ENSMUSG00000034330	exact	Mus musculus	C	activating
+H1_CLEC7A_SYK_CARD9	H1	H1-receptor	Prkcd	ENSMUSG00000021948	exact	Mus musculus	C	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Ptk2	ENSMUSG00000022607	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Ptk2b	ENSMUSG00000059456	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Src	ENSMUSG00000027646	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Pxn	ENSMUSG00000029528	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Bcar1	ENSMUSG00000031955	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Crk	ENSMUSG00000017776	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Crkl	ENSMUSG00000006134	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Tln1	ENSMUSG00000028465	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Vcl	ENSMUSG00000021823	exact	Mus musculus	B	activating
+H1_integrin_FAK_Src_downstream	H1	H1-extracellular	Fermt3	ENSMUSG00000024965	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3ca	ENSMUSG00000027665	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3cb	ENSMUSG00000032462	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3cd	ENSMUSG00000039936	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3cg	ENSMUSG00000020573	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3r1	ENSMUSG00000041417	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3r2	ENSMUSG00000031834	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3r5	ENSMUSG00000020901	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pik3r6	ENSMUSG00000046207	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Akt1	ENSMUSG00000001729	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Akt2	ENSMUSG00000004056	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Akt3	ENSMUSG00000019699	exact	Mus musculus	B	activating
+H1_class_I_PI3K_AKT	H1	H1-PI3K	Pdpk1	ENSMUSG00000024122	exact	Mus musculus	B	activating
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Inpp5d	ENSMUSG00000026288	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Inppl1	ENSMUSG00000032737	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Ptpn6	ENSMUSG00000004266	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Ptpn11	ENSMUSG00000043733	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Pten	ENSMUSG00000013663	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Sirpa	ENSMUSG00000037902	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Cd22	ENSMUSG00000030577	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Cd33	ENSMUSG00000004609	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Lilrb4a	ENSMUSG00000112148	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Pirb	ENSMUSG00000058818	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Cd300a	ENSMUSG00000034652	exact	Mus musculus	C	inhibitory
+H1_inhibitory_ITIM_phosphatases	H1	H1-inhibitory	Siglech	ENSMUSG00000051504	exact	Mus musculus	C	inhibitory
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Plcg2	ENSMUSG00000034330	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Itpr1	ENSMUSG00000030102	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Itpr2	ENSMUSG00000030287	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Itpr3	ENSMUSG00000042644	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Stim1	ENSMUSG00000030987	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Orai1	ENSMUSG00000049686	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Prkcb	ENSMUSG00000052889	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Prkcd	ENSMUSG00000021948	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Ppp3ca	ENSMUSG00000028161	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Ppp3cb	ENSMUSG00000021816	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Nfatc1	ENSMUSG00000033016	exact	Mus musculus	C	activating
+H1_PLCG2_calcium_NFAT	H1	H1-calcium	Nfatc2	ENSMUSG00000027544	exact	Mus musculus	C	activating
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Cd9	ENSMUSG00000030342	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Csf1	ENSMUSG00000014599	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Ccl6	ENSMUSG00000018927	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Lilrb4a	ENSMUSG00000112148	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Lgals3	ENSMUSG00000050335	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Igf1	ENSMUSG00000020053	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Cd63	ENSMUSG00000025351	exact	Mus musculus	C	target_footprint
+H1_TREM2_dependent_DAM_targets_noSpp1	H1	H1-targets	Ank	ENSMUSG00000022265	exact	Mus musculus	C	target_footprint
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Pik3c3	ENSMUSG00000033628	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Pik3r4	ENSMUSG00000032571	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Pikfyve	ENSMUSG00000025949	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Fig4	ENSMUSG00000038417	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Vac14	ENSMUSG00000010936	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Mtm1	ENSMUSG00000031337	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Mtmr2	ENSMUSG00000031918	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Mtmr3	ENSMUSG00000034354	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Mtmr4	ENSMUSG00000018401	exact	Mus musculus	D	mixed
+H2_PI3P_PI35P2_endosomal_lipid_kinases	H2	H2-phosphoinositide	Mtmr14	ENSMUSG00000030269	exact	Mus musculus	D	mixed
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Inpp5d	ENSMUSG00000026288	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Inppl1	ENSMUSG00000032737	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Pten	ENSMUSG00000013663	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Synj1	ENSMUSG00000022973	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Synj2	ENSMUSG00000023805	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Inpp4a	ENSMUSG00000026113	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Inpp4b	ENSMUSG00000037940	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Ocrl	ENSMUSG00000001173	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Inpp5e	ENSMUSG00000026925	exact	Mus musculus	C	inhibitory
+H2_PIP3_PI45P2_phosphatases	H2	H2-phosphoinositide	Inpp5k	ENSMUSG00000006127	exact	Mus musculus	C	inhibitory
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rab5a	ENSMUSG00000017831	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rab5b	ENSMUSG00000000711	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rab5c	ENSMUSG00000019173	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Eea1	ENSMUSG00000036499	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rabgef1	ENSMUSG00000025340	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rabep1	ENSMUSG00000020817	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Appl1	ENSMUSG00000040760	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Mon1a	ENSMUSG00000032583	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Mon1b	ENSMUSG00000078908	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Ccz1	ENSMUSG00000029617	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rab7	ENSMUSG00000079477	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Vps11	ENSMUSG00000032127	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Vps16	ENSMUSG00000027411	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Vps18	ENSMUSG00000034216	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Vps33a	ENSMUSG00000029434	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Vps39	ENSMUSG00000027291	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Vps41	ENSMUSG00000041236	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Rilp	ENSMUSG00000038195	exact	Mus musculus	D	structural
+H2_early_to_late_endosome_maturation	H2	H2-trafficking	Plekhm1	ENSMUSG00000034247	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab11a	ENSMUSG00000004771	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab11b	ENSMUSG00000077450	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab11fip1	ENSMUSG00000031488	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab11fip5	ENSMUSG00000051343	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab4a	ENSMUSG00000019478	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab4b	ENSMUSG00000053291	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Rab35	ENSMUSG00000029518	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Snx17	ENSMUSG00000029146	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Snx27	ENSMUSG00000028136	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Ehd1	ENSMUSG00000024772	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Ehd3	ENSMUSG00000024065	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Arf6	ENSMUSG00000044147	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Vps35l	ENSMUSG00000030982	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Vps26c	ENSMUSG00000022898	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Ccdc93	ENSMUSG00000026339	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Commd1	ENSMUSG00000051355	exact	Mus musculus	D	structural
+H2_endosomal_recycling	H2	H2-recycling	Ccdc22	ENSMUSG00000031143	exact	Mus musculus	D	structural
+H2_retromer_WASH	H2	H2-recycling	Vps35	ENSMUSG00000031696	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Vps26a	ENSMUSG00000020078	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Vps26b	ENSMUSG00000031988	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Vps29	ENSMUSG00000029462	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Snx1	ENSMUSG00000032382	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Snx2	ENSMUSG00000034484	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Snx3	ENSMUSG00000019804	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Snx5	ENSMUSG00000027423	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Snx6	ENSMUSG00000005656	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Tbc1d5	ENSMUSG00000023923	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Washc1	ENSMUSG00000024101	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Washc2	ENSMUSG00000024104	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Washc3	ENSMUSG00000020056	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Washc4	ENSMUSG00000034560	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Washc5	ENSMUSG00000022350	exact	Mus musculus	C	structural
+H2_retromer_WASH	H2	H2-recycling	Sorl1	ENSMUSG00000049313	exact	Mus musculus	C	structural
+H2_ESCRT	H2	H2-trafficking	Hgs	ENSMUSG00000025793	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Stam	ENSMUSG00000026718	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Stam2	ENSMUSG00000055371	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Tsg101	ENSMUSG00000014402	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Vps28	ENSMUSG00000115987	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Vps37a	ENSMUSG00000031600	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Mvb12a	ENSMUSG00000031813	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Vps25	ENSMUSG00000078656	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Snf8	ENSMUSG00000006058	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Vps36	ENSMUSG00000031479	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp1a	ENSMUSG00000000743	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp1b	ENSMUSG00000109901	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp2a	ENSMUSG00000033916	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp2b	ENSMUSG00000004843	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp3	ENSMUSG00000053119	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp4b	ENSMUSG00000038467	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp5	ENSMUSG00000028419	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Chmp6	ENSMUSG00000025371	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Vps4a	ENSMUSG00000031913	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Vps4b	ENSMUSG00000009907	exact	Mus musculus	D	structural
+H2_ESCRT	H2	H2-trafficking	Pdcd6ip	ENSMUSG00000032504	exact	Mus musculus	D	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1a	ENSMUSG00000052459	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1b2	ENSMUSG00000006273	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1c1	ENSMUSG00000022295	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1d	ENSMUSG00000021114	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1e1	ENSMUSG00000019210	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1f	ENSMUSG00000004285	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1g1	ENSMUSG00000039105	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v1h	ENSMUSG00000033793	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v0a1	ENSMUSG00000019302	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v0b	ENSMUSG00000033379	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v0c	ENSMUSG00000024121	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v0d1	ENSMUSG00000013160	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6v0e	ENSMUSG00000015575	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6ap1	ENSMUSG00000019087	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Atp6ap2	ENSMUSG00000031007	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Tmem199	ENSMUSG00000051232	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Ccdc115	ENSMUSG00000042111	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Clcn7	ENSMUSG00000036636	exact	Mus musculus	C	structural
+H2_V_ATPase_acidification	H2	H2-degradation	Ostm1	ENSMUSG00000038280	exact	Mus musculus	C	structural
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsb	ENSMUSG00000021939	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsd	ENSMUSG00000007891	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsl	ENSMUSG00000021477	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctss	ENSMUSG00000038642	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsz	ENSMUSG00000016256	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsh	ENSMUSG00000032359	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsa	ENSMUSG00000017760	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsc	ENSMUSG00000030560	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsk	ENSMUSG00000028111	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Ctsf	ENSMUSG00000083282	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Lgmn	ENSMUSG00000021190	exact	Mus musculus	C	effector
+H2_lysosomal_proteolysis	H2	H2-degradation	Tpp1	ENSMUSG00000030894	exact	Mus musculus	C	effector
+H2_lysosome_membrane_structural	H2	H2-degradation	Lamp1	ENSMUSG00000031447	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Lamp2	ENSMUSG00000016534	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Cd68	ENSMUSG00000018774	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Laptm5	ENSMUSG00000028581	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Laptm4a	ENSMUSG00000020585	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Scarb2	ENSMUSG00000029426	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Mcoln1	ENSMUSG00000004567	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Tmem106b	ENSMUSG00000029571	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Slc38a9	ENSMUSG00000047789	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Ctns	ENSMUSG00000005949	exact	Mus musculus	C	structural
+H2_lysosome_membrane_structural	H2	H2-degradation	Lamtor1	ENSMUSG00000030842	exact	Mus musculus	C	structural
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Ctsa	ENSMUSG00000017760	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Ctsb	ENSMUSG00000021939	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Ctsd	ENSMUSG00000007891	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Ctsf	ENSMUSG00000083282	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Gla	ENSMUSG00000031266	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Glb1	ENSMUSG00000045594	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Gns	ENSMUSG00000034707	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Hexa	ENSMUSG00000025232	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Hexb	ENSMUSG00000021665	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Gaa	ENSMUSG00000025579	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Lamp1	ENSMUSG00000031447	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Mcoln1	ENSMUSG00000004567	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Atp6v0d1	ENSMUSG00000013160	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Atp6v1h	ENSMUSG00000033793	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Atp6v0e	ENSMUSG00000015575	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Atp6ap1	ENSMUSG00000019087	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Clcn7	ENSMUSG00000036636	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Uvrag	ENSMUSG00000035354	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Sqstm1	ENSMUSG00000015837	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Vps11	ENSMUSG00000032127	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Vps18	ENSMUSG00000034216	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Npc1	ENSMUSG00000024413	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Gba1	ENSMUSG00000028048	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Psap	ENSMUSG00000004207	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Tpp1	ENSMUSG00000030894	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Neu1	ENSMUSG00000007038	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Naga	ENSMUSG00000022453	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Scarb2	ENSMUSG00000029426	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	M6pr	ENSMUSG00000007458	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_CLEAR_targets	H2	H2-TFEB	Ctns	ENSMUSG00000005949	exact	Mus musculus	C	target_footprint
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Tfeb	ENSMUSG00000023990	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Tfe3	ENSMUSG00000000134	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Mitf	ENSMUSG00000035158	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Tfec	ENSMUSG00000029553	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Flcn	ENSMUSG00000032633	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Fnip1	ENSMUSG00000035992	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Fnip2	ENSMUSG00000061175	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Rraga	ENSMUSG00000070934	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Rragc	ENSMUSG00000028646	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Lamtor1	ENSMUSG00000030842	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Lamtor2	ENSMUSG00000028062	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Lamtor3	ENSMUSG00000091512	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Lamtor4	ENSMUSG00000050552	exact	Mus musculus	D	regulator
+H2_TFEB_TFE3_regulators	H2	H2-TFEB	Lamtor5	ENSMUSG00000087260	exact	Mus musculus	D	regulator
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Ulk1	ENSMUSG00000029512	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Ulk2	ENSMUSG00000004798	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Rb1cc1	ENSMUSG00000025907	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Atg13	ENSMUSG00000027244	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Atg101	ENSMUSG00000037204	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Becn1	ENSMUSG00000035086	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Atg14	ENSMUSG00000037526	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Pik3c3	ENSMUSG00000033628	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Pik3r4	ENSMUSG00000032571	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Wipi1	ENSMUSG00000041895	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Wipi2	ENSMUSG00000029578	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Atg9a	ENSMUSG00000033124	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Atg2a	ENSMUSG00000024773	exact	Mus musculus	C	activating
+H2_canonical_autophagy_initiation	H2	H2-autophagy	Atg2b	ENSMUSG00000041341	exact	Mus musculus	C	activating
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg3	ENSMUSG00000022663	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg5	ENSMUSG00000038160	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg7	ENSMUSG00000030314	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg10	ENSMUSG00000021619	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg12	ENSMUSG00000032905	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg16l1	ENSMUSG00000026289	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Atg4b	ENSMUSG00000026280	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Map1lc3a	ENSMUSG00000027602	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Map1lc3b	ENSMUSG00000031812	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Gabarap	ENSMUSG00000018567	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Gabarapl1	ENSMUSG00000030161	exact	Mus musculus	C	structural
+H2_LC3_conjugation_core	H2	H2-autophagy	Gabarapl2	ENSMUSG00000031950	exact	Mus musculus	C	structural
+H2_LAP_LANDO_specific	H2	H2-autophagy	Rubcn	ENSMUSG00000035629	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Uvrag	ENSMUSG00000035354	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Becn1	ENSMUSG00000035086	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Cybb	ENSMUSG00000015340	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Cyba	ENSMUSG00000006519	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Ncf1	ENSMUSG00000015950	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Ncf2	ENSMUSG00000026480	exact	Mus musculus	C	activating
+H2_LAP_LANDO_specific	H2	H2-autophagy	Ncf4	ENSMUSG00000071715	exact	Mus musculus	C	activating
+H2_selective_autophagy_receptors	H2	H2-autophagy	Sqstm1	ENSMUSG00000015837	exact	Mus musculus	D	mixed
+H2_selective_autophagy_receptors	H2	H2-autophagy	Nbr1	ENSMUSG00000017119	exact	Mus musculus	D	mixed
+H2_selective_autophagy_receptors	H2	H2-autophagy	Optn	ENSMUSG00000026672	exact	Mus musculus	D	mixed
+H2_selective_autophagy_receptors	H2	H2-autophagy	Calcoco2	ENSMUSG00000006056	exact	Mus musculus	D	mixed
+H2_selective_autophagy_receptors	H2	H2-autophagy	Tax1bp1	ENSMUSG00000004535	exact	Mus musculus	D	mixed
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Hmgcs1	ENSMUSG00000093930	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Hmgcr	ENSMUSG00000021670	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Mvk	ENSMUSG00000041939	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Pmvk	ENSMUSG00000027952	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Mvd	ENSMUSG00000006517	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Idi1	ENSMUSG00000058258	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Fdps	ENSMUSG00000059743	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Fdft1	ENSMUSG00000021273	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Sqle	ENSMUSG00000022351	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Lss	ENSMUSG00000033105	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Cyp51	ENSMUSG00000001467	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Msmo1	ENSMUSG00000031604	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Nsdhl	ENSMUSG00000031349	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Hsd17b7	ENSMUSG00000026675	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Ebp	ENSMUSG00000031168	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Sc5d	ENSMUSG00000032018	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Dhcr7	ENSMUSG00000058454	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Dhcr24	ENSMUSG00000034926	exact	Mus musculus	C	target_footprint
+H3a_cholesterol_biosynthesis_enzymes	H3	H3a cholesterol synthesis	Tm7sf2	ENSMUSG00000024799	exact	Mus musculus	C	target_footprint
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Srebf2	ENSMUSG00000022463	exact	Mus musculus	C	regulator
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Scap	ENSMUSG00000032485	exact	Mus musculus	C	regulator
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Insig1	ENSMUSG00000045294	exact	Mus musculus	C	regulator
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Insig2	ENSMUSG00000003721	exact	Mus musculus	C	regulator
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Mbtps1	ENSMUSG00000031835	exact	Mus musculus	C	regulator
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Mbtps2	ENSMUSG00000046873	exact	Mus musculus	C	regulator
+H3a_SREBP2_regulatory_axis	H3	H3a cholesterol synthesis	Ldlr	ENSMUSG00000032193	exact	Mus musculus	C	regulator
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Ldlr	ENSMUSG00000032193	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Lrp1	ENSMUSG00000040249	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Vldlr	ENSMUSG00000024924	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Lrp8	ENSMUSG00000028613	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Scarb1	ENSMUSG00000037936	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Lpl	ENSMUSG00000015568	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Cd36	ENSMUSG00000002944	exact	Mus musculus	C	receptor
+H3b_cholesterol_lipoprotein_uptake	H3	H3b uptake	Msr1	ENSMUSG00000025044	exact	Mus musculus	C	receptor
+H3b_cholesterol_esterification_storage	H3	H3b storage	Soat1	ENSMUSG00000026600	exact	Mus musculus	C	enzyme
+H3b_cholesterol_esterification_storage	H3	H3b storage	Soat2	ENSMUSG00000023045	exact	Mus musculus	C	enzyme
+H3b_cholesterol_esterification_storage	H3	H3b storage	Plin2	ENSMUSG00000028494	exact	Mus musculus	C	enzyme
+H3b_cholesterol_esterification_storage	H3	H3b storage	Plin3	ENSMUSG00000024197	exact	Mus musculus	C	enzyme
+H3b_cholesteryl_ester_hydrolysis_mobilization	H3	H3b mobilization	Nceh1	ENSMUSG00000027698	exact	Mus musculus	D	enzyme
+H3b_cholesteryl_ester_hydrolysis_mobilization	H3	H3b mobilization	Lipe	ENSMUSG00000003123	exact	Mus musculus	D	enzyme
+H3b_cholesteryl_ester_hydrolysis_mobilization	H3	H3b mobilization	Lipa	ENSMUSG00000024781	exact	Mus musculus	D	enzyme
+H3b_cholesteryl_ester_hydrolysis_mobilization	H3	H3b mobilization	Ces1d	ENSMUSG00000056973	exact	Mus musculus	D	enzyme
+H3b_LXR_RXR_regulators	H3	H3b efflux	Nr1h3	ENSMUSG00000002108	exact	Mus musculus	C	regulator
+H3b_LXR_RXR_regulators	H3	H3b efflux	Nr1h2	ENSMUSG00000060601	exact	Mus musculus	C	regulator
+H3b_LXR_RXR_regulators	H3	H3b efflux	Rxra	ENSMUSG00000015846	exact	Mus musculus	C	regulator
+H3b_LXR_RXR_regulators	H3	H3b efflux	Rxrb	ENSMUSG00000039656	exact	Mus musculus	C	regulator
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Abca1	ENSMUSG00000015243	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Abcg1	ENSMUSG00000024030	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Mylip	ENSMUSG00000038175	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Apoc1	ENSMUSG00000040564	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Pltp	ENSMUSG00000017754	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Arl4c	ENSMUSG00000049866	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Lpcat3	ENSMUSG00000004270	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Srebf1	ENSMUSG00000020538	exact	Mus musculus	C	target_footprint
+H3b_LXR_target_efflux_footprint	H3	H3b efflux	Mertk	ENSMUSG00000014361	exact	Mus musculus	C	target_footprint
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Srebf1	ENSMUSG00000020538	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Acly	ENSMUSG00000020917	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Acaca	ENSMUSG00000020532	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Acacb	ENSMUSG00000042010	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Fasn	ENSMUSG00000025153	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Acss2	ENSMUSG00000027605	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Scd1	ENSMUSG00000037071	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Scd2	ENSMUSG00000025203	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Elovl5	ENSMUSG00000032349	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Elovl6	ENSMUSG00000041220	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Fads1	ENSMUSG00000010663	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Fads2	ENSMUSG00000024665	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_synthesis_SREBP1	H3	H3c FA synthesis	Me1	ENSMUSG00000032418	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_activation_ACSL	H3	H3c FA synthesis	Acsl1	ENSMUSG00000018796	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_activation_ACSL	H3	H3c FA synthesis	Acsl3	ENSMUSG00000032883	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_activation_ACSL	H3	H3c FA synthesis	Acsl4	ENSMUSG00000031278	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_activation_ACSL	H3	H3c FA synthesis	Acsl5	ENSMUSG00000024981	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_activation_ACSL	H3	H3c FA synthesis	Acsl6	ENSMUSG00000020333	exact	Mus musculus	C	enzyme
+H3c_fatty_acid_activation_ACSL	H3	H3c FA synthesis	Acsbg1	ENSMUSG00000032281	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Gpam	ENSMUSG00000024978	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Gpat3	ENSMUSG00000029314	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Gpat4	ENSMUSG00000031545	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Agpat1	ENSMUSG00000034254	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Agpat2	ENSMUSG00000026922	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Lpin1	ENSMUSG00000020593	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Lpin2	ENSMUSG00000024052	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Dgat1	ENSMUSG00000022555	exact	Mus musculus	C	enzyme
+H3c_triglyceride_synthesis	H3	H3c TG synthesis	Dgat2	ENSMUSG00000030747	exact	Mus musculus	C	enzyme
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Plin2	ENSMUSG00000028494	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Plin3	ENSMUSG00000024197	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Plin4	ENSMUSG00000002831	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Plin5	ENSMUSG00000011305	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Cidea	ENSMUSG00000024526	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Cidec	ENSMUSG00000030278	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Fitm2	ENSMUSG00000048486	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Bscl2	ENSMUSG00000071657	exact	Mus musculus	C	structural
+H3c_lipid_droplet_biogenesis_coat	H3	H3c LD storage	Hilpda	ENSMUSG00000043421	exact	Mus musculus	C	structural
+H3c_lipid_droplet_mobilization_lipolysis	H3	H3c LD mobilization	Pnpla2	ENSMUSG00000025509	exact	Mus musculus	D	enzyme
+H3c_lipid_droplet_mobilization_lipolysis	H3	H3c LD mobilization	Abhd5	ENSMUSG00000032540	exact	Mus musculus	D	enzyme
+H3c_lipid_droplet_mobilization_lipolysis	H3	H3c LD mobilization	Lipe	ENSMUSG00000003123	exact	Mus musculus	D	enzyme
+H3c_lipid_droplet_mobilization_lipolysis	H3	H3c LD mobilization	Mgll	ENSMUSG00000033174	exact	Mus musculus	D	enzyme
+H3c_lipolysis_inhibitors	H3	H3c LD mobilization	G0s2	ENSMUSG00000009633	exact	Mus musculus	D	inhibitory
+H3c_lipolysis_inhibitors	H3	H3c LD mobilization	Hilpda	ENSMUSG00000043421	exact	Mus musculus	D	inhibitory
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Chka	ENSMUSG00000024843	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Chkb	ENSMUSG00000022617	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Pcyt1a	ENSMUSG00000005615	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Pcyt1b	ENSMUSG00000035246	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Chpt1	ENSMUSG00000060002	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Cept1	ENSMUSG00000040774	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Etnk1	ENSMUSG00000030275	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Pcyt2	ENSMUSG00000025137	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Selenoi	ENSMUSG00000075703	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Ptdss1	ENSMUSG00000021518	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Ptdss2	ENSMUSG00000025495	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Pisd	ENSMUSG00000023452	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Cds1	ENSMUSG00000029330	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Cds2	ENSMUSG00000058793	exact	Mus musculus	D	enzyme
+H3d_phospholipid_synthesis_Kennedy	H3	H3d phospholipid	Cdipt	ENSMUSG00000030682	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Lpcat1	ENSMUSG00000021608	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Lpcat2	ENSMUSG00000033192	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Lpcat3	ENSMUSG00000004270	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Lpcat4	ENSMUSG00000027134	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Mboat1	ENSMUSG00000038732	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Mboat2	ENSMUSG00000020646	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Mboat7	ENSMUSG00000035596	exact	Mus musculus	D	enzyme
+H3d_phospholipid_remodeling_acyltransferases	H3	H3d phospholipid	Agpat3	ENSMUSG00000001211	exact	Mus musculus	D	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pla2g4a	ENSMUSG00000056220	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pla2g6	ENSMUSG00000042632	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pla2g15	ENSMUSG00000031903	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pla2g7	ENSMUSG00000023913	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pld1	ENSMUSG00000027695	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pld2	ENSMUSG00000020828	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pld3	ENSMUSG00000003363	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Pld4	ENSMUSG00000052160	exact	Mus musculus	C	enzyme
+H3d_phospholipases	H3	H3d phospholipid	Plaat3	ENSMUSG00000060675	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Sptlc1	ENSMUSG00000021468	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Sptlc2	ENSMUSG00000021036	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Sptssa	ENSMUSG00000044408	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Kdsr	ENSMUSG00000009905	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Cers2	ENSMUSG00000015714	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Cers4	ENSMUSG00000008206	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Cers5	ENSMUSG00000023021	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Cers6	ENSMUSG00000027035	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Degs1	ENSMUSG00000038633	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Sgms1	ENSMUSG00000040451	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Sgms2	ENSMUSG00000050931	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Cert1	ENSMUSG00000021669	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_de_novo_synthesis	H3	H3e sphingolipid	Ugcg	ENSMUSG00000028381	exact	Mus musculus	D	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Smpd1	ENSMUSG00000037049	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Smpd3	ENSMUSG00000031906	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Asah1	ENSMUSG00000031591	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Asah2	ENSMUSG00000024887	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Gba1	ENSMUSG00000028048	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Gba2	ENSMUSG00000028467	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Galc	ENSMUSG00000021003	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Neu1	ENSMUSG00000007038	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Neu3	ENSMUSG00000035239	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Hexa	ENSMUSG00000025232	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Hexb	ENSMUSG00000021665	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Glb1	ENSMUSG00000045594	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Gm2a	ENSMUSG00000000594	exact	Mus musculus	C	enzyme
+H3e_sphingolipid_catabolism	H3	H3e sphingolipid	Sgpl1	ENSMUSG00000020097	exact	Mus musculus	C	enzyme
+H3e_S1P_axis	H3	H3e sphingolipid	Sphk1	ENSMUSG00000061878	exact	Mus musculus	D	mixed
+H3e_S1P_axis	H3	H3e sphingolipid	Sphk2	ENSMUSG00000057342	exact	Mus musculus	D	mixed
+H3e_S1P_axis	H3	H3e sphingolipid	Sgpp1	ENSMUSG00000021054	exact	Mus musculus	D	mixed
+H3e_S1P_axis	H3	H3e sphingolipid	Sgpl1	ENSMUSG00000020097	exact	Mus musculus	D	mixed
+H3e_S1P_axis	H3	H3e sphingolipid	S1pr1	ENSMUSG00000045092	exact	Mus musculus	D	mixed
+H3e_S1P_axis	H3	H3e sphingolipid	S1pr2	ENSMUSG00000043895	exact	Mus musculus	D	mixed
+H3e_S1P_axis	H3	H3e sphingolipid	S1pr3	ENSMUSG00000067586	exact	Mus musculus	D	mixed
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	Ugcg	ENSMUSG00000028381	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	B4galt5	ENSMUSG00000017929	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	B4galt6	ENSMUSG00000056124	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	St3gal5	ENSMUSG00000056091	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	B4galnt1	ENSMUSG00000006731	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	St8sia1	ENSMUSG00000030283	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	St8sia5	ENSMUSG00000025425	exact	Mus musculus	D	enzyme
+H3e_ganglioside_synthesis	H3	H3e sphingolipid	B3galt4	ENSMUSG00000067370	exact	Mus musculus	D	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Lipa	ENSMUSG00000024781	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Npc1	ENSMUSG00000024413	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Npc2	ENSMUSG00000021242	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Grn	ENSMUSG00000034708	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Psap	ENSMUSG00000004207	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Smpd1	ENSMUSG00000037049	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Gba1	ENSMUSG00000028048	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Asah1	ENSMUSG00000031591	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Pla2g15	ENSMUSG00000031903	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Galc	ENSMUSG00000021003	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Hexb	ENSMUSG00000021665	exact	Mus musculus	C	enzyme
+H3f_lysosomal_lipid_processing	H3	H3f lysosomal lipid	Ctsd	ENSMUSG00000007891	exact	Mus musculus	C	enzyme
+H3f_BMP_LBPA_associated	H3	H3f lysosomal lipid	Cln5	ENSMUSG00000022125	exact	Mus musculus	D	enzyme
+H3f_BMP_LBPA_associated	H3	H3f lysosomal lipid	Pla2g15	ENSMUSG00000031903	exact	Mus musculus	D	enzyme
+H3f_BMP_LBPA_associated	H3	H3f lysosomal lipid	Grn	ENSMUSG00000034708	exact	Mus musculus	D	enzyme
+H3f_BMP_LBPA_associated	H3	H3f lysosomal lipid	Pld3	ENSMUSG00000003363	exact	Mus musculus	D	enzyme
+H3f_BMP_LBPA_associated	H3	H3f lysosomal lipid	Abhd6	ENSMUSG00000025277	exact	Mus musculus	D	enzyme
+H3f_BMP_LBPA_associated	H3	H3f lysosomal lipid	Npc2	ENSMUSG00000021242	exact	Mus musculus	D	enzyme
+H3f_lipophagy	H3	H3f lysosomal lipid	Tfeb	ENSMUSG00000023990	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Mcoln1	ENSMUSG00000004567	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Atg5	ENSMUSG00000038160	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Atg7	ENSMUSG00000030314	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Atg14	ENSMUSG00000037526	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Lamp2	ENSMUSG00000016534	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Lipa	ENSMUSG00000024781	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Rab7	ENSMUSG00000079477	exact	Mus musculus	D	mixed
+H3f_lipophagy	H3	H3f lysosomal lipid	Plin2	ENSMUSG00000028494	exact	Mus musculus	D	mixed
+H3g_mitochondrial_FAO	H3	H3g FAO	Cpt1a	ENSMUSG00000024900	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Cpt2	ENSMUSG00000028607	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Slc25a20	ENSMUSG00000032602	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Acadm	ENSMUSG00000062908	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Acadl	ENSMUSG00000026003	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Acadvl	ENSMUSG00000018574	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Acads	ENSMUSG00000029545	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Hadha	ENSMUSG00000025745	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Hadhb	ENSMUSG00000059447	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Hadh	ENSMUSG00000027984	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Echs1	ENSMUSG00000025465	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Etfa	ENSMUSG00000032314	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Etfb	ENSMUSG00000004610	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Etfdh	ENSMUSG00000027809	exact	Mus musculus	C	enzyme
+H3g_mitochondrial_FAO	H3	H3g FAO	Decr1	ENSMUSG00000028223	exact	Mus musculus	C	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Acox1	ENSMUSG00000020777	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Acox3	ENSMUSG00000029098	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Ehhadh	ENSMUSG00000022853	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Hsd17b4	ENSMUSG00000024507	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Acaa1a	ENSMUSG00000036138	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Acaa1b	ENSMUSG00000010651	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Abcd1	ENSMUSG00000031378	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Abcd3	ENSMUSG00000028127	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Crat	ENSMUSG00000026853	exact	Mus musculus	D	enzyme
+H3g_peroxisomal_FAO	H3	H3g FAO	Crot	ENSMUSG00000003623	exact	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot13	ENSMUSG00000006717	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot8	ENSMUSG00000017307	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot2	ENSMUSG00000021226	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot3	ENSMUSG00000021228	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot12	ENSMUSG00000021620	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot9	ENSMUSG00000025287	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot7	ENSMUSG00000028937	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot11	ENSMUSG00000034853	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot5	ENSMUSG00000042540	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot6	ENSMUSG00000043487	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot10	ENSMUSG00000047565	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot4	ENSMUSG00000052392	family_regex	Mus musculus	D	enzyme
+H3g_ACOT_family	H3	H3g FAO	Acot1	ENSMUSG00000072949	family_regex	Mus musculus	D	enzyme
+H3g_PPAR_regulators	H3	H3g FAO	Ppara	ENSMUSG00000022383	exact	Mus musculus	C	regulator
+H3g_PPAR_regulators	H3	H3g FAO	Ppard	ENSMUSG00000002250	exact	Mus musculus	C	regulator
+H3g_PPAR_regulators	H3	H3g FAO	Pparg	ENSMUSG00000000440	exact	Mus musculus	C	regulator
+H3g_PPAR_regulators	H3	H3g FAO	Ppargc1a	ENSMUSG00000029167	exact	Mus musculus	C	regulator
+H3g_PPAR_regulators	H3	H3g FAO	Ppargc1b	ENSMUSG00000033871	exact	Mus musculus	C	regulator
+H3g_PPAR_regulators	H3	H3g FAO	Rxra	ENSMUSG00000015846	exact	Mus musculus	C	regulator
+H3g_PPAR_target_footprint	H3	H3g FAO	Pdk4	ENSMUSG00000019577	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Angptl4	ENSMUSG00000002289	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Cpt1a	ENSMUSG00000024900	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Plin2	ENSMUSG00000028494	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Cd36	ENSMUSG00000002944	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Acadl	ENSMUSG00000026003	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Acox1	ENSMUSG00000020777	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Hmgcs2	ENSMUSG00000027875	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Slc25a20	ENSMUSG00000032602	exact	Mus musculus	C	target_footprint
+H3g_PPAR_target_footprint	H3	H3g FAO	Fabp4	ENSMUSG00000062515	exact	Mus musculus	C	target_footprint
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Acsl4	ENSMUSG00000031278	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Lpcat3	ENSMUSG00000004270	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Alox5	ENSMUSG00000025701	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Alox5ap	ENSMUSG00000060063	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Alox12	ENSMUSG00000000320	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Alox15	ENSMUSG00000018924	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Tfrc	ENSMUSG00000022797	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Ncoa4	ENSMUSG00000056234	exact	Mus musculus	C	activating
+H3h_peroxidation_ferroptosis_drivers	H3	H3h peroxidation	Ptgs2	ENSMUSG00000032487	exact	Mus musculus	C	activating
+H3h_ferroptosis_defense	H3	H3h peroxidation	Gpx4	ENSMUSG00000075706	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Slc7a11	ENSMUSG00000027737	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Slc3a2	ENSMUSG00000010095	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Aifm2	ENSMUSG00000020085	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Gch1	ENSMUSG00000037580	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Dhodh	ENSMUSG00000031730	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Fth1	ENSMUSG00000024661	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Ftl1	ENSMUSG00000050708	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Nfe2l2	ENSMUSG00000015839	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Gclc	ENSMUSG00000032350	exact	Mus musculus	C	inhibitory
+H3h_ferroptosis_defense	H3	H3h peroxidation	Gclm	ENSMUSG00000028124	exact	Mus musculus	C	inhibitory
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itgav	ENSMUSG00000027087	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itgb1	ENSMUSG00000025809	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itgb3	ENSMUSG00000020689	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itgb5	ENSMUSG00000022817	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itga4	ENSMUSG00000027009	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itga5	ENSMUSG00000000555	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itga8	ENSMUSG00000026768	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itga9	ENSMUSG00000039115	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Itgb7	ENSMUSG00000001281	exact	Mus musculus	A	receptor
+H4_SPP1_receptors_integrins_CD44	H4	H4-receptors	Cd44	ENSMUSG00000005087	exact	Mus musculus	A	receptor
+H4_focal_adhesion_structural	H4	H4-adhesion	Vcl	ENSMUSG00000021823	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Tln1	ENSMUSG00000028465	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Tln2	ENSMUSG00000052698	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Pxn	ENSMUSG00000029528	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Fermt3	ENSMUSG00000024965	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Fermt2	ENSMUSG00000037712	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Actn1	ENSMUSG00000015143	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Actn4	ENSMUSG00000054808	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Zyx	ENSMUSG00000029860	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Ilk	ENSMUSG00000030890	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Lims1	ENSMUSG00000019920	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Parva	ENSMUSG00000030770	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Parvg	ENSMUSG00000022439	exact	Mus musculus	B	structural
+H4_focal_adhesion_structural	H4	H4-adhesion	Bcar1	ENSMUSG00000031955	exact	Mus musculus	B	structural
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Rac1	ENSMUSG00000001847	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Rac2	ENSMUSG00000033220	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Rhoa	ENSMUSG00000007815	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Cdc42	ENSMUSG00000006699	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Rock1	ENSMUSG00000024290	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Rock2	ENSMUSG00000020580	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Pak1	ENSMUSG00000030774	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Pak2	ENSMUSG00000022781	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Limk1	ENSMUSG00000029674	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Cfl1	ENSMUSG00000056201	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Dock1	ENSMUSG00000058325	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Dock2	ENSMUSG00000020143	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Elmo1	ENSMUSG00000041112	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Elmo2	ENSMUSG00000017670	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Vav1	ENSMUSG00000034116	exact	Mus musculus	B	activating
+H4_Rho_GTPase_actin_signaling	H4	H4-cytoskeleton	Tiam1	ENSMUSG00000002489	exact	Mus musculus	B	activating
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Abi3	ENSMUSG00000018381	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Wasf2	ENSMUSG00000028868	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Was	ENSMUSG00000031165	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Wasl	ENSMUSG00000029684	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Nckap1l	ENSMUSG00000022488	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Cyfip1	ENSMUSG00000030447	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Abi1	ENSMUSG00000058835	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Arpc1b	ENSMUSG00000029622	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Arpc2	ENSMUSG00000006304	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Arpc3	ENSMUSG00000029465	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Arpc4	ENSMUSG00000079426	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Arpc5	ENSMUSG00000008475	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Actr2	ENSMUSG00000020152	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Actr3	ENSMUSG00000026341	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Coro1a	ENSMUSG00000030707	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Cd2ap	ENSMUSG00000061665	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Myo1e	ENSMUSG00000032220	exact	Mus musculus	C	structural
+H4_phagocytic_cup_Arp23_WAVE	H4	H4-cytoskeleton	Myo1f	ENSMUSG00000024300	exact	Mus musculus	C	structural
+H4_ERM_vimentin_CD44_linkers	H4	H4-cytoskeleton	Ezr	ENSMUSG00000052397	exact	Mus musculus	B	structural
+H4_ERM_vimentin_CD44_linkers	H4	H4-cytoskeleton	Msn	ENSMUSG00000031207	exact	Mus musculus	B	structural
+H4_ERM_vimentin_CD44_linkers	H4	H4-cytoskeleton	Rdx	ENSMUSG00000032050	exact	Mus musculus	B	structural
+H4_ERM_vimentin_CD44_linkers	H4	H4-cytoskeleton	Vim	ENSMUSG00000026728	exact	Mus musculus	B	structural
+H4_ERM_vimentin_CD44_linkers	H4	H4-cytoskeleton	Cd44	ENSMUSG00000005087	exact	Mus musculus	B	structural
+H4_PS_bridging_ligands	H4	H4-substrate	Mfge8	ENSMUSG00000030605	exact	Mus musculus	D	ligand
+H4_PS_bridging_ligands	H4	H4-substrate	Gas6	ENSMUSG00000031451	exact	Mus musculus	D	ligand
+H4_PS_bridging_ligands	H4	H4-substrate	Pros1	ENSMUSG00000022912	exact	Mus musculus	D	ligand
+H4_PS_bridging_ligands	H4	H4-substrate	C1qa	ENSMUSG00000036887	exact	Mus musculus	D	ligand
+H4_TAM_receptors	H4	H4-substrate	Axl	ENSMUSG00000002602	exact	Mus musculus	C	receptor
+H4_TAM_receptors	H4	H4-substrate	Mertk	ENSMUSG00000014361	exact	Mus musculus	C	receptor
+H4_TAM_receptors	H4	H4-substrate	Tyro3	ENSMUSG00000027298	exact	Mus musculus	C	receptor
+H4_direct_PS_receptors	H4	H4-substrate	Havcr2	ENSMUSG00000020399	exact	Mus musculus	D	receptor
+H4_direct_PS_receptors	H4	H4-substrate	Timd4	ENSMUSG00000055546	exact	Mus musculus	D	receptor
+H4_direct_PS_receptors	H4	H4-substrate	Adgrb1	ENSMUSG00000034730	exact	Mus musculus	D	receptor
+H4_direct_PS_receptors	H4	H4-substrate	Stab1	ENSMUSG00000042286	exact	Mus musculus	D	receptor
+H4_direct_PS_receptors	H4	H4-substrate	Cd300lf	ENSMUSG00000047798	exact	Mus musculus	D	receptor
+H4_direct_PS_receptors	H4	H4-substrate	Trem2	ENSMUSG00000023992	exact	Mus musculus	D	receptor
+H4_complement_mediated_engulfment	H4	H4-substrate	C1qa	ENSMUSG00000036887	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	C1qb	ENSMUSG00000036905	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	C1qc	ENSMUSG00000036896	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	C3	ENSMUSG00000024164	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	C3ar1	ENSMUSG00000040552	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	C5ar1	ENSMUSG00000049130	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	Itgam	ENSMUSG00000030786	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	Itgb2	ENSMUSG00000000290	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	Itgax	ENSMUSG00000030789	exact	Mus musculus	C	mixed
+H4_complement_mediated_engulfment	H4	H4-substrate	Cr2	ENSMUSG00000026616	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	C1qa	ENSMUSG00000036887	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	C3	ENSMUSG00000024164	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Itgam	ENSMUSG00000030786	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Cx3cr1	ENSMUSG00000052336	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	P2ry12	ENSMUSG00000036353	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Trem2	ENSMUSG00000023992	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Mertk	ENSMUSG00000014361	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Cd47	ENSMUSG00000055447	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Sirpa	ENSMUSG00000037902	exact	Mus musculus	C	mixed
+H4_synapse_engulfment_signals	H4	H4-substrate	Adgrg1	ENSMUSG00000031785	exact	Mus musculus	C	mixed
+H4_myelin_debris_uptake	H4	H4-substrate	Lrp1	ENSMUSG00000040249	exact	Mus musculus	D	receptor
+H4_myelin_debris_uptake	H4	H4-substrate	Trem2	ENSMUSG00000023992	exact	Mus musculus	D	receptor
+H4_myelin_debris_uptake	H4	H4-substrate	Msr1	ENSMUSG00000025044	exact	Mus musculus	D	receptor
+H4_myelin_debris_uptake	H4	H4-substrate	Cd36	ENSMUSG00000002944	exact	Mus musculus	D	receptor
+H4_myelin_debris_uptake	H4	H4-substrate	Lgals3	ENSMUSG00000050335	exact	Mus musculus	D	receptor
+H4_myelin_debris_uptake	H4	H4-substrate	Axl	ENSMUSG00000002602	exact	Mus musculus	D	receptor
+H4_myelin_debris_uptake	H4	H4-substrate	Apoe	ENSMUSG00000002985	exact	Mus musculus	D	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Msr1	ENSMUSG00000025044	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Cd36	ENSMUSG00000002944	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Scarb1	ENSMUSG00000037936	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Olr1	ENSMUSG00000030162	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Lrp1	ENSMUSG00000040249	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Fpr2	ENSMUSG00000052270	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Cd14	ENSMUSG00000051439	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Tlr2	ENSMUSG00000027995	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Tlr4	ENSMUSG00000039005	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Ager	ENSMUSG00000015452	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Pirb	ENSMUSG00000058818	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Fcgr1	ENSMUSG00000015947	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Fcgr2b	ENSMUSG00000026656	exact	Mus musculus	C	receptor
+H4_Abeta_scavenger_receptors	H4	H4-uptake	Fcgr3	ENSMUSG00000059498	exact	Mus musculus	C	receptor
+H4_plaque_barrier_compaction	H4	H4-plaque	Trem2	ENSMUSG00000023992	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Tyrobp	ENSMUSG00000030579	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Axl	ENSMUSG00000002602	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Mertk	ENSMUSG00000014361	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Gas6	ENSMUSG00000031451	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Apoe	ENSMUSG00000002985	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Lgals3	ENSMUSG00000050335	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Cd9	ENSMUSG00000030342	exact	Mus musculus	C	mixed
+H4_plaque_barrier_compaction	H4	H4-plaque	Cx3cr1	ENSMUSG00000052336	exact	Mus musculus	C	mixed
+H4_migration_chemotaxis_receptors	H4	H4-migration	P2ry12	ENSMUSG00000036353	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	P2ry6	ENSMUSG00000048779	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Cx3cr1	ENSMUSG00000052336	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Ccr5	ENSMUSG00000079227	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Ccr1	ENSMUSG00000025804	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Fpr1	ENSMUSG00000045551	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Fpr2	ENSMUSG00000052270	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Csf1r	ENSMUSG00000024621	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	C5ar1	ENSMUSG00000049130	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Cxcr4	ENSMUSG00000045382	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Itgb2	ENSMUSG00000000290	exact	Mus musculus	C	receptor
+H4_migration_chemotaxis_receptors	H4	H4-migration	Gpr183	ENSMUSG00000051212	exact	Mus musculus	C	receptor
+H5_iOPN_TLR_adaptor_partners	H5	H5-proximal	Myd88	ENSMUSG00000032508	exact	Mus musculus	A	mixed
+H5_iOPN_TLR_adaptor_partners	H5	H5-proximal	Irak1	ENSMUSG00000031392	exact	Mus musculus	A	mixed
+H5_iOPN_TLR_adaptor_partners	H5	H5-proximal	Traf2	ENSMUSG00000026942	exact	Mus musculus	A	mixed
+H5_iOPN_TLR_adaptor_partners	H5	H5-proximal	Traf3	ENSMUSG00000021277	exact	Mus musculus	A	mixed
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Myd88	ENSMUSG00000032508	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Tirap	ENSMUSG00000032041	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Irak1	ENSMUSG00000031392	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Irak2	ENSMUSG00000060477	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Irak4	ENSMUSG00000059883	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Traf6	ENSMUSG00000027164	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Map3k7	ENSMUSG00000028284	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Tab1	ENSMUSG00000022414	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Tab2	ENSMUSG00000015755	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Chuk	ENSMUSG00000025199	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Ikbkb	ENSMUSG00000031537	exact	Mus musculus	B	activating
+H5_MyD88_IRAK_TRAF6_TAK1_IKK	H5	H5-TLR	Ikbkg	ENSMUSG00000004221	exact	Mus musculus	B	activating
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Irak3	ENSMUSG00000020227	exact	Mus musculus	C	inhibitory
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Tollip	ENSMUSG00000025139	exact	Mus musculus	C	inhibitory
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Tnfaip3	ENSMUSG00000019850	exact	Mus musculus	C	inhibitory
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Tnip1	ENSMUSG00000020400	exact	Mus musculus	C	inhibitory
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Zc3h12a	ENSMUSG00000042677	exact	Mus musculus	C	inhibitory
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Sigirr	ENSMUSG00000025494	exact	Mus musculus	C	inhibitory
+H5_TLR_signaling_inhibitors	H5	H5-TLR	Socs1	ENSMUSG00000038037	exact	Mus musculus	C	inhibitory
+H5_TLR2_TLR4_surface	H5	H5-TLR	Tlr2	ENSMUSG00000027995	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Tlr4	ENSMUSG00000039005	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Tlr1	ENSMUSG00000044827	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Tlr6	ENSMUSG00000051498	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Cd14	ENSMUSG00000051439	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Ly96	ENSMUSG00000025779	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Ticam1	ENSMUSG00000047123	exact	Mus musculus	C	receptor
+H5_TLR2_TLR4_surface	H5	H5-TLR	Ticam2	ENSMUSG00000056130	exact	Mus musculus	C	receptor
+H5_TLR7_TLR9_endosomal	H5	H5-TLR	Tlr7	ENSMUSG00000044583	exact	Mus musculus	B	receptor
+H5_TLR7_TLR9_endosomal	H5	H5-TLR	Tlr9	ENSMUSG00000045322	exact	Mus musculus	B	receptor
+H5_TLR7_TLR9_endosomal	H5	H5-TLR	Tlr8	ENSMUSG00000040522	exact	Mus musculus	B	receptor
+H5_TLR7_TLR9_endosomal	H5	H5-TLR	Unc93b1	ENSMUSG00000036908	exact	Mus musculus	B	receptor
+H5_TLR7_TLR9_endosomal	H5	H5-TLR	Irf7	ENSMUSG00000025498	exact	Mus musculus	B	receptor
+H5_TLR7_TLR9_endosomal	H5	H5-TLR	Irf5	ENSMUSG00000029771	exact	Mus musculus	B	receptor
+H5_CD40_TRAF	H5	H5-TLR	Cd40	ENSMUSG00000017652	exact	Mus musculus	C	mixed
+H5_CD40_TRAF	H5	H5-TLR	Traf1	ENSMUSG00000026875	exact	Mus musculus	C	mixed
+H5_CD40_TRAF	H5	H5-TLR	Traf2	ENSMUSG00000026942	exact	Mus musculus	C	mixed
+H5_CD40_TRAF	H5	H5-TLR	Traf3	ENSMUSG00000021277	exact	Mus musculus	C	mixed
+H5_CD40_TRAF	H5	H5-TLR	Traf5	ENSMUSG00000026637	exact	Mus musculus	C	mixed
+H5_CD40_TRAF	H5	H5-TLR	Traf6	ENSMUSG00000027164	exact	Mus musculus	C	mixed
+H5_NFkB_transcription_factors	H5	H5-NFkB	Nfkb1	ENSMUSG00000028163	exact	Mus musculus	C	regulator
+H5_NFkB_transcription_factors	H5	H5-NFkB	Nfkb2	ENSMUSG00000025225	exact	Mus musculus	C	regulator
+H5_NFkB_transcription_factors	H5	H5-NFkB	Rela	ENSMUSG00000024927	exact	Mus musculus	C	regulator
+H5_NFkB_transcription_factors	H5	H5-NFkB	Relb	ENSMUSG00000002983	exact	Mus musculus	C	regulator
+H5_NFkB_transcription_factors	H5	H5-NFkB	Rel	ENSMUSG00000020275	exact	Mus musculus	C	regulator
+H5_NFkB_feedback_targets	H5	H5-NFkB	Nfkbia	ENSMUSG00000021025	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Nfkbib	ENSMUSG00000030595	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Nfkbiz	ENSMUSG00000035356	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Nfkbie	ENSMUSG00000023947	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Tnfaip3	ENSMUSG00000019850	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Tnip1	ENSMUSG00000020400	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Ier3	ENSMUSG00000003541	exact	Mus musculus	C	target_footprint
+H5_NFkB_feedback_targets	H5	H5-NFkB	Zc3h12a	ENSMUSG00000042677	exact	Mus musculus	C	target_footprint
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Mapk14	ENSMUSG00000053436	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Mapk8	ENSMUSG00000021936	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Mapk9	ENSMUSG00000020366	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Mapk1	ENSMUSG00000063358	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Mapk3	ENSMUSG00000063065	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Map2k3	ENSMUSG00000018932	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Map2k6	ENSMUSG00000020623	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Map2k4	ENSMUSG00000033352	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Map2k7	ENSMUSG00000002948	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Map2k1	ENSMUSG00000004936	exact	Mus musculus	B	activating
+H5_MAPK_p38_JNK_ERK	H5	H5-MAPK	Map2k2	ENSMUSG00000035027	exact	Mus musculus	B	activating
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp1	ENSMUSG00000024190	exact	Mus musculus	C	inhibitory
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp2	ENSMUSG00000027368	exact	Mus musculus	C	inhibitory
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp4	ENSMUSG00000031530	exact	Mus musculus	C	inhibitory
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp5	ENSMUSG00000034765	exact	Mus musculus	C	inhibitory
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp6	ENSMUSG00000019960	exact	Mus musculus	C	inhibitory
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp10	ENSMUSG00000039384	exact	Mus musculus	C	inhibitory
+H5_MAPK_phosphatase_feedback	H5	H5-MAPK	Dusp16	ENSMUSG00000030203	exact	Mus musculus	C	inhibitory
+H5_inflammasome_sensors	H5	H5-inflammasome	Nlrp3	ENSMUSG00000032691	exact	Mus musculus	C	receptor
+H5_inflammasome_sensors	H5	H5-inflammasome	Nlrc4	ENSMUSG00000039193	exact	Mus musculus	C	receptor
+H5_inflammasome_sensors	H5	H5-inflammasome	Aim2	ENSMUSG00000037860	exact	Mus musculus	C	receptor
+H5_inflammasome_sensors	H5	H5-inflammasome	Nlrp1b	ENSMUSG00000070390	exact	Mus musculus	C	receptor
+H5_inflammasome_sensors	H5	H5-inflammasome	Naip5	ENSMUSG00000071203	exact	Mus musculus	C	receptor
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	Pycard	ENSMUSG00000030793	exact	Mus musculus	C	effector
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	Casp1	ENSMUSG00000025888	exact	Mus musculus	C	effector
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	Casp4	ENSMUSG00000033538	exact	Mus musculus	C	effector
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	Nek7	ENSMUSG00000026393	exact	Mus musculus	C	effector
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	Gsdmd	ENSMUSG00000022575	exact	Mus musculus	C	effector
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	P2rx7	ENSMUSG00000029468	exact	Mus musculus	C	effector
+H5_inflammasome_assembly_pyroptosis	H5	H5-inflammasome	Txnip	ENSMUSG00000038393	exact	Mus musculus	C	effector
+H5_proinflammatory_cytokines	H5	H5-cytokines	Tnf	ENSMUSG00000024401	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Il1a	ENSMUSG00000027399	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Il1b	ENSMUSG00000027398	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Il6	ENSMUSG00000025746	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Il12b	ENSMUSG00000004296	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Il23a	ENSMUSG00000025383	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Il18	ENSMUSG00000039217	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Ccl2	ENSMUSG00000035385	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Ccl3	ENSMUSG00000000982	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Ccl4	ENSMUSG00000018930	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Cxcl2	ENSMUSG00000058427	exact	Mus musculus	C	ligand
+H5_proinflammatory_cytokines	H5	H5-cytokines	Cxcl10	ENSMUSG00000034855	exact	Mus musculus	C	ligand
+H5_antiinflammatory_cytokines	H5	H5-cytokines	Il10	ENSMUSG00000016529	exact	Mus musculus	C	inhibitory
+H5_antiinflammatory_cytokines	H5	H5-cytokines	Il1rn	ENSMUSG00000026981	exact	Mus musculus	C	inhibitory
+H5_antiinflammatory_cytokines	H5	H5-cytokines	Tgfb1	ENSMUSG00000002603	exact	Mus musculus	C	inhibitory
+H5_antiinflammatory_cytokines	H5	H5-cytokines	Il27	ENSMUSG00000044701	exact	Mus musculus	C	inhibitory
+H5_antiinflammatory_cytokines	H5	H5-cytokines	Ebi3	ENSMUSG00000003206	exact	Mus musculus	C	inhibitory
+H5_antiinflammatory_cytokines	H5	H5-cytokines	Socs3	ENSMUSG00000053113	exact	Mus musculus	C	inhibitory
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Traf3	ENSMUSG00000021277	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Tbk1	ENSMUSG00000020115	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Ikbke	ENSMUSG00000042349	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Irf3	ENSMUSG00000003184	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Irf7	ENSMUSG00000025498	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Mavs	ENSMUSG00000037523	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Rigi	ENSMUSG00000040296	exact	Mus musculus	B	activating
+H6_TRAF3_TBK1_IRF3_IRF7_axis	H6	H6-IFN induction	Ifih1	ENSMUSG00000026896	exact	Mus musculus	B	activating
+H6_cGAS_STING	H6	H6-IFN induction	Cgas	ENSMUSG00000032344	exact	Mus musculus	C	mixed
+H6_cGAS_STING	H6	H6-IFN induction	Sting1	ENSMUSG00000024349	exact	Mus musculus	C	mixed
+H6_cGAS_STING	H6	H6-IFN induction	Tbk1	ENSMUSG00000020115	exact	Mus musculus	C	mixed
+H6_cGAS_STING	H6	H6-IFN induction	Irf3	ENSMUSG00000003184	exact	Mus musculus	C	mixed
+H6_cGAS_STING	H6	H6-IFN induction	Trex1	ENSMUSG00000049734	exact	Mus musculus	C	mixed
+H6_cGAS_STING	H6	H6-IFN induction	Enpp1	ENSMUSG00000037370	exact	Mus musculus	C	mixed
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Ifnar1	ENSMUSG00000022967	exact	Mus musculus	C	activating
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Ifnar2	ENSMUSG00000022971	exact	Mus musculus	C	activating
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Jak1	ENSMUSG00000028530	exact	Mus musculus	C	activating
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Tyk2	ENSMUSG00000032175	exact	Mus musculus	C	activating
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Stat1	ENSMUSG00000026104	exact	Mus musculus	C	activating
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Stat2	ENSMUSG00000040033	exact	Mus musculus	C	activating
+H6_IFNAR_JAK_STAT_components	H6	H6-IFN signaling	Irf9	ENSMUSG00000002325	exact	Mus musculus	C	activating
+H6_IFN_signaling_feedback	H6	H6-IFN signaling	Usp18	ENSMUSG00000030107	exact	Mus musculus	C	inhibitory
+H6_IFN_signaling_feedback	H6	H6-IFN signaling	Socs1	ENSMUSG00000038037	exact	Mus musculus	C	inhibitory
+H6_IFN_signaling_feedback	H6	H6-IFN signaling	Isg15	ENSMUSG00000035692	exact	Mus musculus	C	inhibitory
+H6_ISG_footprint	H6	H6-IFN response	Isg15	ENSMUSG00000035692	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifit1	ENSMUSG00000034459	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifit2	ENSMUSG00000045932	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifit3	ENSMUSG00000074896	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifit3b	ENSMUSG00000062488	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifitm3	ENSMUSG00000025492	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Mx1	ENSMUSG00000000386	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Mx2	ENSMUSG00000023341	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Oas1a	ENSMUSG00000052776	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Oas1g	ENSMUSG00000066861	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Oas2	ENSMUSG00000032690	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Oas3	ENSMUSG00000032661	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Oasl1	ENSMUSG00000041827	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Oasl2	ENSMUSG00000029561	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Rsad2	ENSMUSG00000020641	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Irf7	ENSMUSG00000025498	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Usp18	ENSMUSG00000030107	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Bst2	ENSMUSG00000046718	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifi27l2a	ENSMUSG00000079017	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Rtp4	ENSMUSG00000033355	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifi44	ENSMUSG00000028037	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Zbp1	ENSMUSG00000027514	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Cxcl10	ENSMUSG00000034855	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Isg20	ENSMUSG00000039236	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Xaf1	ENSMUSG00000040483	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Herc6	ENSMUSG00000029798	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Parp14	ENSMUSG00000034422	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Stat1	ENSMUSG00000026104	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Ifi204	ENSMUSG00000073489	exact	Mus musculus	C	target_footprint
+H6_ISG_footprint	H6	H6-IFN response	Slfn5	ENSMUSG00000054404	exact	Mus musculus	C	target_footprint
+H6_oxysterol_enzymes	H6	H6-oxysterol	Ch25h	ENSMUSG00000050370	exact	Mus musculus	B	enzyme
+H6_oxysterol_enzymes	H6	H6-oxysterol	Cyp27a1	ENSMUSG00000026170	exact	Mus musculus	B	enzyme
+H6_oxysterol_enzymes	H6	H6-oxysterol	Cyp7b1	ENSMUSG00000039519	exact	Mus musculus	B	enzyme
+H6_oxysterol_enzymes	H6	H6-oxysterol	Hsd3b7	ENSMUSG00000042289	exact	Mus musculus	B	enzyme
+H6_oxysterol_enzymes	H6	H6-oxysterol	Cyp46a1	ENSMUSG00000021259	exact	Mus musculus	B	enzyme
+H6_oxysterol_enzymes	H6	H6-oxysterol	Cyp39a1	ENSMUSG00000023963	exact	Mus musculus	B	enzyme
+H6_oxysterol_sensing_effectors	H6	H6-oxysterol	Gpr183	ENSMUSG00000051212	exact	Mus musculus	D	mixed
+H6_oxysterol_sensing_effectors	H6	H6-oxysterol	Insig1	ENSMUSG00000045294	exact	Mus musculus	D	mixed
+H6_oxysterol_sensing_effectors	H6	H6-oxysterol	Insig2	ENSMUSG00000003721	exact	Mus musculus	D	mixed
+H6_oxysterol_sensing_effectors	H6	H6-oxysterol	Nr1h3	ENSMUSG00000002108	exact	Mus musculus	D	mixed
+H6_oxysterol_sensing_effectors	H6	H6-oxysterol	Nr1h2	ENSMUSG00000060601	exact	Mus musculus	D	mixed
+H6_oxysterol_sensing_effectors	H6	H6-oxysterol	Osbp	ENSMUSG00000024687	exact	Mus musculus	D	mixed
+H6_IFITM_family	H6	H6-amyloid production	Ifitm1	ENSMUSG00000025491	exact	Mus musculus	C	effector
+H6_IFITM_family	H6	H6-amyloid production	Ifitm2	ENSMUSG00000060591	exact	Mus musculus	C	effector
+H6_IFITM_family	H6	H6-amyloid production	Ifitm3	ENSMUSG00000025492	exact	Mus musculus	C	effector
+H7_CD44_hyaluronan	H7	H7-ECM	Cd44	ENSMUSG00000005087	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Has1	ENSMUSG00000003665	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Has2	ENSMUSG00000022367	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Has3	ENSMUSG00000031910	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Hyal1	ENSMUSG00000010051	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Hyal2	ENSMUSG00000010047	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Cemip2	ENSMUSG00000024754	alias:Tmem2->Cemip2	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Cemip	ENSMUSG00000052353	exact	Mus musculus	A	mixed
+H7_CD44_hyaluronan	H7	H7-ECM	Hmmr	ENSMUSG00000020330	exact	Mus musculus	A	mixed
+H7_MMPs	H7	H7-proteolysis	Mmp2	ENSMUSG00000031740	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp3	ENSMUSG00000043613	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp9	ENSMUSG00000017737	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp12	ENSMUSG00000049723	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp13	ENSMUSG00000050578	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp14	ENSMUSG00000000957	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp19	ENSMUSG00000025355	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp25	ENSMUSG00000023903	exact	Mus musculus	B	enzyme
+H7_MMPs	H7	H7-proteolysis	Mmp8	ENSMUSG00000005800	exact	Mus musculus	B	enzyme
+H7_protease_inhibitors	H7	H7-proteolysis	Timp1	ENSMUSG00000001131	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Timp2	ENSMUSG00000017466	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Timp3	ENSMUSG00000020044	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Serpine1	ENSMUSG00000037411	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Serpine2	ENSMUSG00000026249	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Cst3	ENSMUSG00000027447	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Cst7	ENSMUSG00000068129	exact	Mus musculus	C	inhibitory
+H7_protease_inhibitors	H7	H7-proteolysis	Stfa2l1	ENSMUSG00000059657	exact	Mus musculus	C	inhibitory
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Mme	ENSMUSG00000027820	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Ide	ENSMUSG00000056999	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Ece1	ENSMUSG00000057530	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Ece2	ENSMUSG00000022842	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Mmp2	ENSMUSG00000031740	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Mmp9	ENSMUSG00000017737	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Mmp14	ENSMUSG00000000957	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Ace	ENSMUSG00000020681	exact	Mus musculus	C	enzyme
+H7_Abeta_degrading_proteases_extracellular	H7	H7-proteolysis	Prep	ENSMUSG00000019849	exact	Mus musculus	C	enzyme
+H7_plasminogen_activation	H7	H7-proteolysis	Plat	ENSMUSG00000031538	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	Plau	ENSMUSG00000021822	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	Plaur	ENSMUSG00000046223	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	Serpine1	ENSMUSG00000037411	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	Serpine2	ENSMUSG00000026249	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	Anxa2	ENSMUSG00000032231	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	S100a10	ENSMUSG00000041959	exact	Mus musculus	C	mixed
+H7_plasminogen_activation	H7	H7-proteolysis	Lrp1	ENSMUSG00000040249	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Apoe	ENSMUSG00000002985	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Apoc1	ENSMUSG00000040564	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Abca1	ENSMUSG00000015243	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Abcg1	ENSMUSG00000024030	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Clu	ENSMUSG00000022037	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Pltp	ENSMUSG00000017754	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Lpl	ENSMUSG00000015568	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Lrp1	ENSMUSG00000040249	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Ldlr	ENSMUSG00000032193	exact	Mus musculus	C	mixed
+H7_lipoprotein_secretion_APOE	H7	H7-lipoprotein	Sorl1	ENSMUSG00000049313	exact	Mus musculus	C	mixed
+H7_EV_biogenesis	H7	H7-EV	Smpd3	ENSMUSG00000031906	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Rab27a	ENSMUSG00000032202	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Rab27b	ENSMUSG00000024511	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Pdcd6ip	ENSMUSG00000032504	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Tsg101	ENSMUSG00000014402	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Sdc1	ENSMUSG00000020592	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Sdc4	ENSMUSG00000017009	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Sdcbp	ENSMUSG00000028249	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Cd63	ENSMUSG00000025351	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Cd9	ENSMUSG00000030342	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Cd81	ENSMUSG00000037706	exact	Mus musculus	D	structural
+H7_EV_biogenesis	H7	H7-EV	Rab35	ENSMUSG00000029518	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Fn1	ENSMUSG00000026193	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Tnc	ENSMUSG00000028364	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Vcan	ENSMUSG00000021614	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Bgn	ENSMUSG00000031375	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Sparc	ENSMUSG00000018593	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Thbs1	ENSMUSG00000040152	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Lgals3bp	ENSMUSG00000033880	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Hspg2	ENSMUSG00000028763	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Agrn	ENSMUSG00000041936	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Lama5	ENSMUSG00000015647	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Col4a1	ENSMUSG00000031502	exact	Mus musculus	D	structural
+H7_ECM_glycoproteins_proteoglycans	H7	H7-ECM	Col4a2	ENSMUSG00000031503	exact	Mus musculus	D	structural
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Adam10	ENSMUSG00000054693	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Adam17	ENSMUSG00000052593	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Adam9	ENSMUSG00000031555	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Timp3	ENSMUSG00000020044	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Tspan5	ENSMUSG00000028152	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Tspan14	ENSMUSG00000037824	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Tspan15	ENSMUSG00000037031	exact	Mus musculus	C	enzyme
+H7_alpha_secretase_shedding	H7	H7-proteolysis	Tspan33	ENSMUSG00000001763	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Slc2a1	ENSMUSG00000028645	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Slc2a3	ENSMUSG00000003153	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Hk1	ENSMUSG00000037012	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Hk2	ENSMUSG00000000628	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Gpi1	ENSMUSG00000036427	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pfkl	ENSMUSG00000020277	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pfkp	ENSMUSG00000021196	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pfkm	ENSMUSG00000033065	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Aldoa	ENSMUSG00000030695	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Tpi1	ENSMUSG00000023456	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Gapdh	ENSMUSG00000057666	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pgk1	ENSMUSG00000062070	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pgam1	ENSMUSG00000011752	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Eno1	ENSMUSG00000063524	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pkm	ENSMUSG00000032294	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Ldha	ENSMUSG00000063229	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Slc16a3	ENSMUSG00000025161	exact	Mus musculus	C	enzyme
+H8_glycolysis	H8	H8-glycolysis	Pfkfb3	ENSMUSG00000026773	exact	Mus musculus	C	enzyme
+H8_PDH_regulation	H8	H8-TCA	Pdha1	ENSMUSG00000031299	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Pdhb	ENSMUSG00000021748	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Dlat	ENSMUSG00000000168	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Pdp1	ENSMUSG00000049225	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Pdk1	ENSMUSG00000006494	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Pdk2	ENSMUSG00000038967	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Pdk3	ENSMUSG00000035232	exact	Mus musculus	C	mixed
+H8_PDH_regulation	H8	H8-TCA	Pdk4	ENSMUSG00000019577	exact	Mus musculus	C	mixed
+H8_TCA_cycle	H8	H8-TCA	Cs	ENSMUSG00000005683	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Aco2	ENSMUSG00000022477	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Idh2	ENSMUSG00000030541	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Idh3a	ENSMUSG00000032279	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Idh3b	ENSMUSG00000027406	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Ogdh	ENSMUSG00000020456	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Dlst	ENSMUSG00000004789	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Sucla2	ENSMUSG00000022110	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Suclg1	ENSMUSG00000052738	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Sdha	ENSMUSG00000021577	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Sdhb	ENSMUSG00000009863	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Sdhc	ENSMUSG00000058076	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Sdhd	ENSMUSG00000000171	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Fh1	ENSMUSG00000026526	exact	Mus musculus	C	enzyme
+H8_TCA_cycle	H8	H8-TCA	Mdh2	ENSMUSG00000019179	exact	Mus musculus	C	enzyme
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa9	ENSMUSG00000000399	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa11	ENSMUSG00000002379	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb2	ENSMUSG00000002416	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs3	ENSMUSG00000005510	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs2	ENSMUSG00000013593	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa2	ENSMUSG00000014294	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa1	ENSMUSG00000016427	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa12	ENSMUSG00000020022	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs7	ENSMUSG00000020153	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs6	ENSMUSG00000021606	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs4	ENSMUSG00000021764	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb9	ENSMUSG00000022354	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa6	ENSMUSG00000022450	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb4	ENSMUSG00000022820	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa5	ENSMUSG00000023089	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufv3	ENSMUSG00000024038	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufv2	ENSMUSG00000024099	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb8	ENSMUSG00000025204	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs1	ENSMUSG00000025968	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb3	ENSMUSG00000026032	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa10	ENSMUSG00000026260	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa8	ENSMUSG00000026895	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb5	ENSMUSG00000027673	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs5	ENSMUSG00000028648	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa4	ENSMUSG00000029632	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufc2	ENSMUSG00000030647	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb11	ENSMUSG00000031059	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb7	ENSMUSG00000033938	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa3	ENSMUSG00000035674	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa13	ENSMUSG00000036199	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufc1	ENSMUSG00000037152	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufv1	ENSMUSG00000037916	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb10	ENSMUSG00000040048	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufa7	ENSMUSG00000041881	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufs8	ENSMUSG00000059734	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb6	ENSMUSG00000071014	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_I	H8	H8-OXPHOS	Ndufb1	ENSMUSG00000113902	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcrc1	ENSMUSG00000025651	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcrc2	ENSMUSG00000030884	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcrfs1	ENSMUSG00000038462	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcrb	ENSMUSG00000021520	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcrq	ENSMUSG00000044894	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcrh	ENSMUSG00000063882	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcr10	ENSMUSG00000059534	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Uqcr11	ENSMUSG00000020163	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cyc1	ENSMUSG00000022551	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox4i1	ENSMUSG00000031818	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox5a	ENSMUSG00000000088	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox5b	ENSMUSG00000061518	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox6a1	ENSMUSG00000041697	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox6b1	ENSMUSG00000036751	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox6c	ENSMUSG00000014313	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox7a2	ENSMUSG00000032330	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox7b	ENSMUSG00000031231	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox7c	ENSMUSG00000017778	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_III_IV	H8	H8-OXPHOS	Cox8a	ENSMUSG00000035885	exact	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5pb	ENSMUSG00000000563	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5f1d	ENSMUSG00000003072	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mc1	ENSMUSG00000006057	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5f1e	ENSMUSG00000016252	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mc3	ENSMUSG00000018770	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mj	ENSMUSG00000021290	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5pf	ENSMUSG00000022890	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5po	ENSMUSG00000022956	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5f1b	ENSMUSG00000025393	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5f1a	ENSMUSG00000025428	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5f1c	ENSMUSG00000025781	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5pd	ENSMUSG00000034566	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mf	ENSMUSG00000038690	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mg	ENSMUSG00000038717	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5me	ENSMUSG00000050856	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5if1	ENSMUSG00000054428	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mc2	ENSMUSG00000062683	family_regex	Mus musculus	C	structural
+H8_OXPHOS_complex_V	H8	H8-OXPHOS	Atp5mk	ENSMUSG00000071528	family_regex	Mus musculus	C	structural
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Hif1a	ENSMUSG00000021109	exact	Mus musculus	C	regulator
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Arnt	ENSMUSG00000015522	exact	Mus musculus	C	regulator
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Egln1	ENSMUSG00000031987	exact	Mus musculus	C	regulator
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Egln2	ENSMUSG00000058709	exact	Mus musculus	C	regulator
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Egln3	ENSMUSG00000035105	exact	Mus musculus	C	regulator
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Vhl	ENSMUSG00000033933	exact	Mus musculus	C	regulator
+H8_HIF1A_regulatory_axis	H8	H8-HIF	Hif1an	ENSMUSG00000036450	exact	Mus musculus	C	regulator
+H8_HIF1_target_footprint	H8	H8-HIF	Slc2a1	ENSMUSG00000028645	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Pgk1	ENSMUSG00000062070	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Ldha	ENSMUSG00000063229	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Pdk1	ENSMUSG00000006494	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Bnip3	ENSMUSG00000078566	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Vegfa	ENSMUSG00000023951	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Egln3	ENSMUSG00000035105	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Adm	ENSMUSG00000030790	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Ankrd37	ENSMUSG00000050914	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	P4ha1	ENSMUSG00000019916	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	P4ha2	ENSMUSG00000018906	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Ero1a	ENSMUSG00000021831	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Ndrg1	ENSMUSG00000005125	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Mxi1	ENSMUSG00000025025	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Hk2	ENSMUSG00000000628	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Pfkfb3	ENSMUSG00000026773	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Ddit4	ENSMUSG00000020108	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Kdm3a	ENSMUSG00000053470	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Higd1a	ENSMUSG00000038412	exact	Mus musculus	C	target_footprint
+H8_HIF1_target_footprint	H8	H8-HIF	Bhlhe40	ENSMUSG00000030103	exact	Mus musculus	C	target_footprint
+H8_EPAS1_HIF2A_axis	H8	H8-HIF	Epas1	ENSMUSG00000024140	exact	Mus musculus	D	regulator
+H8_EPAS1_HIF2A_axis	H8	H8-HIF	Arnt	ENSMUSG00000015522	exact	Mus musculus	D	regulator
+H8_EPAS1_HIF2A_axis	H8	H8-HIF	Egln1	ENSMUSG00000031987	exact	Mus musculus	D	regulator
+H8_EPAS1_HIF2A_axis	H8	H8-HIF	Egln3	ENSMUSG00000035105	exact	Mus musculus	D	regulator
+H8_EPAS1_HIF2A_axis	H8	H8-HIF	Vhl	ENSMUSG00000033933	exact	Mus musculus	D	regulator
+H8_EPAS1_HIF2A_axis	H8	H8-HIF	Arg1	ENSMUSG00000019987	exact	Mus musculus	D	regulator
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Prkaa1	ENSMUSG00000050697	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Prkaa2	ENSMUSG00000028518	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Prkab1	ENSMUSG00000029513	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Prkag1	ENSMUSG00000067713	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Stk11	ENSMUSG00000003068	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Mtor	ENSMUSG00000028991	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Rptor	ENSMUSG00000025583	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Rictor	ENSMUSG00000050310	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Mlst8	ENSMUSG00000024142	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Tsc1	ENSMUSG00000026812	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Tsc2	ENSMUSG00000002496	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Rheb	ENSMUSG00000028945	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Akt1s1	ENSMUSG00000011096	exact	Mus musculus	C	mixed
+H8_AMPK_mTOR_components	H8	H8-AMPK/mTOR	Ddit4	ENSMUSG00000020108	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Pink1	ENSMUSG00000028756	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Prkn	ENSMUSG00000023826	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Bnip3	ENSMUSG00000078566	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Bnip3l	ENSMUSG00000022051	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Fundc1	ENSMUSG00000025040	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Phb2	ENSMUSG00000004264	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Optn	ENSMUSG00000026672	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Calcoco2	ENSMUSG00000006056	exact	Mus musculus	C	mixed
+H8_mitophagy	H8	H8-mitophagy	Fkbp8	ENSMUSG00000019428	exact	Mus musculus	C	mixed
+H8_mitochondrial_biogenesis	H8	H8-mito	Ppargc1a	ENSMUSG00000029167	exact	Mus musculus	C	regulator
+H8_mitochondrial_biogenesis	H8	H8-mito	Ppargc1b	ENSMUSG00000033871	exact	Mus musculus	C	regulator
+H8_mitochondrial_biogenesis	H8	H8-mito	Nrf1	ENSMUSG00000058440	exact	Mus musculus	C	regulator
+H8_mitochondrial_biogenesis	H8	H8-mito	Tfam	ENSMUSG00000003923	exact	Mus musculus	C	regulator
+H8_mitochondrial_biogenesis	H8	H8-mito	Esrra	ENSMUSG00000024955	exact	Mus musculus	C	regulator
+H8_mitochondrial_biogenesis	H8	H8-mito	Polg	ENSMUSG00000039176	exact	Mus musculus	C	regulator
+H8_mitochondrial_biogenesis	H8	H8-mito	Tfb2m	ENSMUSG00000026492	exact	Mus musculus	C	regulator
+H8_NOX2_ROS	H8	H8-ROS	Cybb	ENSMUSG00000015340	exact	Mus musculus	C	enzyme
+H8_NOX2_ROS	H8	H8-ROS	Cyba	ENSMUSG00000006519	exact	Mus musculus	C	enzyme
+H8_NOX2_ROS	H8	H8-ROS	Ncf1	ENSMUSG00000015950	exact	Mus musculus	C	enzyme
+H8_NOX2_ROS	H8	H8-ROS	Ncf2	ENSMUSG00000026480	exact	Mus musculus	C	enzyme
+H8_NOX2_ROS	H8	H8-ROS	Ncf4	ENSMUSG00000071715	exact	Mus musculus	C	enzyme
+H8_NOX2_ROS	H8	H8-ROS	Rac2	ENSMUSG00000033220	exact	Mus musculus	C	enzyme
+H8_NRF2_target_footprint	H8	H8-NRF2	Hmox1	ENSMUSG00000005413	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Nqo1	ENSMUSG00000003849	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Gclc	ENSMUSG00000032350	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Gclm	ENSMUSG00000028124	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Txnrd1	ENSMUSG00000020250	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Srxn1	ENSMUSG00000032802	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Slc7a11	ENSMUSG00000027737	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Gsr	ENSMUSG00000031584	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	G6pdx	ENSMUSG00000031400	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Pgd	ENSMUSG00000028961	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Me1	ENSMUSG00000032418	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Prdx1	ENSMUSG00000028691	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Sqstm1	ENSMUSG00000015837	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Osgin1	ENSMUSG00000074063	exact	Mus musculus	C	target_footprint
+H8_NRF2_target_footprint	H8	H8-NRF2	Abcc1	ENSMUSG00000023088	exact	Mus musculus	C	target_footprint
+H8_NRF2_regulators	H8	H8-NRF2	Nfe2l2	ENSMUSG00000015839	exact	Mus musculus	C	regulator
+H8_NRF2_regulators	H8	H8-NRF2	Keap1	ENSMUSG00000003308	exact	Mus musculus	C	regulator
+H8_NRF2_regulators	H8	H8-NRF2	Bach1	ENSMUSG00000025612	exact	Mus musculus	C	regulator
+H8_NRF2_regulators	H8	H8-NRF2	Mafg	ENSMUSG00000051510	exact	Mus musculus	C	regulator
+H8_NRF2_regulators	H8	H8-NRF2	Mafk	ENSMUSG00000018143	exact	Mus musculus	C	regulator
+H8_antioxidant_enzymes	H8	H8-ROS	Sod1	ENSMUSG00000022982	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Sod2	ENSMUSG00000006818	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Cat	ENSMUSG00000027187	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Gpx1	ENSMUSG00000063856	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Gpx4	ENSMUSG00000075706	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Prdx1	ENSMUSG00000028691	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Prdx2	ENSMUSG00000005161	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Prdx3	ENSMUSG00000024997	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Prdx4	ENSMUSG00000025289	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Prdx5	ENSMUSG00000024953	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Prdx6	ENSMUSG00000026701	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Txn1	ENSMUSG00000028367	exact	Mus musculus	C	enzyme
+H8_antioxidant_enzymes	H8	H8-ROS	Txn2	ENSMUSG00000005354	exact	Mus musculus	C	enzyme
+H9_BCL6_corepressor	H9	H9-BCL6	Bcl6	ENSMUSG00000022508	exact	Mus musculus	D	regulator
+H9_BCL6_corepressor	H9	H9-BCL6	Bcor	ENSMUSG00000040363	exact	Mus musculus	D	regulator
+H9_BCL6_corepressor	H9	H9-BCL6	Ncor1	ENSMUSG00000018501	exact	Mus musculus	D	regulator
+H9_BCL6_corepressor	H9	H9-BCL6	Ncor2	ENSMUSG00000029478	exact	Mus musculus	D	regulator
+H9_BCL6_corepressor	H9	H9-BCL6	Prdm1	ENSMUSG00000038151	exact	Mus musculus	D	regulator
+H9_p53_regulators	H9	H9-p53	Trp53	ENSMUSG00000059552	exact	Mus musculus	D	regulator
+H9_p53_regulators	H9	H9-p53	Mdm2	ENSMUSG00000020184	exact	Mus musculus	D	regulator
+H9_p53_regulators	H9	H9-p53	Mdm4	ENSMUSG00000054387	exact	Mus musculus	D	regulator
+H9_p53_regulators	H9	H9-p53	Usp7	ENSMUSG00000022710	exact	Mus musculus	D	regulator
+H9_p53_regulators	H9	H9-p53	Atm	ENSMUSG00000034218	exact	Mus musculus	D	regulator
+H9_p53_regulators	H9	H9-p53	Chek2	ENSMUSG00000029521	exact	Mus musculus	D	regulator
+H9_p53_target_footprint	H9	H9-p53	Cdkn1a	ENSMUSG00000023067	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Mdm2	ENSMUSG00000020184	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Zmat3	ENSMUSG00000027663	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Sesn1	ENSMUSG00000038332	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Sesn2	ENSMUSG00000028893	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Ccng1	ENSMUSG00000020326	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Phlda3	ENSMUSG00000041801	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Aen	ENSMUSG00000030609	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Eda2r	ENSMUSG00000034457	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Bax	ENSMUSG00000003873	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Gadd45a	ENSMUSG00000036390	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Tnfrsf10b	ENSMUSG00000022074	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Fas	ENSMUSG00000024778	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Rrm2b	ENSMUSG00000022292	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Trp53inp1	ENSMUSG00000028211	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Ddb2	ENSMUSG00000002109	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Xpc	ENSMUSG00000030094	exact	Mus musculus	C	target_footprint
+H9_p53_target_footprint	H9	H9-p53	Polk	ENSMUSG00000021668	exact	Mus musculus	C	target_footprint
+H9_senescence_markers	H9	H9-p53	Cdkn2a	ENSMUSG00000044303	exact	Mus musculus	D	mixed
+H9_senescence_markers	H9	H9-p53	Cdkn1a	ENSMUSG00000023067	exact	Mus musculus	D	mixed
+H9_senescence_markers	H9	H9-p53	Cdkn2b	ENSMUSG00000073802	exact	Mus musculus	D	mixed
+H9_senescence_markers	H9	H9-p53	Glb1	ENSMUSG00000045594	exact	Mus musculus	D	mixed
+H9_senescence_markers	H9	H9-p53	Serpine1	ENSMUSG00000037411	exact	Mus musculus	D	mixed
+H9_senescence_markers	H9	H9-p53	Lmnb1	ENSMUSG00000024590	exact	Mus musculus	D	mixed
+H9_vimentin_intermediate_filaments	H9	H9-cytoskeleton	Vim	ENSMUSG00000026728	exact	Mus musculus	A	structural
+H9_vimentin_intermediate_filaments	H9	H9-cytoskeleton	Nes	ENSMUSG00000004891	exact	Mus musculus	A	structural
+H9_vimentin_intermediate_filaments	H9	H9-cytoskeleton	Lmna	ENSMUSG00000028063	exact	Mus musculus	A	structural
+H9_vimentin_intermediate_filaments	H9	H9-cytoskeleton	Plec	ENSMUSG00000022565	exact	Mus musculus	A	structural
+H9_vimentin_intermediate_filaments	H9	H9-cytoskeleton	Syne1	ENSMUSG00000096054	exact	Mus musculus	A	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmc3	ENSMUSG00000002102	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd4	ENSMUSG00000005625	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb4	ENSMUSG00000005779	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd2	ENSMUSG00000006998	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb1	ENSMUSG00000014769	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma2	ENSMUSG00000015671	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd3	ENSMUSG00000017221	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd11	ENSMUSG00000017428	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb6	ENSMUSG00000018286	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmc5	ENSMUSG00000020708	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd12	ENSMUSG00000020720	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma6	ENSMUSG00000021024	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmc1	ENSMUSG00000021178	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd6	ENSMUSG00000021737	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmc6	ENSMUSG00000021832	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb5	ENSMUSG00000022193	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb8	ENSMUSG00000024338	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd13	ENSMUSG00000025487	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd1	ENSMUSG00000026229	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb7	ENSMUSG00000026750	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd5	ENSMUSG00000026869	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd14	ENSMUSG00000026914	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma7	ENSMUSG00000027566	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb2	ENSMUSG00000028837	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmc2	ENSMUSG00000028932	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd9	ENSMUSG00000029440	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd8	ENSMUSG00000030591	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmc4	ENSMUSG00000030603	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma1	ENSMUSG00000030751	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd10	ENSMUSG00000031429	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb10	ENSMUSG00000031897	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma4	ENSMUSG00000032301	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma8	ENSMUSG00000036743	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmd7	ENSMUSG00000039067	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma3	ENSMUSG00000060073	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psma5	ENSMUSG00000068749	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb3	ENSMUSG00000069744	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb11	ENSMUSG00000072423	family_regex	Mus musculus	D	structural
+H9_proteasome_constitutive	H9	H9-proteostasis	Psmb9	ENSMUSG00000096727	family_regex	Mus musculus	D	structural
+H9_immunoproteasome	H9	H9-proteostasis	Psmb8	ENSMUSG00000024338	exact	Mus musculus	C	structural
+H9_immunoproteasome	H9	H9-proteostasis	Psmb9	ENSMUSG00000096727	exact	Mus musculus	C	structural
+H9_immunoproteasome	H9	H9-proteostasis	Psmb10	ENSMUSG00000031897	exact	Mus musculus	C	structural
+H9_immunoproteasome	H9	H9-proteostasis	Psme1	ENSMUSG00000022216	exact	Mus musculus	C	structural
+H9_immunoproteasome	H9	H9-proteostasis	Psme2	ENSMUSG00000079197	exact	Mus musculus	C	structural
+H9_SUMOylation	H9	H9-proteostasis	Ube2i	ENSMUSG00000015120	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Sumo1	ENSMUSG00000026021	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Sumo2	ENSMUSG00000020738	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Sumo3	ENSMUSG00000020265	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Senp1	ENSMUSG00000033075	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Senp2	ENSMUSG00000022855	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Senp3	ENSMUSG00000005204	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Senp6	ENSMUSG00000034252	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Senp7	ENSMUSG00000052917	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Pias1	ENSMUSG00000032405	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Pias2	ENSMUSG00000025423	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Pias3	ENSMUSG00000028101	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Pias4	ENSMUSG00000004934	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Sae1	ENSMUSG00000052833	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Uba2	ENSMUSG00000052997	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Ranbp2	ENSMUSG00000003226	exact	Mus musculus	D	mixed
+H9_SUMOylation	H9	H9-proteostasis	Cbx4	ENSMUSG00000039989	exact	Mus musculus	D	mixed
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Nedd4	ENSMUSG00000032216	exact	Mus musculus	D	enzyme
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Nedd4l	ENSMUSG00000024589	exact	Mus musculus	D	enzyme
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Itch	ENSMUSG00000027598	exact	Mus musculus	D	enzyme
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Wwp1	ENSMUSG00000041058	exact	Mus musculus	D	enzyme
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Wwp2	ENSMUSG00000031930	exact	Mus musculus	D	enzyme
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Smurf1	ENSMUSG00000038780	exact	Mus musculus	D	enzyme
+H9_HECT_E3_NEDD4_family	H9	H9-proteostasis	Smurf2	ENSMUSG00000018363	exact	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim25	ENSMUSG00000000275	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim28	ENSMUSG00000005566	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim37	ENSMUSG00000018548	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim11	ENSMUSG00000020455	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim47	ENSMUSG00000020773	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim9	ENSMUSG00000021071	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim27	ENSMUSG00000021326	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim23	ENSMUSG00000021712	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim35	ENSMUSG00000022043	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim52	ENSMUSG00000022113	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim26	ENSMUSG00000024457	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim8	ENSMUSG00000025034	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim44	ENSMUSG00000027189	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim2	ENSMUSG00000027993	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim63	ENSMUSG00000028834	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim24	ENSMUSG00000029833	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim21	ENSMUSG00000030966	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim66	ENSMUSG00000031026	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim29	ENSMUSG00000032013	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim42	ENSMUSG00000032451	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim33	ENSMUSG00000033014	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim45	ENSMUSG00000033233	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim69	ENSMUSG00000033368	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim36	ENSMUSG00000033949	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim59	ENSMUSG00000034317	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim13	ENSMUSG00000035235	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim67	ENSMUSG00000036913	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim17	ENSMUSG00000036964	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim3	ENSMUSG00000036989	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim58	ENSMUSG00000037124	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim14	ENSMUSG00000039853	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim7	ENSMUSG00000040350	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim41	ENSMUSG00000040365	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim62	ENSMUSG00000041000	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim46	ENSMUSG00000042766	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim72	ENSMUSG00000042828	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim56	ENSMUSG00000043279	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim39	ENSMUSG00000045409	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim16	ENSMUSG00000047821	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim15	ENSMUSG00000050747	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim32	ENSMUSG00000051675	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim50	ENSMUSG00000053388	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim60	ENSMUSG00000053490	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim65	ENSMUSG00000054517	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim31	ENSMUSG00000058063	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim5	ENSMUSG00000060441	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim55	ENSMUSG00000060913	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim54	ENSMUSG00000062077	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim38	ENSMUSG00000064140	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim80	ENSMUSG00000070332	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim75	ENSMUSG00000071089	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim6	ENSMUSG00000072244	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim40	ENSMUSG00000073399	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim10	ENSMUSG00000073400	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim68	ENSMUSG00000073968	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim71	ENSMUSG00000079259	family_regex	Mus musculus	D	enzyme
+H9_TRIM_family	H9	H9-proteostasis	Trim61	ENSMUSG00000109718	family_regex	Mus musculus	D	enzyme
+H9_apoptosis_proapoptotic	H9	H9-caspase	Casp3	ENSMUSG00000031628	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Casp7	ENSMUSG00000025076	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Casp8	ENSMUSG00000026029	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Casp9	ENSMUSG00000028914	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Apaf1	ENSMUSG00000019979	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Cycs	ENSMUSG00000063694	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Bax	ENSMUSG00000003873	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Bak1	ENSMUSG00000057789	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Bid	ENSMUSG00000004446	exact	Mus musculus	C	activating
+H9_apoptosis_proapoptotic	H9	H9-caspase	Bcl2l11	ENSMUSG00000027381	exact	Mus musculus	C	activating
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Bcl2	ENSMUSG00000057329	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Bcl2l1	ENSMUSG00000007659	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Mcl1	ENSMUSG00000038612	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Xiap	ENSMUSG00000025860	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Birc2	ENSMUSG00000057367	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Birc3	ENSMUSG00000032000	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Cflar	ENSMUSG00000026031	exact	Mus musculus	C	inhibitory
+H9_apoptosis_antiapoptotic	H9	H9-caspase	Bcl2a1a	ENSMUSG00000102037	exact	Mus musculus	C	inhibitory
+H9_TGFb_SMAD_components	H9	H9-TGFb	Tgfb1	ENSMUSG00000002603	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Tgfbr1	ENSMUSG00000007613	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Tgfbr2	ENSMUSG00000032440	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Smad2	ENSMUSG00000024563	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Smad3	ENSMUSG00000032402	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Smad4	ENSMUSG00000024515	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Ltbp1	ENSMUSG00000001870	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Itgb8	ENSMUSG00000025321	exact	Mus musculus	C	activating
+H9_TGFb_SMAD_components	H9	H9-TGFb	Nrros	ENSMUSG00000052384	alias:Lrrc33->Nrros	Mus musculus	C	activating
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Smad7	ENSMUSG00000025880	exact	Mus musculus	C	target_footprint
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Skil	ENSMUSG00000027660	exact	Mus musculus	C	target_footprint
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Ski	ENSMUSG00000029050	exact	Mus musculus	C	target_footprint
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Tgif1	ENSMUSG00000047407	exact	Mus musculus	C	target_footprint
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Pmepa1	ENSMUSG00000038400	exact	Mus musculus	C	target_footprint
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Serpine1	ENSMUSG00000037411	exact	Mus musculus	C	target_footprint
+H9_TGFb_SMAD_feedback_targets	H9	H9-TGFb	Ltbp2	ENSMUSG00000002020	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	P2ry12	ENSMUSG00000036353	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Tmem119	ENSMUSG00000054675	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Olfml3	ENSMUSG00000027848	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Fcrl2	ENSMUSG00000015852	alias:Fcrls->Fcrl2	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Gpr34	ENSMUSG00000040229	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Sall1	ENSMUSG00000031665	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Tgfbr1	ENSMUSG00000007613	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Siglech	ENSMUSG00000051504	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Csf1r	ENSMUSG00000024621	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Hexb	ENSMUSG00000021665	exact	Mus musculus	C	target_footprint
+H9_TGFb_dependent_microglial_identity	H9	H9-TGFb	Mertk	ENSMUSG00000014361	exact	Mus musculus	C	target_footprint
+H9_NOTCH_components	H9	H9-NOTCH	Notch1	ENSMUSG00000026923	exact	Mus musculus	D	activating
+H9_NOTCH_components	H9	H9-NOTCH	Notch2	ENSMUSG00000027878	exact	Mus musculus	D	activating
+H9_NOTCH_components	H9	H9-NOTCH	Rbpj	ENSMUSG00000039191	exact	Mus musculus	D	activating
+H9_NOTCH_components	H9	H9-NOTCH	Dll1	ENSMUSG00000014773	exact	Mus musculus	D	activating
+H9_NOTCH_components	H9	H9-NOTCH	Dll4	ENSMUSG00000027314	exact	Mus musculus	D	activating
+H9_NOTCH_components	H9	H9-NOTCH	Jag1	ENSMUSG00000027276	exact	Mus musculus	D	activating
+H9_NOTCH_components	H9	H9-NOTCH	Maml1	ENSMUSG00000050567	exact	Mus musculus	D	activating
+H9_NOTCH_targets	H9	H9-NOTCH	Hes1	ENSMUSG00000022528	exact	Mus musculus	D	target_footprint
+H9_NOTCH_targets	H9	H9-NOTCH	Hey1	ENSMUSG00000040289	exact	Mus musculus	D	target_footprint
+H9_NOTCH_targets	H9	H9-NOTCH	Heyl	ENSMUSG00000032744	exact	Mus musculus	D	target_footprint
+H9_NOTCH_targets	H9	H9-NOTCH	Nrarp	ENSMUSG00000078202	exact	Mus musculus	D	target_footprint
+H9_NOTCH_targets	H9	H9-NOTCH	Dtx1	ENSMUSG00000029603	exact	Mus musculus	D	target_footprint
+H9_NOTCH_targets	H9	H9-NOTCH	Hes5	ENSMUSG00000048001	exact	Mus musculus	D	target_footprint
+H9_Wnt_components	H9	H9-Wnt	Ctnnb1	ENSMUSG00000006932	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Gsk3b	ENSMUSG00000022812	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Apc	ENSMUSG00000005871	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Axin1	ENSMUSG00000024182	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Lrp5	ENSMUSG00000024913	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Lrp6	ENSMUSG00000030201	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Tcf7	ENSMUSG00000000782	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Tcf7l2	ENSMUSG00000024985	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Lef1	ENSMUSG00000027985	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Dvl1	ENSMUSG00000029071	exact	Mus musculus	D	mixed
+H9_Wnt_components	H9	H9-Wnt	Dvl2	ENSMUSG00000020888	exact	Mus musculus	D	mixed
+H9_Wnt_targets	H9	H9-Wnt	Axin2	ENSMUSG00000000142	exact	Mus musculus	D	target_footprint
+H9_Wnt_targets	H9	H9-Wnt	Nkd1	ENSMUSG00000031661	exact	Mus musculus	D	target_footprint
+H9_Wnt_targets	H9	H9-Wnt	Lef1	ENSMUSG00000027985	exact	Mus musculus	D	target_footprint
+H9_Wnt_targets	H9	H9-Wnt	Sp5	ENSMUSG00000075304	exact	Mus musculus	D	target_footprint
+H9_Wnt_targets	H9	H9-Wnt	Notum	ENSMUSG00000042988	exact	Mus musculus	D	target_footprint
+H9_Wnt_targets	H9	H9-Wnt	Apcdd1	ENSMUSG00000071847	exact	Mus musculus	D	target_footprint
+H9_YAP_TAZ_components	H9	H9-YAP	Yap1	ENSMUSG00000053110	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Wwtr1	ENSMUSG00000027803	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Tead1	ENSMUSG00000055320	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Tead2	ENSMUSG00000030796	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Tead3	ENSMUSG00000002249	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Tead4	ENSMUSG00000030353	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Lats1	ENSMUSG00000040021	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Lats2	ENSMUSG00000021959	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Stk3	ENSMUSG00000022329	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Stk4	ENSMUSG00000018209	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Mob1a	ENSMUSG00000043131	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_components	H9	H9-YAP	Sav1	ENSMUSG00000021067	exact	Mus musculus	D	mixed
+H9_YAP_TAZ_targets	H9	H9-YAP	Ccn1	ENSMUSG00000028195	exact	Mus musculus	D	target_footprint
+H9_YAP_TAZ_targets	H9	H9-YAP	Ccn2	ENSMUSG00000019997	exact	Mus musculus	D	target_footprint
+H9_YAP_TAZ_targets	H9	H9-YAP	Ankrd1	ENSMUSG00000024803	exact	Mus musculus	D	target_footprint
+H9_YAP_TAZ_targets	H9	H9-YAP	Amotl2	ENSMUSG00000032531	exact	Mus musculus	D	target_footprint
+H9_YAP_TAZ_targets	H9	H9-YAP	Axl	ENSMUSG00000002602	exact	Mus musculus	D	target_footprint
+H9_YAP_TAZ_targets	H9	H9-YAP	Ajuba	ENSMUSG00000022178	exact	Mus musculus	D	target_footprint
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Stat3	ENSMUSG00000004040	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Stat5a	ENSMUSG00000004043	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Stat5b	ENSMUSG00000020919	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Stat6	ENSMUSG00000002147	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Jak2	ENSMUSG00000024789	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Jak3	ENSMUSG00000031805	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Socs3	ENSMUSG00000053113	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Cish	ENSMUSG00000032578	exact	Mus musculus	C	mixed
+H9_JAK_STAT_other	H9	H9-JAKSTAT	Il6st	ENSMUSG00000021756	exact	Mus musculus	C	mixed
+AMY_E_APP_secretases	AMY	Model E	App	ENSMUSG00000022892	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Bace1	ENSMUSG00000032086	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Bace2	ENSMUSG00000040605	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Adam10	ENSMUSG00000054693	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Adam17	ENSMUSG00000052593	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Psen1	ENSMUSG00000019969	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Psen2	ENSMUSG00000010609	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Ncstn	ENSMUSG00000003458	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Aph1a	ENSMUSG00000015750	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Aph1b	ENSMUSG00000032375	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Aph1c	ENSMUSG00000053040	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Psenen	ENSMUSG00000036835	exact	Mus musculus	C	enzyme
+AMY_E_APP_secretases	AMY	Model E	Ifitm3	ENSMUSG00000025492	exact	Mus musculus	C	enzyme
+AMY_E_APP_trafficking	AMY	Model E	Sorl1	ENSMUSG00000049313	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Gga1	ENSMUSG00000033128	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Gga3	ENSMUSG00000020740	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Apba1	ENSMUSG00000024897	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Apbb1	ENSMUSG00000037032	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Picalm	ENSMUSG00000039361	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Bin1	ENSMUSG00000024381	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Cd2ap	ENSMUSG00000061665	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Vps35	ENSMUSG00000031696	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Rab11a	ENSMUSG00000004771	exact	Mus musculus	C	structural
+AMY_E_APP_trafficking	AMY	Model E	Snx17	ENSMUSG00000029146	exact	Mus musculus	C	structural
+ST_homeostatic_brief	STATE		P2ry12	ENSMUSG00000036353	exact	Mus musculus	C	target_footprint
+ST_homeostatic_brief	STATE		Tmem119	ENSMUSG00000054675	exact	Mus musculus	C	target_footprint
+ST_homeostatic_brief	STATE		Sall1	ENSMUSG00000031665	exact	Mus musculus	C	target_footprint
+ST_homeostatic_brief	STATE		Cx3cr1	ENSMUSG00000052336	exact	Mus musculus	C	target_footprint
+ST_homeostatic_brief	STATE		Hexb	ENSMUSG00000021665	exact	Mus musculus	C	target_footprint
+ST_homeostatic_brief	STATE		Gpr34	ENSMUSG00000040229	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		P2ry12	ENSMUSG00000036353	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		P2ry13	ENSMUSG00000036362	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Tmem119	ENSMUSG00000054675	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Sall1	ENSMUSG00000031665	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Cx3cr1	ENSMUSG00000052336	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Hexb	ENSMUSG00000021665	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Gpr34	ENSMUSG00000040229	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Fcrl2	ENSMUSG00000015852	alias:Fcrls->Fcrl2	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Olfml3	ENSMUSG00000027848	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Siglech	ENSMUSG00000051504	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Csf1r	ENSMUSG00000024621	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Selplg	ENSMUSG00000048163	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Slc2a5	ENSMUSG00000028976	exact	Mus musculus	C	target_footprint
+ST_homeostatic_extended	STATE		Serinc3	ENSMUSG00000017707	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Trem2	ENSMUSG00000023992	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Cd9	ENSMUSG00000030342	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_withSpp1	STATE		Spp1	ENSMUSG00000029304	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Trem2	ENSMUSG00000023992	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Cd9	ENSMUSG00000030342	exact	Mus musculus	C	target_footprint
+ST_DAM_brief_noSpp1	STATE		Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Tyrobp	ENSMUSG00000030579	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		B2m	ENSMUSG00000060802	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Fth1	ENSMUSG00000024661	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Lyz2	ENSMUSG00000069516	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Ctsb	ENSMUSG00000021939	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Ctsd	ENSMUSG00000007891	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Ctsl	ENSMUSG00000021477	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Timp2	ENSMUSG00000017466	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		H2-D1	ENSMUSG00000073411	exact	Mus musculus	C	target_footprint
+ST_DAM_stage1_TREM2_independent	STATE		Cstb	ENSMUSG00000005054	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Trem2	ENSMUSG00000023992	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Cd9	ENSMUSG00000030342	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Csf1	ENSMUSG00000014599	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Ccl6	ENSMUSG00000018927	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Lilrb4a	ENSMUSG00000112148	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Spp1	ENSMUSG00000029304	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Timp2	ENSMUSG00000017466	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_withSpp1	STATE		Cd63	ENSMUSG00000025351	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Trem2	ENSMUSG00000023992	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Cd9	ENSMUSG00000030342	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Csf1	ENSMUSG00000014599	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Ccl6	ENSMUSG00000018927	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Lilrb4a	ENSMUSG00000112148	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Timp2	ENSMUSG00000017466	exact	Mus musculus	C	target_footprint
+ST_DAM_stage2_TREM2_dependent_noSpp1	STATE		Cd63	ENSMUSG00000025351	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Spp1	ENSMUSG00000029304	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Lgals3	ENSMUSG00000050335	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Ccl2	ENSMUSG00000035385	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Lilrb4a	ENSMUSG00000112148	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Mmp12	ENSMUSG00000049723	exact	Mus musculus	C	target_footprint
+ST_MGnD_APOE_dependent	STATE		Fabp5	ENSMUSG00000027533	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Lgals3	ENSMUSG00000050335	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Ccl2	ENSMUSG00000035385	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Lilrb4a	ENSMUSG00000112148	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Mmp12	ENSMUSG00000049723	exact	Mus musculus	C	target_footprint
+ST_MGnD_noSpp1	STATE		Fabp5	ENSMUSG00000027533	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Cd74	ENSMUSG00000024610	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		H2-Aa	ENSMUSG00000036594	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		H2-Ab1	ENSMUSG00000073421	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Dkk2	ENSMUSG00000028031	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Spp1	ENSMUSG00000029304	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+ST_ARM_activated_response	STATE		Mamdc2	ENSMUSG00000033207	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Ifit1	ENSMUSG00000034459	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Ifit2	ENSMUSG00000045932	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Ifit3	ENSMUSG00000074896	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Irf7	ENSMUSG00000025498	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Isg15	ENSMUSG00000035692	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Oasl2	ENSMUSG00000029561	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Rtp4	ENSMUSG00000033355	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Bst2	ENSMUSG00000046718	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Ifitm3	ENSMUSG00000025492	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Usp18	ENSMUSG00000030107	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Stat1	ENSMUSG00000026104	exact	Mus musculus	C	target_footprint
+ST_IRM_interferon_responsive	STATE		Mx1	ENSMUSG00000000386	exact	Mus musculus	C	target_footprint
+ST_LDAM_lipid_droplet	STATE		Plin2	ENSMUSG00000028494	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Plin3	ENSMUSG00000024197	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Acsl1	ENSMUSG00000018796	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Dgat2	ENSMUSG00000030747	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Soat1	ENSMUSG00000026600	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Cd36	ENSMUSG00000002944	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Slc33a1	ENSMUSG00000027822	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Grn	ENSMUSG00000034708	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Sirt1	ENSMUSG00000020063	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Cln3	ENSMUSG00000030720	exact	Mus musculus	D	target_footprint
+ST_LDAM_lipid_droplet	STATE		Vps35	ENSMUSG00000031696	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Acsl1	ENSMUSG00000018796	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Plin2	ENSMUSG00000028494	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Cd36	ENSMUSG00000002944	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Dgat2	ENSMUSG00000030747	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Fabp5	ENSMUSG00000027533	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Nampt	ENSMUSG00000020572	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Il1b	ENSMUSG00000027398	exact	Mus musculus	D	target_footprint
+ST_ACSL1_LD_microglia	STATE		Ccl3	ENSMUSG00000000982	exact	Mus musculus	D	target_footprint
+ST_proliferative	STATE		Mki67	ENSMUSG00000031004	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Top2a	ENSMUSG00000020914	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Cdk1	ENSMUSG00000019942	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Ccnb2	ENSMUSG00000032218	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Birc5	ENSMUSG00000017716	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Pclaf	ENSMUSG00000040204	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Stmn1	ENSMUSG00000028832	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Tubb5	ENSMUSG00000001525	exact	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Hist1h2ap		NOT_IN_ANNOTATION	Mus musculus	C	target_footprint
+ST_proliferative	STATE		Ube2c	ENSMUSG00000001403	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Cd68	ENSMUSG00000018774	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Lamp1	ENSMUSG00000031447	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Ctsb	ENSMUSG00000021939	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Ctsd	ENSMUSG00000007891	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Ctsz	ENSMUSG00000016256	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Lgals3	ENSMUSG00000050335	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Trem2	ENSMUSG00000023992	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Axl	ENSMUSG00000002602	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Mertk	ENSMUSG00000014361	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Lyz2	ENSMUSG00000069516	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Cd63	ENSMUSG00000025351	exact	Mus musculus	C	target_footprint
+ST_phagocytic_lysosomal	STATE		Hexb	ENSMUSG00000021665	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Fos	ENSMUSG00000021250	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Fosb	ENSMUSG00000003545	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Jun	ENSMUSG00000052684	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Junb	ENSMUSG00000052837	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Egr1	ENSMUSG00000038418	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Ier2	ENSMUSG00000053560	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Dusp1	ENSMUSG00000024190	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Hspa1a	ENSMUSG00000091971	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Hspa1b	ENSMUSG00000090877	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Atf3	ENSMUSG00000026628	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Ccl3	ENSMUSG00000000982	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Ccl4	ENSMUSG00000018930	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Klf2	ENSMUSG00000055148	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Klf4	ENSMUSG00000003032	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Nr4a1	ENSMUSG00000023034	exact	Mus musculus	C	target_footprint
+ST_stress_exvivo_activation	STATE		Rgs1	ENSMUSG00000026358	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Fkbp5	ENSMUSG00000024222	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Tsc22d3	ENSMUSG00000031431	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Sgk1	ENSMUSG00000019970	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Per1	ENSMUSG00000020893	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Zbtb16	ENSMUSG00000066687	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Klf9	ENSMUSG00000033863	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Ddit4	ENSMUSG00000020108	exact	Mus musculus	C	target_footprint
+ST_glucocorticoid_stress	STATE		Cdkn1a	ENSMUSG00000023067	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		Cd74	ENSMUSG00000024610	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		H2-Aa	ENSMUSG00000036594	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		H2-Ab1	ENSMUSG00000073421	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		H2-Eb1	ENSMUSG00000060586	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		H2-DMa	ENSMUSG00000037649	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		H2-DMb1	ENSMUSG00000079547	exact	Mus musculus	C	target_footprint
+ST_MHCII_antigen_presentation	STATE		Ciita	ENSMUSG00000022504	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Mrc1	ENSMUSG00000026712	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Lyve1	ENSMUSG00000030787	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Pf4	ENSMUSG00000029373	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Cd163	ENSMUSG00000008845	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Ms4a7	ENSMUSG00000024672	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		F13a1	ENSMUSG00000039109	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Cbr2	ENSMUSG00000025150	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Dab2	ENSMUSG00000022150	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Siglec1	ENSMUSG00000027322	exact	Mus musculus	C	target_footprint
+ST_BAM	STATE		Stab1	ENSMUSG00000042286	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Itgax	ENSMUSG00000030789	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Clec7a	ENSMUSG00000079293	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Cst7	ENSMUSG00000068129	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Lpl	ENSMUSG00000015568	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Trem2	ENSMUSG00000023992	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Cd9	ENSMUSG00000030342	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Lgals3	ENSMUSG00000050335	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Gpnmb	ENSMUSG00000029816	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Ank	ENSMUSG00000022265	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Cd63	ENSMUSG00000025351	exact	Mus musculus	C	target_footprint
+ST_plaque_associated	STATE		Igf1	ENSMUSG00000020053	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Snap25	ENSMUSG00000027273	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Syt1	ENSMUSG00000035864	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Rbfox3	ENSMUSG00000025576	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Stmn2	ENSMUSG00000027500	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Gap43	ENSMUSG00000047261	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Syn1	ENSMUSG00000037217	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Nefl	ENSMUSG00000022055	exact	Mus musculus	C	target_footprint
+CT_neuron	CONTAM		Tubb3	ENSMUSG00000062380	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Gfap	ENSMUSG00000020932	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Aqp4	ENSMUSG00000024411	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Aldh1l1	ENSMUSG00000030088	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Slc1a2	ENSMUSG00000005089	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Slc1a3	ENSMUSG00000005360	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Gja1	ENSMUSG00000050953	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Atp1a2	ENSMUSG00000007097	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Gpr37l1	ENSMUSG00000026424	exact	Mus musculus	C	target_footprint
+CT_astrocyte	CONTAM		Sparcl1	ENSMUSG00000029309	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Plp1	ENSMUSG00000031425	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Mbp	ENSMUSG00000041607	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Mog	ENSMUSG00000076439	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Mobp	ENSMUSG00000032517	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Cldn11	ENSMUSG00000037625	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Mag	ENSMUSG00000036634	exact	Mus musculus	C	target_footprint
+CT_oligodendrocyte	CONTAM		Cnp	ENSMUSG00000006782	exact	Mus musculus	C	target_footprint
+CT_OPC	CONTAM		Pdgfra	ENSMUSG00000029231	exact	Mus musculus	C	target_footprint
+CT_OPC	CONTAM		Cspg4	ENSMUSG00000032911	exact	Mus musculus	C	target_footprint
+CT_OPC	CONTAM		Olig2	ENSMUSG00000039830	exact	Mus musculus	C	target_footprint
+CT_OPC	CONTAM		Sox10	ENSMUSG00000033006	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Cldn5	ENSMUSG00000041378	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Flt1	ENSMUSG00000029648	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Pecam1	ENSMUSG00000020717	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Ly6c1	ENSMUSG00000079018	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Slco1a4	ENSMUSG00000030237	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Kdr	ENSMUSG00000062960	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Esam	ENSMUSG00000001946	exact	Mus musculus	C	target_footprint
+CT_endothelial	CONTAM		Ptprb	ENSMUSG00000020154	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Pdgfrb	ENSMUSG00000024620	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Rgs5	ENSMUSG00000026678	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Kcnj8	ENSMUSG00000030247	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Vtn	ENSMUSG00000017344	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Col1a2	ENSMUSG00000029661	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Col3a1	ENSMUSG00000026043	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Dcn	ENSMUSG00000019929	exact	Mus musculus	C	target_footprint
+CT_pericyte_fibroblast	CONTAM		Lum	ENSMUSG00000036446	exact	Mus musculus	C	target_footprint
+CT_monocyte	CONTAM		Ly6c2	ENSMUSG00000022584	exact	Mus musculus	C	target_footprint
+CT_monocyte	CONTAM		Ccr2	ENSMUSG00000049103	exact	Mus musculus	C	target_footprint
+CT_monocyte	CONTAM		Plac8	ENSMUSG00000029322	exact	Mus musculus	C	target_footprint
+CT_monocyte	CONTAM		Chil3	ENSMUSG00000040809	exact	Mus musculus	C	target_footprint
+CT_monocyte	CONTAM		Sell	ENSMUSG00000026581	exact	Mus musculus	C	target_footprint
+CT_monocyte	CONTAM		Ms4a4c	ENSMUSG00000024675	exact	Mus musculus	C	target_footprint
+CT_neutrophil	CONTAM		S100a8	ENSMUSG00000056054	exact	Mus musculus	C	target_footprint
+CT_neutrophil	CONTAM		S100a9	ENSMUSG00000056071	exact	Mus musculus	C	target_footprint
+CT_neutrophil	CONTAM		Ly6g	ENSMUSG00000022582	exact	Mus musculus	C	target_footprint
+CT_neutrophil	CONTAM		Retnlg	ENSMUSG00000022651	exact	Mus musculus	C	target_footprint
+CT_neutrophil	CONTAM		Camp	ENSMUSG00000038357	exact	Mus musculus	C	target_footprint
+CT_neutrophil	CONTAM		Ngp	ENSMUSG00000032484	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Cd3e	ENSMUSG00000032093	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Cd3g	ENSMUSG00000002033	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Cd19	ENSMUSG00000030724	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Cd79a	ENSMUSG00000003379	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Ms4a1	ENSMUSG00000024673	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Nkg7	ENSMUSG00000004612	exact	Mus musculus	C	target_footprint
+CT_lymphocyte	CONTAM		Gzma	ENSMUSG00000023132	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Hmgcs1	ENSMUSG00000093930	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Hmgcr	ENSMUSG00000021670	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Mvk	ENSMUSG00000041939	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Mvd	ENSMUSG00000006517	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Idi1	ENSMUSG00000058258	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Fdps	ENSMUSG00000059743	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Fdft1	ENSMUSG00000021273	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Sqle	ENSMUSG00000022351	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Lss	ENSMUSG00000033105	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Cyp51	ENSMUSG00000001467	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Msmo1	ENSMUSG00000031604	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Nsdhl	ENSMUSG00000031349	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Hsd17b7	ENSMUSG00000026675	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Sc5d	ENSMUSG00000032018	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Dhcr7	ENSMUSG00000058454	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Dhcr24	ENSMUSG00000034926	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Ldlr	ENSMUSG00000032193	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Insig1	ENSMUSG00000045294	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Pcsk9	ENSMUSG00000044254	exact	Mus musculus	C	target_footprint
+TF_SREBF2_targets	TF		Stard4	ENSMUSG00000024378	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Fasn	ENSMUSG00000025153	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Acaca	ENSMUSG00000020532	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Acly	ENSMUSG00000020917	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Scd1	ENSMUSG00000037071	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Scd2	ENSMUSG00000025203	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Elovl6	ENSMUSG00000041220	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Me1	ENSMUSG00000032418	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Acss2	ENSMUSG00000027605	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Fads1	ENSMUSG00000010663	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Fads2	ENSMUSG00000024665	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Gpam	ENSMUSG00000024978	exact	Mus musculus	C	target_footprint
+TF_SREBF1_targets	TF		Insig1	ENSMUSG00000045294	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Abca1	ENSMUSG00000015243	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Abcg1	ENSMUSG00000024030	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Mylip	ENSMUSG00000038175	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Apoe	ENSMUSG00000002985	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Apoc1	ENSMUSG00000040564	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Pltp	ENSMUSG00000017754	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Arl4c	ENSMUSG00000049866	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Lpcat3	ENSMUSG00000004270	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Srebf1	ENSMUSG00000020538	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Scd1	ENSMUSG00000037071	exact	Mus musculus	C	target_footprint
+TF_LXR_NR1H3_targets	TF		Mertk	ENSMUSG00000014361	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Pdk4	ENSMUSG00000019577	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Angptl4	ENSMUSG00000002289	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Cpt1a	ENSMUSG00000024900	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Plin2	ENSMUSG00000028494	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Cd36	ENSMUSG00000002944	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Acadl	ENSMUSG00000026003	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Acox1	ENSMUSG00000020777	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Hmgcs2	ENSMUSG00000027875	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Slc25a20	ENSMUSG00000032602	exact	Mus musculus	C	target_footprint
+TF_PPAR_targets	TF		Fabp4	ENSMUSG00000062515	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Ctsa	ENSMUSG00000017760	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Ctsb	ENSMUSG00000021939	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Ctsd	ENSMUSG00000007891	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Ctsf	ENSMUSG00000083282	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Gla	ENSMUSG00000031266	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Glb1	ENSMUSG00000045594	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Gns	ENSMUSG00000034707	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Hexa	ENSMUSG00000025232	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Hexb	ENSMUSG00000021665	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Gaa	ENSMUSG00000025579	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Lamp1	ENSMUSG00000031447	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Mcoln1	ENSMUSG00000004567	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Atp6v0d1	ENSMUSG00000013160	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Atp6v1h	ENSMUSG00000033793	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Atp6v0e	ENSMUSG00000015575	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Atp6ap1	ENSMUSG00000019087	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Clcn7	ENSMUSG00000036636	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Uvrag	ENSMUSG00000035354	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Sqstm1	ENSMUSG00000015837	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Vps11	ENSMUSG00000032127	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Vps18	ENSMUSG00000034216	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Npc1	ENSMUSG00000024413	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Gba1	ENSMUSG00000028048	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Psap	ENSMUSG00000004207	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Tpp1	ENSMUSG00000030894	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Neu1	ENSMUSG00000007038	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Naga	ENSMUSG00000022453	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Scarb2	ENSMUSG00000029426	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		M6pr	ENSMUSG00000007458	exact	Mus musculus	C	target_footprint
+TF_TFEB_TFE3_MITF_CLEAR	TF		Ctns	ENSMUSG00000005949	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Slc2a1	ENSMUSG00000028645	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Pgk1	ENSMUSG00000062070	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Ldha	ENSMUSG00000063229	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Pdk1	ENSMUSG00000006494	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Bnip3	ENSMUSG00000078566	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Vegfa	ENSMUSG00000023951	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Egln3	ENSMUSG00000035105	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Adm	ENSMUSG00000030790	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Ankrd37	ENSMUSG00000050914	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		P4ha1	ENSMUSG00000019916	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		P4ha2	ENSMUSG00000018906	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Ero1a	ENSMUSG00000021831	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Ndrg1	ENSMUSG00000005125	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Mxi1	ENSMUSG00000025025	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Hk2	ENSMUSG00000000628	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Pfkfb3	ENSMUSG00000026773	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Ddit4	ENSMUSG00000020108	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Kdm3a	ENSMUSG00000053470	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Higd1a	ENSMUSG00000038412	exact	Mus musculus	C	target_footprint
+TF_HIF1A_targets	TF		Bhlhe40	ENSMUSG00000030103	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Hmox1	ENSMUSG00000005413	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Nqo1	ENSMUSG00000003849	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Gclc	ENSMUSG00000032350	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Gclm	ENSMUSG00000028124	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Txnrd1	ENSMUSG00000020250	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Srxn1	ENSMUSG00000032802	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Slc7a11	ENSMUSG00000027737	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Gsr	ENSMUSG00000031584	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		G6pdx	ENSMUSG00000031400	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Pgd	ENSMUSG00000028961	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Me1	ENSMUSG00000032418	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Prdx1	ENSMUSG00000028691	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Sqstm1	ENSMUSG00000015837	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Osgin1	ENSMUSG00000074063	exact	Mus musculus	C	target_footprint
+TF_NFE2L2_targets	TF		Abcc1	ENSMUSG00000023088	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Cdkn1a	ENSMUSG00000023067	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Mdm2	ENSMUSG00000020184	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Zmat3	ENSMUSG00000027663	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Sesn1	ENSMUSG00000038332	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Sesn2	ENSMUSG00000028893	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Ccng1	ENSMUSG00000020326	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Phlda3	ENSMUSG00000041801	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Aen	ENSMUSG00000030609	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Eda2r	ENSMUSG00000034457	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Bax	ENSMUSG00000003873	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Gadd45a	ENSMUSG00000036390	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Tnfrsf10b	ENSMUSG00000022074	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Fas	ENSMUSG00000024778	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Rrm2b	ENSMUSG00000022292	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Trp53inp1	ENSMUSG00000028211	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Ddb2	ENSMUSG00000002109	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Xpc	ENSMUSG00000030094	exact	Mus musculus	C	target_footprint
+TF_TP53_targets	TF		Polk	ENSMUSG00000021668	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Isg15	ENSMUSG00000035692	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Ifit1	ENSMUSG00000034459	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Ifit2	ENSMUSG00000045932	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Ifit3	ENSMUSG00000074896	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Ifit3b	ENSMUSG00000062488	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Mx1	ENSMUSG00000000386	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Mx2	ENSMUSG00000023341	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Oas1a	ENSMUSG00000052776	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Oas2	ENSMUSG00000032690	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Oas3	ENSMUSG00000032661	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Oasl1	ENSMUSG00000041827	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Oasl2	ENSMUSG00000029561	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Rsad2	ENSMUSG00000020641	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Irf7	ENSMUSG00000025498	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Usp18	ENSMUSG00000030107	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Bst2	ENSMUSG00000046718	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Rtp4	ENSMUSG00000033355	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Ifi44	ENSMUSG00000028037	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Xaf1	ENSMUSG00000040483	exact	Mus musculus	C	target_footprint
+TF_STAT1_STAT2_IRF_ISGF3_targets	TF		Herc6	ENSMUSG00000029798	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Nfkbia	ENSMUSG00000021025	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Nfkbie	ENSMUSG00000023947	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Nfkbiz	ENSMUSG00000035356	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Tnfaip3	ENSMUSG00000019850	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Tnip1	ENSMUSG00000020400	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Relb	ENSMUSG00000002983	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Nfkb2	ENSMUSG00000025225	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Nfkb1	ENSMUSG00000028163	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Tnf	ENSMUSG00000024401	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Il1b	ENSMUSG00000027398	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Ccl3	ENSMUSG00000000982	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Ccl4	ENSMUSG00000018930	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Cxcl2	ENSMUSG00000058427	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Icam1	ENSMUSG00000037405	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Birc3	ENSMUSG00000032000	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Traf1	ENSMUSG00000026875	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Ier3	ENSMUSG00000003541	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Zc3h12a	ENSMUSG00000042677	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Ptgs2	ENSMUSG00000032487	exact	Mus musculus	C	target_footprint
+TF_NFKB_RELA_targets	TF		Cd83	ENSMUSG00000015396	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Socs3	ENSMUSG00000053113	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Junb	ENSMUSG00000052837	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Bcl3	ENSMUSG00000053175	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Cebpd	ENSMUSG00000071637	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Myc	ENSMUSG00000022346	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Il4ra	ENSMUSG00000030748	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Osmr	ENSMUSG00000022146	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Lrg1	ENSMUSG00000037095	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Timp1	ENSMUSG00000001131	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Serpina3n	ENSMUSG00000021091	exact	Mus musculus	C	target_footprint
+TF_STAT3_targets	TF		Stat3	ENSMUSG00000004040	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Fos	ENSMUSG00000021250	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Fosb	ENSMUSG00000003545	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Jun	ENSMUSG00000052684	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Junb	ENSMUSG00000052837	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Atf3	ENSMUSG00000026628	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Egr1	ENSMUSG00000038418	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Egr2	ENSMUSG00000037868	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Ier2	ENSMUSG00000053560	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Nr4a1	ENSMUSG00000023034	exact	Mus musculus	C	target_footprint
+TF_AP1_immediate_early	TF		Dusp1	ENSMUSG00000024190	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Smad7	ENSMUSG00000025880	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Skil	ENSMUSG00000027660	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Pmepa1	ENSMUSG00000038400	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Serpine1	ENSMUSG00000037411	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Tgif1	ENSMUSG00000047407	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Ltbp2	ENSMUSG00000002020	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Itgb6	ENSMUSG00000026971	exact	Mus musculus	C	target_footprint
+TF_SMAD_targets	TF		Junb	ENSMUSG00000052837	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Fkbp5	ENSMUSG00000024222	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Tsc22d3	ENSMUSG00000031431	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Sgk1	ENSMUSG00000019970	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Per1	ENSMUSG00000020893	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Zbtb16	ENSMUSG00000066687	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Klf9	ENSMUSG00000033863	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Ddit4	ENSMUSG00000020108	exact	Mus musculus	C	target_footprint
+TF_GR_NR3C1_targets	TF		Dusp1	ENSMUSG00000024190	exact	Mus musculus	C	target_footprint

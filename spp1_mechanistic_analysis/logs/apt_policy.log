@@ -1,0 +1,39 @@
+Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:5 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1590 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+Get:7 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2316 kB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1544 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+Get:13 https://download.docker.com/linux/ubuntu noble InRelease [48.5 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2438 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2196 kB]
+Get:17 https://download.docker.com/linux/ubuntu noble/stable amd64 Packages [91.8 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1863 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+Get:21 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+Fetched 34.5 MB in 2s (22.4 MB/s)
+Reading package lists...
+r-base:
+  Candidate: 4.3.3-2build2
+r-bioc-deseq2:
+  Candidate: 1.42.0+dfsg-1
+r-bioc-limma:
+  Candidate: 3.58.1+dfsg-1
+r-bioc-edger:
+  Candidate: 4.0.16+dfsg-1build1
+r-bioc-gsva:
+  Candidate: 1.50.0+ds-1
+r-bioc-org.mm.eg.db:
+  Candidate: (none)
+r-bioc-go.db:
+  Candidate: 3.18.0-1
+r-bioc-annotationdbi:
+  Candidate: 1.64.1-1
