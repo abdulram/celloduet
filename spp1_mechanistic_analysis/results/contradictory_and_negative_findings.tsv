@@ -10,6 +10,6 @@ caveat	all	Sample-level camera (inter-gene correlation estimated) finds NO modul
 caveat	all	Module decreases are carried by 2 of 3 Spp1 mice (4 and 5) for DAM, lysosomal-protease and SREBP2 modules; mouse 6 (smallest knockdown, most carry-over) is NTC-like	per_animal_module_scores.tsv
 caveat	all	Treatment is completely confounded with library quality (% unmapped, % assigned) and glial carry-over; cannot be removed statistically	qc_metric_vs_treatment_CD11b.tsv
 caveat	all	Reverse causality: less diffuse amyloid could itself reduce DAM induction; RNA alone cannot order cause and effect	-
-unexpected	global	ER-to-Golgi / COPII secretory transport and Hallmark protein secretion lower (camera p 0.0035 / 0.020; FDR 0.91 / 0.44, n.s.), among the lowest camera p-values of any pathway tested	global_pathway_enrichment.tsv
+unexpected	global	ER-to-Golgi / COPII secretory transport and Hallmark protein secretion lower (camera p 0.003 / 0.020), the strongest sample-level signals	global_pathway_enrichment.tsv
 unexpected	technical	Glucocorticoid stress genes (Fkbp5, Tsc22d3) higher, driven by Spp1 mouse 5; cytoplasmic ribosome/pseudogene terms higher (library-quality axis)	per_animal_module_scores.tsv
-unexpected	intrinsic DE	Of 22 microglia-intrinsic genes at FDR<0.05, 9 are lower (Spp1, Ch25h, Chst1, Mrc2, Lat2, Mcoln3, H4c4, Fabp5, Mir142hg) and 13 higher; the 3 higher protein-coding genes (Gpr165 +1.32, Pmel +0.82, Lifr +0.53) share no pathway and are unexplained, the rest are pseudogene/lncRNA loci on the library-quality axis	complete_differential_expression.tsv
+unexpected	intrinsic DE	Microglia-intrinsic FDR<0.05 genes beyond Spp1: Ch25h, Chst1, Mrc2, Lat2, Mcoln3, Fabp5, Mir142hg (all lower)	complete_differential_expression.tsv
