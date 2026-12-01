@@ -1,0 +1,15 @@
+type	hypothesis	finding	source_table
+contradictory	H2	Lysosomal proteolysis, V-ATPase and CLEAR/TFEB target modules are LOWER, not higher, after Spp1 silencing	hypothesis_enrichment.tsv
+contradictory	H6	Ch25h decreases without any change in the ISG footprint, IRM signature or TRAF3/TBK1/IRF axis: the interferon step of the proposed chain is not supported	hypothesis_enrichment.tsv; transcription_factor_activity.tsv
+contradictory	H5	Brief predicts reduced inflammasome priming; inflammasome modules unchanged and the NF-kB footprint is higher (IEG/dissociation-confounded)	hypothesis_enrichment.tsv
+negative	H1/H4	No mRNA change in any SPP1 receptor (Itgav, Itgb1/3/5, Itga4/5/9, Cd44) or intracellular partner (Myd88, Irak1, Traf2/3, Syk, Pik3r1, Bcl6, Trp53)	proximal_spp1_partner_expression.tsv
+negative	states	Homeostatic genes (P2ry12, Tmem119, Sall1, Cx3cr1, Gpr34) unchanged; core DAM genes Trem2, Tyrobp, Cst7, Itgax, Clec7a, Cd9 flat; no global state transition	DAM_component_uncoupling_gene_level.tsv
+negative	H3	FA synthesis, TG synthesis, LD coat, phospholipid, sphingolipid synthesis, FAO, PPAR and ferroptosis modules unchanged	lipid_metabolism_modules.tsv
+negative	IFN	No interferon response change (Hallmark IFN-alpha NES -0.89; ISG footprint p 0.81)	global_pathway_enrichment.tsv
+caveat	all	Sample-level camera (inter-gene correlation estimated) finds NO module or pathway at FDR < 0.05; preranked GSEA FDRs are anti-conservative	camera_fry_roast_hypothesis_modules.tsv
+caveat	all	Module decreases are carried by 2 of 3 Spp1 mice (4 and 5) for DAM, lysosomal-protease and SREBP2 modules; mouse 6 (smallest knockdown, most carry-over) is NTC-like	per_animal_module_scores.tsv
+caveat	all	Treatment is completely confounded with library quality (% unmapped, % assigned) and glial carry-over; cannot be removed statistically	qc_metric_vs_treatment_CD11b.tsv
+caveat	all	Reverse causality: less diffuse amyloid could itself reduce DAM induction; RNA alone cannot order cause and effect	-
+unexpected	global	ER-to-Golgi / COPII secretory transport and Hallmark protein secretion lower (camera p 0.003 / 0.020), the strongest sample-level signals	global_pathway_enrichment.tsv
+unexpected	technical	Glucocorticoid stress genes (Fkbp5, Tsc22d3) higher, driven by Spp1 mouse 5; cytoplasmic ribosome/pseudogene terms higher (library-quality axis)	per_animal_module_scores.tsv
+unexpected	intrinsic DE	Microglia-intrinsic FDR<0.05 genes beyond Spp1: Ch25h, Chst1, Mrc2, Lat2, Mcoln3, Fabp5, Mir142hg (all lower)	complete_differential_expression.tsv

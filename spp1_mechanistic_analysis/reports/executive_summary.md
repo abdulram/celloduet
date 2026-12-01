@@ -1,0 +1,39 @@
+# Executive summary: SPP1 silencing in 5xFAD microglia (one page for the PI)
+
+**What was analysed.** CD11b+ sorted microglia, 5xFAD males, 8 months, Spp1 L2-siRNA vs NTC (15 nmol ICV at 6 months), n = 3 vs 3. Hypothesis gene sets H1-H9 were frozen and committed before any enrichment result was computed.
+
+**Does the knockdown work?** Yes, partially. Spp1 mRNA is **-43%** (padj 1.7e-7), the top gene genome-wide, lower in all three treated mice. Protein was not measured.
+
+**The headline result.** Spp1 silencing does **not** flip microglia between states. Homeostatic genes (P2ry12, Tmem119, Sall1) and core DAM genes (Trem2, Tyrobp, Cst7, Itgax, Clec7a) are unchanged. What falls is one arm of the disease-associated programme:
+
+| Lower after Spp1 silencing | Unchanged |
+|---|---|
+| Lipid-associated DAM genes: Apoe -22%, Gpnmb -40%, Fabp5 -19%, Cd63, Igf1 | Core DAM / TREM2 receptor module genes |
+| Cholesterol synthesis (SREBP2 programme) and Ch25h (-29%, padj 0.011) | Fatty-acid synthesis, triglycerides, lipid droplets, FAO, PPAR |
+| Lysosomal proteases, V-ATPase, TFEB/CLEAR targets | Endosome maturation, recycling, retromer, autophagy, LANDO |
+| ER-to-Golgi secretory transport (strongest sample-level signal, camera p 0.003) | Interferon, inflammasome, MHC-II, proliferation |
+
+**What this means for the amyloid phenotype.** The data are most consistent with **less APOE-rich lipid and secretory output from plaque-associated microglia**, which plausibly reduces seeding and growth of diffuse deposits while leaving established compact cores alone. They are **not** consistent with the simplest "better clearance" story: neither uptake receptors nor degradation machinery goes up, and lysosomal transcripts actually go down.
+
+**Hypothesis verdicts** (`results/hypothesis_prioritization.tsv`):
+
+| | Verdict |
+|---|---|
+| H3 lipid remodelling (sterol + lipid-DAM arm) | Moderate support |
+| H1 SYK/TREM2-dependent coupling | Moderate support (output lower; receptor-proximal genes flat) |
+| H4 substrate selection, H7 matrix/extracellular turnover, H8 metabolism, H9 other | Weak |
+| H2 endolysosomal trafficking | **Contradictory** (lysosomal transcripts go down, not up) |
+| H6 interferon-oxysterol axis | **Contradictory** (Ch25h falls, but interferon is entirely unchanged) |
+| H5 inflammasome/seeding, Model E amyloid production | Indeterminate from RNA |
+
+**Three caveats the result rests on.**
+1. **n = 3 vs 3.** The best possible exact permutation p is 0.1. Sample-level tests (camera) give **no** pathway at FDR < 0.05; the clean-looking GSEA FDRs come from gene permutation and are optimistic.
+2. **Treatment is completely confounded with technical quality.** Every Spp1 library has more unmapped reads and more astrocyte/oligodendrocyte/pericyte carry-over. 52 of the 74 FDR-significant genes are carry-over. The microglia-intrinsic conclusions above survive this filter, and carry-over adjustment makes Apoe/Gpnmb effects *larger*, but the confound cannot be removed statistically.
+3. **Reverse causality is not excluded.** Less amyloid would itself produce a smaller DAM programme. Nothing in a single 2-month timepoint orders cause and effect.
+
+**The three experiments worth doing first.**
+1. **Plaque-type-resolved histology** on existing tissue: microglial APOE/GPNMB per plaque-contacting cell, around diffuse (6E10+, X-34-) vs compact deposits. Distinguishes "microglia supply less seeding material" from "less amyloid, so less activation".
+2. **Sequential Abeta extraction** (TBS / Triton / formic acid) to identify which amyloid pool actually fell.
+3. **SPP1 protein** (secreted full-length vs cleaved vs intracellular) plus sorted-microglia **oxysterol/sterol LC-MS**, to confirm the knockdown at protein level and test the sterol arm directly.
+
+**What could not be done here** (`reports/analyses_not_performed.md`): Reactome, KEGG, MSigDB mouse collections, CollecTRI/DoRothEA regulons and all published supplementary signature tables were unreachable from this container. GO came from the human annotation mapped by symbol; published signatures were reconstructed from main-text marker genes and are labelled as such. No animal-level pathology data were available, so no expression-to-phenotype association was tested.
