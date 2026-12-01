@@ -5,7 +5,7 @@ Scripts: `scripts/02_dataset_assessment.py`, `scripts/03_differential_expression
 ## 1. Inputs inspected
 | Input | What it is | Used? |
 |---|---|---|
-| `sorted_glia_55ZS67/data/55ZS67-expression-matrix.tsv.gz` | Facility gene-level counts (fractional, multimapper-weighted) and CPM, 12 libraries, 78,317 genes + 92 ERCC rows | Primary input. ERCC rows dropped (≤ 21 reads each). Counts rounded for DESeq2/edgeR. |
+| `sorted_glia_55ZS67/data/55ZS67-expression-matrix.tsv.gz` | Facility gene-level counts (fractional, multimapper-weighted) and CPM, 12 libraries, 78,317 genes + 92 ERCC rows | Primary input. ERCC rows dropped (at most 41 reads in any one library, 323 summed across the 12). Counts rounded for DESeq2/edgeR. |
 | `sorted_glia_55ZS67/tables/sample_sheet.tsv`, `01_QC/qc_metrics.tsv`, facility mapping stats | Sample → treatment / fraction / replicate; mapping and composition QC | Used |
 | Earlier outputs (`sorted_glia_55ZS67/*`, `publication_figures/`, `composition_confounding_analysis/`) | Earlier DE, purity, deconvolution, camera tests | Purity/deconvolution and the microglia-intrinsic flag re-used as context; **all statistics recomputed here** |
 | FASTQ / BAM | — | **Not available.** Gene-body coverage, RNA-integrity metrics, re-quantification and human APP/PSEN1 transgene reads cannot be assessed. |
@@ -17,7 +17,7 @@ The facility CPM column is not exactly count / column total × 10⁶ (max deviat
 | Item | Value | Evidence |
 |---|---|---|
 | Species / model | Mouse, 5xFAD, all animals | User-confirmed; mouse-only reference, so genotype cannot be checked from reads |
-| Sex | All male | Xist CPM ≤ 0.3 and Ddx3y ≈ 95–130 CPM in all 12 libraries |
+| Sex | All male | Xist CPM ≤ 0.27 in the six CD11b libraries and ≤ 0.79 in all 12, against Ddx3y ≈ 95–130 CPM in every library |
 | Age | 8 months at harvest | User-confirmed |
 | Intervention | **Silencing**: Spp1-targeting L2-siRNA vs non-targeting control (NTC) siRNA, 15 nmol, single ICV injection at 6 months; 2 months to harvest | User-confirmed; consistent with a partial (−43%) decrease in Spp1 mRNA. Not a knockout, not recombinant protein. |
 | Tissue / prep | Whole brain, warm enzymatic dissociation, CD11b⁺ MACS; ACSA-2⁺ MACS of the CD11b-depleted flow-through | User-confirmed |
@@ -55,9 +55,9 @@ Exact permutation over the 20 possible 3-vs-3 relabelings (`qc_metric_vs_treatme
 - Pairwise Pearson correlations of log2 CPM are ≥ 0.98 for all CD11b pairs; no outlier library.
 
 ## 6. Microglial identity and contamination
-- All six CD11b libraries are microglia: high P2ry12, Tmem119, Cx3cr1, Sall1, Hexb, Gpr34 and Csf1r. Neuronal (Snap25 ≈ 1 CPM) and astrocyte (Gfap ≈ 30, Aqp4 ≈ 3 CPM) RNA is very low. The earlier Census-reference deconvolution gives 96–99% microglial RNA.
+- All six CD11b libraries are microglia: high P2ry12, Tmem119, Cx3cr1, Sall1, Hexb, Gpr34 and Csf1r. Neuronal (Snap25 ≈ 1 CPM) and astrocyte (Gfap ≈ 30, Aqp4 ≈ 3 CPM) RNA is very low. The earlier Census-reference deconvolution gives 95.2–98.9% microglial RNA, and the three lowest values are the three Spp1 sorts (95.2, 95.7, 95.8% vs 97.1, 98.7, 98.9%).
 - **Carry-over is higher in every Spp1 sort**, with complete separation for the astrocyte (1.41×), OPC (1.32×), neuron (1.48×) and pericyte/fibroblast (1.67×) panels. Oligodendrocyte RNA is 1.9× higher on average, driven by mice 4 and 6 (Plp1 231 and 336 vs 67–117 CPM). Neutrophil RNA is high in one library only (55ZS67_6: 446 vs 23–81 CPM). BAM markers are 1.17× higher (not separated).
-- Consequence: of 74 genes at FDR < 0.05, 52 are flagged as not microglia-intrinsic by the carry-over model (Gpr37l1, Atp1a2, Slc1a2, Sparcl1, Mobp, Sox10, Plp1-axis…), and ~13 of the remaining 22 are pseudogenes or unnamed loci on the library-quality axis.
+- Consequence: of 74 genes at FDR < 0.05, 52 are flagged as not microglia-intrinsic by the carry-over model (Gpr37l1, Atp1a2, Slc1a2, Sparcl1, Mobp, Sox10, Plp1-axis…), and 11 of the remaining 22 are pseudogenes or unnamed loci, 10 of them higher, on the library-quality axis.
 
 ## 7. Spp1 expression and knockdown
 | | NTC (CPM) | Spp1-siRNA (CPM) |
@@ -73,7 +73,7 @@ Exact permutation over the 20 possible 3-vs-3 relabelings (`qc_metric_vs_treatme
 1. **n = 3 vs 3.** Exact permutation tests cannot go below p = 0.1. DESeq2 significance relies heavily on its dispersion prior. Gene-level FDR is a screening tool, and module-level and cross-method consistency matter more.
 2. **Treatment is fully confounded with library quality and glial carry-over.** Adjustment is collinear with treatment, so these effects cannot be separated statistically. Mitigations used: a microglia-intrinsic gene flag, carry-over-adjusted DESeq2 as a sensitivity analysis (3 residual df), exclusion of contamination-sensitive genes from module scores, and contamination panels reported alongside every module.
 3. **No batch information**; processing batch could coincide with arm.
-4. **One Spp1 mouse (55ZS67_5) drives a glucocorticoid/stress signature**, and one (55ZS67_6) has a neutrophil excess.
+4. **A glucocorticoid/stress signature is higher in two Spp1 mice (55ZS67_5 strongly, 55ZS67_6 moderately)** and is the largest-effect module in the dataset (mean log2FC +0.80); 55ZS67_6 also has a neutrophil excess (446 vs 23–81 CPM). CONTEXT.md reports the same stress signature in the ACSA-2 fraction, so it is unlikely to be microglia-specific biology.
 5. Bulk CD11b⁺ RNA cannot resolve microglial sub-states, BAM vs microglia, or protein activity, phosphorylation, lipid levels or flux.
 6. No per-animal pathology, so no animal-level link to the diffuse-amyloid phenotype is possible.
 7. Annotation release unstated; human transgene reads not quantifiable.

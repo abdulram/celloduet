@@ -8,13 +8,15 @@
 
 | Lower after Spp1 silencing | Unchanged |
 |---|---|
-| Lipid-associated DAM genes: Apoe -22%, Gpnmb -40%, Fabp5 -19%, Cd63, Igf1 | Core DAM / TREM2 receptor module genes |
-| ER-to-Golgi secretory transport (camera p 0.0035, among the lowest of any pathway; FDR n.s.) | SPP1's own receptors and intracellular partners |
-| Cholesterol synthesis (SREBP2 programme) and Ch25h (-30%, padj 0.011) | Fatty-acid synthesis, triglycerides, lipid droplets, FAO, PPAR |
+| Lipid-associated DAM genes: Apoe -22%, Gpnmb -40%, Fabp5 -19%, Cd63 (Igf1 too, but it is BAM-carry-over-flagged) | Core DAM genes Trem2, Tyrobp, Cst7, Itgax, Clec7a, Cd9 |
+| ER-to-Golgi secretory transport (camera p 0.0035, among the lowest of any pathway; FDR n.s.) | Interferon, inflammasome, MHC-II, proliferation |
+| Cholesterol synthesis (SREBP2 programme) and Ch25h (-30%, padj 0.011) | Fatty-acid synthesis, triglycerides, lipid-droplet coat genes, FAO, PPAR |
 | Lysosomal proteases, V-ATPase, TFEB/CLEAR targets | Endosome maturation, recycling, retromer, autophagy, LANDO |
-| | Interferon, inflammasome, MHC-II, proliferation |
+| Published lipid-droplet-microglia signatures (LDAM, ACSL1+), which overlap the APOE/lipid genes above | SPP1's own receptors and most intracellular partners (Vim and Epas1 are the exceptions; both carry-over-flagged) |
 
 Besides Spp1, only seven microglia-intrinsic protein-coding genes reach FDR < 0.05 going down (Ch25h, Fabp5, Chst1, Mrc2, Lat2, Mcoln3, H4c4) and three going up (Gpr165, Pmel, Lifr, which share no pathway and are unexplained). The directional picture above is module-level evidence, not a long list of significant genes.
+
+**The biggest single difference between the arms is not an SPP1 pathway.** A glucocorticoid/stress signature (Fkbp5, Tsc22d3, Ddit4, Klf9) is *up* with the largest effect size of any module tested (mean log2FC +0.80; GR footprint as strong as SREBP2), in 2 of the 3 treated mice, and the same signature appears in the astrocyte fraction. We treat it as a handling/systemic-stress covariate, not an SPP1 mechanism, but it is worth knowing before reading anything else.
 
 **What this means for the amyloid phenotype.** The data are most consistent with **less APOE-rich lipid and secretory output from plaque-associated microglia**, which plausibly reduces seeding and growth of diffuse deposits while leaving established compact cores alone. They are **not** consistent with the simplest "better clearance" story: neither uptake receptors nor degradation machinery goes up, and lysosomal transcripts actually go down.
 
@@ -31,7 +33,7 @@ Besides Spp1, only seven microglia-intrinsic protein-coding genes reach FDR < 0.
 
 **Three caveats the result rests on.**
 1. **n = 3 vs 3.** The best possible exact permutation p is 0.1. Sample-level tests (camera) give **no** pathway at FDR < 0.05; the clean-looking GSEA FDRs come from gene permutation and are optimistic.
-2. **Treatment is completely confounded with technical quality.** Every Spp1 library has more unmapped reads and more astrocyte/oligodendrocyte/pericyte carry-over. 52 of the 74 FDR-significant genes are carry-over. The microglia-intrinsic conclusions above survive this filter, and carry-over adjustment makes Apoe/Gpnmb effects *larger*, but the confound cannot be removed statistically.
+2. **Treatment is completely confounded with technical quality.** Every Spp1 library has more unmapped reads, and the astrocyte, OPC, neuron and pericyte marker panels separate the arms completely (oligodendrocyte and BAM panels are higher on average but overlap). 52 of the 74 FDR-significant genes are carry-over. The microglia-intrinsic conclusions above survive this filter, and carry-over adjustment makes Apoe/Gpnmb effects *larger*, but the confound cannot be removed statistically.
 3. **Reverse causality is not excluded.** Less amyloid would itself produce a smaller DAM programme. Nothing in a single 2-month timepoint orders cause and effect.
 
 **The three experiments worth doing first.**
