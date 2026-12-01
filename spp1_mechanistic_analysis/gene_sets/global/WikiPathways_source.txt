@@ -1,0 +1,4 @@
+Source: https://github.com/wikipathways/wikipathways-database (official WikiPathways repository)
+Commit: a7cf0d79aed42c916abfc8097abeba00b8c7db56 Sun Nov 29 06:48:46 2026 +0000
+Mouse pathways with 10-500 tested genes: 156
+Gene IDs: Ensembl column of *-datanodes.tsv (GeneProduct/Protein/Rna nodes)

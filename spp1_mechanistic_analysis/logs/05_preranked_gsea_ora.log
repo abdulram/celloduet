@@ -1,0 +1,53 @@
+2026-12-01 22:47:45,666 [WARNING] Duplicated values found in preranked stats: 0.25% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+all GO_BP 4159 FDR<0.05: 1229
+2026-12-01 22:51:27,810 [WARNING] Duplicated values found in preranked stats: 0.25% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+all GO_MF 696 FDR<0.05: 161
+2026-12-01 22:52:01,884 [WARNING] Duplicated values found in preranked stats: 0.25% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+all GO_CC 494 FDR<0.05: 178
+2026-12-01 22:52:26,012 [WARNING] Duplicated values found in preranked stats: 0.25% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+all Hallmark_v7.0 49 FDR<0.05: 15
+2026-12-01 22:52:29,588 [WARNING] Duplicated values found in preranked stats: 0.25% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+all WikiPathways_mouse 129 FDR<0.05: 33
+2026-12-01 22:52:36,910 [WARNING] Duplicated values found in preranked stats: 0.25% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+all HYPOTHESIS_FROZEN 180 FDR<0.05: 37
+2026-12-01 22:52:44,708 [WARNING] Duplicated values found in preranked stats: 0.27% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+intrinsic GO_BP 3643 FDR<0.05: 668
+2026-12-01 22:55:09,372 [WARNING] Duplicated values found in preranked stats: 0.27% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+intrinsic GO_MF 613 FDR<0.05: 143
+2026-12-01 22:55:34,802 [WARNING] Duplicated values found in preranked stats: 0.27% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+intrinsic GO_CC 462 FDR<0.05: 145
+2026-12-01 22:55:54,776 [WARNING] Duplicated values found in preranked stats: 0.27% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+intrinsic Hallmark_v7.0 48 FDR<0.05: 10
+2026-12-01 22:55:58,106 [WARNING] Duplicated values found in preranked stats: 0.27% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+intrinsic WikiPathways_mouse 114 FDR<0.05: 25
+2026-12-01 22:56:02,644 [WARNING] Duplicated values found in preranked stats: 0.27% of genes
+The order of those genes will be arbitrary, which may produce unexpected results.
+intrinsic HYPOTHESIS_FROZEN 161 FDR<0.05: 31
+list                database          
+down_FDR05          HYPOTHESIS_FROZEN       1
+                    Hallmark_v7.0           1
+down_p01_intrinsic  GO_CC                  10
+                    HYPOTHESIS_FROZEN       9
+                    Hallmark_v7.0           2
+up_FDR05            GO_BP                 115
+                    GO_CC                  11
+                    GO_MF                  14
+                    HYPOTHESIS_FROZEN       2
+                    Hallmark_v7.0           4
+                    WikiPathways_mouse      1
+dtype: int64
+
+real	8m25.571s
+user	20m8.656s
+sys	1m44.809s

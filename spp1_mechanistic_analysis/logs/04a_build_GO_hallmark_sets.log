@@ -1,0 +1,10 @@
+BP 4159 sets
+MF 696 sets
+CC 494 sets
+Hallmark 50 sets
+                                                 item                  value
+1         tested protein-coding genes (unique symbol)                  12087
+2 of which symbol matches a human org.Hs.eg.db symbol                  10979
+3                                       GO_db_version                 3.18.0
+4                                org.Hs.eg.db_version                 3.18.0
+5                         org.Hs.eg.db GO source date 2023-Sep11; 2023-07-27

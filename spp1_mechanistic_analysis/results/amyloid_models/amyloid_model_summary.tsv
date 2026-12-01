@@ -1,0 +1,8 @@
+model	n_modules	median_NES	n_NES_neg	n_gsea_p05	min_gsea_p	n_camera_p05	n_any_method_p05
+A_enhanced_uptake	6	-1.4296776071808397	5	3	0.0129107981220657	0	3
+B_post_uptake_degradation	7	-1.7687832783338842	7	5	0.0	0	5
+C_compaction_barrier	6	-0.025677565377165035	3	3	0.0201048951048951	0	3
+D_nucleation_aggregation	6	-1.2687301937217452	5	3	0.0	1	3
+E_reduced_production	3	-0.7194028740630019	2	0	0.1598440545808966	0	0
+F_extracellular_clearance	5	1.1916355542776895	0	1	0.0073868882733148	0	1
+G_substrate_preference	6	-0.8828436786757732	4	0	0.1268237934904601	0	0

@@ -1,0 +1,11 @@
+global camera FDR<0.05 by db:
+             GO_BP              GO_CC              GO_MF      Hallmark_v7.0 
+                 0                  0                  0                  0 
+WikiPathways_mouse 
+                 0 
+hypothesis family camera FDR<0.05 (all/intrinsic):
+< table of extent 0 x 0 >
+
+real	0m22.180s
+user	0m21.230s
+sys	0m0.693s

@@ -1,0 +1,23 @@
+# Analyses not performed, and substitutions made
+
+The network was probed on 2026-12-01 (`logs/network_probe_20261201.log`). Reachable: PyPI, Ubuntu apt, conda.anaconda.org channel indexes, `git clone` from github.com and raw.githubusercontent.com, and the CELLxGENE S3 bucket. Blocked: Bioconductor, CRAN, NCBI/PubMed, Ensembl/BioMart, MGI, HGNC, GO Consortium, EBI/QuickGO/Europe PMC, Reactome, KEGG REST, WikiPathways data server, MSigDB/Broad, OmniPath, Enrichr, STRING, UniProt, Zenodo, Figshare, journal sites (nature.com, cell.com, pnas.org, springer), bioRxiv, Crossref/doi.org, and the Galaxy Bioconductor mirrors. Bioconda builds of Bioconductor data packages (`org.Mm.eg.db`, `reactome.db`, `msigdb`, `dorothea`) are download stubs that fetch from those blocked hosts.
+
+| Requested analysis or resource | Status | Reason / what was done instead |
+|---|---|---|
+| GO BP/MF/CC enrichment | **Performed with a substitution** | Mouse GO (`org.Mm.eg.db`, GO Consortium MGI GAF) unreachable. Used **human** GO annotations from `org.Hs.eg.db` 3.18 (Debian/Ubuntu archive build; GO source date 2023-09-11), propagated with GO2ALLEGS and mapped to mouse by case-insensitive symbol identity. 10,979 of 12,087 tested protein-coding genes (91%) map. Mouse-specific genes (e.g. `H2-*`, `Ifi27l2a`, `Oasl2`) are lost and a few paralogs may be mis-mapped. This is an approximate ortholog mapping. |
+| MSigDB Hallmark | Performed | v7.0 human symbols (repo copy, mirrored earlier from GSEApy test data), mapped by symbol. Not the current MSigDB release; mouse MH collection not reachable. |
+| WikiPathways | Performed (official source) | 156 mouse pathways from the official `wikipathways/wikipathways-database` GitHub repository (commit a7cf0d7, 2026-11-29), using native Ensembl IDs. |
+| Reactome | **Not performed** | reactome.org and the `reactome.db` / `ReactomePA` data unreachable. No verified offline copy. |
+| KEGG | **Not performed** | KEGG REST blocked. `org.Hs.eg.db` contains a KEGG table frozen in 2011, which was judged too outdated to report as KEGG. |
+| MSigDB C2/C5 mouse collections | Not performed | Broad servers blocked. |
+| CollecTRI / DoRothEA TF regulons (decoupleR) | **Not performed** | OmniPath blocked. The DoRothEA GitHub repository ships only `.rds` serialized R objects, which were not loaded under the session's safety policy. Substitute: univariate-linear-model (decoupleR-ULM-style) and camera/fry tests on **curated literature target footprints** frozen in `gene_sets/` plus Hallmark pathway footprints. These are not equivalent to CollecTRI. SPI1, IRF3, IRF7, IRF8, BCL6, CEBP family, MITF-specific, EPAS1-specific and individual PPAR-isoform activities could not be inferred. |
+| STRING / interaction databases | Not performed | Blocked. The SPP1 interaction table is curated from the brief and the author's knowledge of the primary literature, and each row is flagged "verify". |
+| Published signature supplementary tables (Qiu 2023, De Schepper 2023, Nat Med 2025, Nat Commun 2025, Ulland 2017, etc.) | **Not performed as specified** | Journal sites blocked. Where a signature is well defined by main-text genes (DAM stage 1/2, MGnD, ARM, IRM, LDAM, ACSL1⁺), a marker reconstruction was frozen before enrichment and is labelled as such. The full published lists were not used and the human immunotherapy and 5xFAD-depletion signatures were not reconstructed. |
+| Bibliographic verification of cited references | Not performed | PubMed/Crossref blocked. References are cited from the author's knowledge and marked "verify". |
+| fgsea | Not available (Bioconductor blocked; not in apt) | Used gseapy 1.3.2 preranked GSEA (2,000 gene-set permutations), plus limma camera (estimated inter-gene correlation), fry and roast (9,999 rotations), and GSVA. |
+| apeglm / ashr LFC shrinkage | Not available | DESeq2 `type = "normal"` shrinkage reported. MLE log2FC with 95% Wald CI is the primary effect size. |
+| Gene-body coverage, RIN, transgene reads | Not performed | No FASTQ/BAM. |
+| Animal-level association of expression with diffuse/compact amyloid | Not performed | No per-animal pathology data provided. |
+| Within-group module–module associations (README §10) | **Not performed** | n = 3 per arm. Within-group correlations on 3 points are uninterpretable, and pooled correlations would be driven by the treatment split. Module redundancy is reported as gene overlap (Jaccard) and shared leading-edge genes. |
+| Co-expression network analysis | Not performed (by design) | Unstable at n = 6, as the brief anticipates. |
+| Ensembl annotation release | Unknown | Not stated by the facility; Ensembl unreachable to check. |
