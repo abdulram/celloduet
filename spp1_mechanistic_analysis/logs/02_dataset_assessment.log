@@ -1,0 +1,105 @@
+/home/user/celloduet/spp1_mechanistic_analysis/scripts/02_dataset_assessment.py:70: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  pw["NTC_mean"] = pw[CD11B[:3]].mean(1); pw["Spp1_mean"] = pw[CD11B[3:]].mean(1)
+/home/user/celloduet/spp1_mechanistic_analysis/scripts/02_dataset_assessment.py:70: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  pw["NTC_mean"] = pw[CD11B[:3]].mean(1); pw["Spp1_mean"] = pw[CD11B[3:]].mean(1)
+/home/user/celloduet/spp1_mechanistic_analysis/scripts/02_dataset_assessment.py:86: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  c = cpm[CD11B]; keep = (c >= 1).sum(1) >= 3
+/home/user/celloduet/spp1_mechanistic_analysis/scripts/02_dataset_assessment.py:88: Pandas4Warning: Starting with pandas version 4.0 all arguments of var will be keyword-only.
+  top = lg.var(1).sort_values(ascending=False).index[:1000]
+{
+ "n_genes_total_non_ERCC": 78317,
+ "gene_id_format": "Ensembl mouse ENSMUSG, unversioned",
+ "duplicated_gene_names": 22536,
+ "biotypes": {
+  "lncRNA": 32897,
+  "protein_coding": 21807,
+  "processed_pseudogene": 9317,
+  "TEC": 3219,
+  "miRNA": 2206,
+  "unprocessed_pseudogene": 2158,
+  "snoRNA": 1507,
+  "snRNA": 1381,
+  "transcribed_unprocessed_pseudogene": 984,
+  "transcribed_processed_pseudogene": 940,
+  "misc_RNA": 562,
+  "rRNA": 354
+ },
+ "fractional_count_entries": 86635,
+ "cpm_equals_count_over_column_total_max_abs_diff": 0.6658252906054258
+}
+                    metric      NTC_mean     Spp1_mean  exact_perm_p_two_sided  complete_separation
+0              total_reads  1.978279e+07  1.964423e+07                     0.9                False
+1     library_size_counted  1.048208e+07  8.777313e+06                     0.1                 True
+2               pct_unique  8.837667e+01  8.697667e+01                     0.1                 True
+3                pct_multi  8.860333e+00  8.950667e+00                     0.5                False
+4             pct_unmapped  2.764000e+00  4.071667e+00                     0.1                 True
+5   pct_assigned_of_unique  5.999000e+01  5.143000e+01                     0.1                 True
+6                genes_ge5  1.780633e+04  1.760967e+04                     0.6                False
+7   genes_detected_cpm_ge1  1.514500e+04  1.554900e+04                     0.1                 True
+8                 pct_mito  4.796000e+00  5.024333e+00                     0.6                False
+9                 pct_ribo  7.187000e+00  7.514000e+00                     0.4                False
+10                pct_rRNA  3.875667e-01  4.257000e-01                     0.8                False
+11      pct_protein_coding  9.153000e+01  9.119000e+01                     0.5                False
+12         pct_top20_genes  1.567667e+01  1.516000e+01                     0.1                 True
+sample                       NTC_mean  Spp1_mean  ratio_Spp1_over_NTC  complete_separation
+panel                                                                                     
+CT_OPC                          22.75      30.11                 1.32                 True
+CT_astrocyte                   287.12     404.95                 1.41                 True
+CT_endothelial                 250.30     276.44                 1.10                False
+CT_lymphocyte                    6.21       7.66                 1.23                False
+CT_monocyte                     22.99      33.87                 1.47                False
+CT_neuron                       12.19      18.02                 1.48                 True
+CT_neutrophil                   39.73     189.73                 4.78                False
+CT_oligodendrocyte             237.17     460.22                 1.94                False
+CT_pericyte_fibroblast          45.23      75.47                 1.67                 True
+ST_BAM                         320.92     376.68                 1.17                False
+ST_glucocorticoid_stress      1669.78    2150.66                 1.29                False
+ST_homeostatic_brief         17590.74   16543.99                 0.94                False
+ST_stress_exvivo_activation  19183.73   22326.96                 1.16                False
+         55ZS67_1  55ZS67_2  55ZS67_3  55ZS67_4  55ZS67_5  55ZS67_6
+gene_id                                                            
+Spp1       1607.6    2384.8    2155.8    1186.9    1023.5    1310.9
+P2ry12     1204.6    1320.9    1340.4    1323.1    1305.4    1224.3
+Tmem119     411.0     510.8     505.1     503.7     512.1     462.5
+Apoe       8324.5    9457.8    8068.3    5838.6    6299.9    8133.8
+Trem2      1911.4    1783.5    2039.1    1835.3    1866.0    1943.8
+Itgam       462.6     489.2     453.6     482.4     445.8     456.3
+Mrc1         25.1      34.1      45.1      44.2      51.2      40.2
+Gfap         30.7      29.1      29.3      32.5      27.1      33.0
+Plp1         68.1     116.9      67.3     230.6     116.4     336.2
+Snap25        0.9       0.9       0.8       0.8       0.9       1.1
+Cldn5        28.3      22.6      35.5      33.9      35.7      43.7
+     PC  var_explained                            covariate  pearson_r  perm_p
+0   PC1          0.476                         pct_unmapped      0.796     NaN
+1   PC1          0.476               pct_assigned_of_unique     -0.454     NaN
+2   PC1          0.476                             pct_mito      0.127     NaN
+3   PC1          0.476                 library_size_counted     -0.558     NaN
+4   PC1          0.476             treatment (exact perm p)        NaN     0.1
+5   PC1          0.476                 CT_astrocyte cpm_sum      0.883     NaN
+6   PC1          0.476                       ST_BAM cpm_sum      0.439     NaN
+7   PC1          0.476               CT_endothelial cpm_sum      0.882     NaN
+8   PC1          0.476           CT_oligodendrocyte cpm_sum      0.908     NaN
+9   PC1          0.476  ST_stress_exvivo_activation cpm_sum      0.295     NaN
+10  PC1          0.476     ST_glucocorticoid_stress cpm_sum      0.433     NaN
+11  PC2          0.180                         pct_unmapped      0.446     NaN
+12  PC2          0.180               pct_assigned_of_unique     -0.819     NaN
+13  PC2          0.180                             pct_mito      0.707     NaN
+14  PC2          0.180                 library_size_counted     -0.708     NaN
+15  PC2          0.180             treatment (exact perm p)        NaN     0.5
+16  PC2          0.180                 CT_astrocyte cpm_sum      0.415     NaN
+17  PC2          0.180                       ST_BAM cpm_sum      0.302     NaN
+18  PC2          0.180               CT_endothelial cpm_sum     -0.169     NaN
+19  PC2          0.180           CT_oligodendrocyte cpm_sum     -0.214     NaN
+20  PC2          0.180  ST_stress_exvivo_activation cpm_sum      0.447     NaN
+21  PC2          0.180     ST_glucocorticoid_stress cpm_sum      0.716     NaN
+22  PC3          0.135                         pct_unmapped     -0.130     NaN
+23  PC3          0.135               pct_assigned_of_unique      0.271     NaN
+24  PC3          0.135                             pct_mito     -0.583     NaN
+25  PC3          0.135                 library_size_counted      0.265     NaN
+26  PC3          0.135             treatment (exact perm p)        NaN     1.0
+27  PC3          0.135                 CT_astrocyte cpm_sum      0.035     NaN
+28  PC3          0.135                       ST_BAM cpm_sum     -0.785     NaN
+29  PC3          0.135               CT_endothelial cpm_sum     -0.116     NaN
+30  PC3          0.135           CT_oligodendrocyte cpm_sum      0.359     NaN
+31  PC3          0.135  ST_stress_exvivo_activation cpm_sum      0.815     NaN
+32  PC3          0.135     ST_glucocorticoid_stress cpm_sum     -0.126     NaN

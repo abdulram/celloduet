@@ -1,0 +1,21 @@
+{
+ "n_genes_total_non_ERCC": 78317,
+ "gene_id_format": "Ensembl mouse ENSMUSG, unversioned",
+ "duplicated_gene_names": 22536,
+ "biotypes": {
+  "lncRNA": 32897,
+  "protein_coding": 21807,
+  "processed_pseudogene": 9317,
+  "TEC": 3219,
+  "miRNA": 2206,
+  "unprocessed_pseudogene": 2158,
+  "snoRNA": 1507,
+  "snRNA": 1381,
+  "transcribed_unprocessed_pseudogene": 984,
+  "transcribed_processed_pseudogene": 940,
+  "misc_RNA": 562,
+  "rRNA": 354
+ },
+ "fractional_count_entries": 86635,
+ "cpm_equals_count_over_column_total_max_abs_diff": 0.6658252906054258
+}

@@ -1,0 +1,10 @@
+file	content	use
+sorted_glia_55ZS67/data/55ZS67-expression-matrix.tsv.gz	facility gene-level counts (fractional, multimapper-weighted) and CPM; 12 libraries; ERCC rows dropped	used (primary input)
+sorted_glia_55ZS67/tables/sample_sheet.tsv	sample -> treatment, fraction, replicate, sex call	used
+sorted_glia_55ZS67/01_QC/qc_metrics.tsv	facility mapping stats + derived QC	used
+sorted_glia_55ZS67/data/55ZS67-mapping-stats-reads.csv	facility mapping stats	cross-checked
+sorted_glia_55ZS67/02_purity_celltyping/*	earlier marker/deconvolution purity estimates (CELLxGENE Census reference)	re-used for purity context; independently re-checked with frozen marker panels
+sorted_glia_55ZS67/tables/CD11b_microglia_intrinsic_genes.tsv	earlier per-gene carry-over flag	used as a sensitivity filter
+sorted_glia_55ZS67/data/h.all.v7.0.symbols.gmt	MSigDB Hallmark v7.0 human symbols (GSEApy test-data mirror)	used for global enrichment
+data/VT3YXB-expression-matrix.tsv	dura companion dataset	not used (different tissue; genotype confounded with processing)
+FASTQ/BAM	raw reads	NOT AVAILABLE: gene-body coverage, transgene reads and re-quantification impossible
