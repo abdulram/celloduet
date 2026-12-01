@@ -393,7 +393,7 @@ def fig8():
     box(5, 6.45, 5.6, 0.9, "Dampened DAM / MGnD activation programme (Spp1 removed from signatures)\n" + nes("ST_DAM_brief_noSpp1") + "; homeostatic genes and Trem2/Tyrobp/Cst7/Itgax flat", "rna_down")
     box(1.85, 4.65, 3.2, 1.05, "Lysosome / V-ATPase / CLEAR targets ↓\n" + nes("H2_V_ATPase_acidification") + "\nTREM2-ITAM proximal ↓ (fry p 0.01)", "rna_down")
     box(5, 4.65, 3.0, 1.05, "Sterol synthesis (SREBP2) ↓\nCh25h ↓ (padj 0.011), Insig1/Ldlr ↓\n" + nes("H3a_cholesterol_biosynthesis_enzymes"), "rna_down")
-    box(8.3, 4.65, 3.2, 1.05, "Lipid-associated DAM arm ↓\nApoe, Gpnmb, Fabp5, Lpl, Igf1, Cd63\nER→Golgi secretion ↓ (camera p 0.003)", "rna_down")
+    box(8.3, 4.65, 3.2, 1.05, "Lipid-associated DAM arm ↓\nApoe, Gpnmb, Fabp5, Lpl, Igf1, Cd63\nER→Golgi secretion ↓ (camera p 0.004, FDR n.s.)", "rna_down")
     box(1.85, 2.55, 3.2, 0.95, "Less APOE/lipoprotein and\nsecreted DAM cargo near plaques\n(prediction: protein/lipid level)", "lit")
     box(5, 2.55, 3.0, 0.95, "Less 25-HC / altered sterol tone?\n(oxysterols not measured)", "lit")
     box(8.3, 2.55, 3.2, 0.95, "Reduced seeding / growth of\ndiffuse (APOE-rich) deposits?\nModel D (hypothesis)", "lit")

@@ -9,7 +9,7 @@
 | Lower after Spp1 silencing | Unchanged |
 |---|---|
 | Lipid-associated DAM genes: Apoe -22%, Gpnmb -40%, Fabp5 -19%, Cd63, Igf1 | Core DAM / TREM2 receptor module genes |
-| ER-to-Golgi secretory transport (strongest sample-level signal, camera p 0.003) | SPP1's own receptors and intracellular partners |
+| ER-to-Golgi secretory transport (camera p 0.0035, among the lowest of any pathway; FDR n.s.) | SPP1's own receptors and intracellular partners |
 | Cholesterol synthesis (SREBP2 programme) and Ch25h (-29%, padj 0.011) | Fatty-acid synthesis, triglycerides, lipid droplets, FAO, PPAR |
 | Lysosomal proteases, V-ATPase, TFEB/CLEAR targets | Endosome maturation, recycling, retromer, autophagy, LANDO |
 | | Interferon, inflammasome, MHC-II, proliferation |
