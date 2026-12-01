@@ -53,7 +53,7 @@ def fig1():
     im = ax.imshow(cor.values, cmap=LinearSegmentedColormap.from_list("seq", ["#cce3fd", "#519ced", "#0e3d7e"]), vmin=cor.values[np.triu_indices(6, 1)].min(), vmax=cor.values[np.triu_indices(6, 1)].max())
     ax.set_xticks(range(6)); ax.set_yticks(range(6)); ax.set_xticklabels([lab[s] for s in CD11B], rotation=90, fontsize=6.5); ax.set_yticklabels([lab[s] for s in CD11B], fontsize=6.5)
     for sp in ax.spines.values(): sp.set_visible(False)
-    cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04); cb.ax.tick_params(labelsize=6); cb.ax.set_title("r", fontsize=7)
+    cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04); cb.ax.tick_params(labelsize=6); cb.ax.set_title("r", fontsize=6.5, pad=3)
     ax.set_title("Sample correlation", loc="left"); panel(ax, "b")
     save_table(cor.reset_index(), "fig1b_correlation")
     # c Spp1
