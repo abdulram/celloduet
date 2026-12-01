@@ -90,6 +90,7 @@ Enhanced uptake (A), enhanced degradation (B) and enhanced extracellular proteol
 - **Statistical fragility:** no camera FDR-significant module; 2/3-mouse consistency for DAM and SREBP2 modules.
 - **Technical confounding:** treatment coincides with library quality and carry-over. The intrinsic-gene analysis and the larger carry-over-adjusted effects argue against a pure artefact but cannot exclude one.
 - **Interferon unchanged** removes support for the H6 route.
+- **Partial loss of blindness.** 15 of the 136 H1-H9 modules overlap by >= 50% with gene sets tested in earlier sessions on this dataset, including two that carry the headline conclusions: TREM2-dependent DAM targets (93% overlap with a DAM set tested earlier) and cholesterol biosynthesis enzymes (68%). The CONTEXT.md handover also stated that Gpnmb, Ch25h, Apoe and Fabp5 were lower and that SREBP2 targets leaned down. Those specific directions were therefore known before freezing, even though the module definitions, the statistics and every result here were produced afresh. Per-module overlap and a blind/partly-seen/not-blind flag are in `gene_sets/hypothesis_gene_sets.tsv`. The genuinely blind findings are the lysosomal/V-ATPase/CLEAR decrease, the ER-to-Golgi secretory decrease, the absence of any interferon or inflammasome change, and the uncoupling pattern across DAM components.
 
 ## Q12. Most efficient discriminating experiments
 Ranked (full list: `results/candidate_validation_targets.tsv`):
