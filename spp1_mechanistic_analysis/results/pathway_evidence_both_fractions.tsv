@@ -1,0 +1,13 @@
+pathway	mg_n	mg_pct_down	mg_signP_vs_bg	mg_wilcoxP	mg_permP	ac_n	ac_pct_down	ac_signP_vs_bg	ac_wilcoxP	ac_permP	mg_cameraP	mg_cameraFDR
+Cholesterol biosynthesis	19	95	7.9e-05	7.7e-06	0.2	19	5	3.8e-05	6.2e-09	0.1	0.139	0.909
+SREBP2 targets	19	95	7.9e-05	7.9e-07	0.3	19	5	3.8e-05	3.3e-08	0.1	0.137	0.664
+Lysosomal proteases	11	91	1.2e-02	7.1e-05	0.2	12	67	3.9e-01	4.7e-01	0.8	0.166	0.909
+V-ATPase	19	89	7.5e-04	2.0e-05	0.1	19	0	1.8e-06	1.2e-06	0.1	0.063	0.909
+TFEB/CLEAR targets	30	83	3.4e-04	2.4e-05	0.4	30	27	1.0e-02	3.4e-04	0.2	0.296	0.909
+DAM, Spp1 removed	9	100	3.9e-03	1.3e-04	0.2	9	78	1.8e-01	1.5e-02	0.3	0.097	0.289
+APOE/lipoprotein	10	80	1.1e-01	9.9e-03	0.3	10	50	1.0e+00	5.8e-01	0.8	0.399	0.909
+Oxysterol enzymes	3	100	2.5e-01	6.4e-02	0.1	6	33	4.5e-01	4.1e-01	0.5	0.077	0.909
+CTRL homeostatic	6	67	6.9e-01	3.0e-01	0.7	6	100	3.1e-02	2.8e-04	0.2	0.602	0.708
+CTRL interferon	30	63	2.0e-01	4.2e-01	0.9	24	29	4.3e-02	4.4e-03	0.3	0.819	0.995
+CTRL inflammasome	7	71	4.5e-01	4.8e-01	0.4	6	33	4.5e-01	7.6e-01	0.9	0.747	0.995
+CTRL glucocorticoid	8	0	3.4e-03	4.1e-05	0.2	8	0	3.8e-03	9.4e-06	0.1	0.06	0.289

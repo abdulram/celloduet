@@ -1,0 +1,13 @@
+pathway	n_genes	n_down	pct_down	mean_log2FC	n_padj05	sign_test_p	perm_p	best_of_10_splits
+Cholesterol biosynthesis	19	18	95	-0.149	0	0.0001	0.2	False
+SREBP2 targets	19	18	95	-0.181	0	0.0001	0.3	False
+Lysosomal proteases	11	10	91	-0.11	0	0.0117	0.2	False
+V-ATPase	19	17	89	-0.085	0	0.0007	0.1	True
+TFEB/CLEAR targets	30	25	83	-0.065	0	0.0003	0.4	False
+DAM (no Spp1)	8	8	100	-0.209	0	0.0078	0.2	False
+APOE/lipoprotein	8	8	100	-0.228	0	0.0078	0.1	True
+Oxysterol enzymes	3	3	100	-0.222	1	0.25	0.1	True
+CONTROL: homeostatic	6	4	67	-0.032	0	0.6875	0.7	False
+CONTROL: interferon	17	12	71	-0.039	0	0.1435	0.8	False
+CONTROL: inflammasome	7	5	71	0.01	0	0.4531	0.4	False
+CONTROL: glucocorticoid	4	0	0	0.659	0	0.125	0.2	False
