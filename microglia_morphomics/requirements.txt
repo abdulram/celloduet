@@ -1,0 +1,18 @@
+# Verified to install and import together on Python 3.12 (2026-12-04, linux x86_64, CPU only).
+# Official morphology method implementations
+cajal==2.0.3
+tmd==2.4.3
+pot==0.9.7.post1
+# Imaging I/O and lazy processing
+bioio==4.0.1
+tifffile==2026.11.26
+zarr==3.4.2
+dask==2026.11.0
+# Image analysis / graphs / tables
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+skan==0.13.1
+networkx==3.7
+pandas==3.1.2
+# Format readers (bioio-czi / bioio-lif / bioio-ome-tiff) are added once P0 identifies the format.
