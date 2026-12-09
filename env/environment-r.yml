@@ -1,0 +1,22 @@
+name: celloduet-r
+channels: [conda-forge, bioconda]
+dependencies:
+  - r-base=4.4
+  - r-data.table
+  - r-matrix
+  - r-ggplot2
+  - r-remotes
+  - r-msigdbr
+  - r-hdf5r
+  - bioconductor-edger
+  - bioconductor-limma
+  - bioconductor-deseq2
+  - bioconductor-variancepartition
+  - bioconductor-mast
+  - bioconductor-fgsea
+  - bioconductor-clusterprofiler
+  - bioconductor-reactomepa
+  - bioconductor-org.hs.eg.db
+  - bioconductor-singlecellexperiment
+  - bioconductor-scdblfinder
+  - bioconductor-aucell

@@ -1,0 +1,78 @@
+{
+ "immune_global_clusters": [
+  "10",
+  "6",
+  "19",
+  "20"
+ ],
+ "_note": "Global Leiden res 1.0 (scripts/04_qc.py). 10 = myeloid (pan-myeloid 0.57); 6 = T/NK + myeloid; 19 = myeloid + oligodendrocyte signal; 20 = myeloid + astrocyte signal. 19/20 are included for within-subset contamination scoring.",
+ "scrublet_failed_libraries": [
+  "GSM4982088",
+  "GSM4982099",
+  "GSM4982104"
+ ],
+ "subcluster_calls": {
+  "microglia": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "7",
+   "9",
+   "15"
+  ],
+  "BAM": [
+   "6"
+  ],
+  "monocyte": [
+   "17"
+  ],
+  "T_NK": [
+   "0"
+  ],
+  "exclude_doublet": [
+   "1",
+   "10",
+   "12",
+   "14",
+   "18"
+  ],
+  "exclude_unclear": [
+   "8",
+   "11",
+   "13",
+   "16"
+  ]
+ },
+ "_subcluster_note": "results/tables/01_myeloid_subcluster_pct_expressing.tsv. Doublet clusters = off-target lineage markers >=39% plus high median UMI (1289-1883 vs ~600-950). 11 = SALL1/OLFML3+ but CSF1R/C1QB/PTPRC <=5%: identity unclear, excluded.",
+ "offtarget_rule": {
+  "endothelial": [
+   "CLDN5",
+   "FLT1"
+  ],
+  "mural": [
+   "ACTA2",
+   "PDGFRB"
+  ],
+  "fibroblast": [
+   "DCN",
+   "COL1A2"
+  ],
+  "astrocyte": [
+   "GFAP",
+   "AQP4",
+   "SLC1A2"
+  ],
+  "neuron": [
+   "SNAP25",
+   "SYT1",
+   "RBFOX3"
+  ],
+  "oligodendrocyte": [
+   "MBP",
+   "PLP1",
+   "MOBP"
+  ],
+  "_rule": "flag nucleus if it has counts in >=2 genes of any one panel"
+ }
+}

@@ -1,0 +1,26 @@
+donor	region	diagnosis	BAM	T_NK	microglia	monocyte
+AD 1	Hippocampus	AD	92	96	320	5
+AD 2	Hippocampus	AD	30	10	249	2
+AD 3	Hippocampus	AD	43	16	283	8
+AD 4	Hippocampus	AD	99	61	136	7
+AD 4	Superior frontal cortex	AD	43	27	334	3
+AD 5	Hippocampus	AD	9	12	144	4
+AD 5	Superior frontal cortex	AD	28	19	241	6
+AD 6	Hippocampus	AD	19	4	66	0
+AD 6	Superior frontal cortex	AD	62	12	343	4
+AD 7	Hippocampus	AD	25	17	139	4
+AD 7	Superior frontal cortex	AD	9	13	126	4
+AD 8	Hippocampus	AD	7	2	31	0
+AD 9	Hippocampus	AD	123	24	1842	3
+NCI 1	Hippocampus	NCI	25	46	157	6
+NCI 1	Superior frontal cortex	NCI	13	33	112	6
+NCI 2	Hippocampus	NCI	8	5	30	1
+NCI 3	Hippocampus	NCI	43	19	68	7
+NCI 4	Hippocampus	NCI	41	25	153	4
+NCI 5	Hippocampus	NCI	42	16	134	2
+NCI 6	Hippocampus	NCI	15	9	65	2
+NCI 6	Superior frontal cortex	NCI	29	13	104	8
+NCI 7	Hippocampus	NCI	48	38	115	9
+NCI 7	Superior frontal cortex	NCI	51	58	118	24
+NCI 8	Hippocampus	NCI	44	6	370	12
+NCI 8	Superior frontal cortex	NCI	14	12	172	18
