@@ -44,7 +44,7 @@ for i in range(len(rows)):
 a.set_title('E  Non-microglial marker panels (summed CPM)'); a.spines[:].set_visible(False)
 cb=fig.colorbar(im,ax=a,fraction=0.04,pad=0.02); cb.set_label('log2 vs median sample',color=INK2); cb.outline.set_visible(False)
 # F volcano Cd33 vs Luc (no S11)
-r=pd.read_csv('DE_Cd33_vs_LucnoS11.csv',index_col=0).dropna(subset=['padj'])
+r=pd.read_csv('DE_Cd33_vs_Luc_noS11.csv',index_col=0).dropna(subset=['padj'])
 a=ax[1,2]; y=-np.log10(r.padj.clip(lower=1e-30)); sig=r.padj<0.05
 a.scatter(r.log2FoldChange[~sig],y[~sig],s=6,color='#c8c8c8',lw=0)
 a.scatter(r.log2FoldChange[sig],y[sig],s=22,color=COL['Cd33'],edgecolor='white',lw=1,zorder=3)
