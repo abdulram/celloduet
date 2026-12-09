@@ -1,0 +1,26 @@
+donor	region	mg_like	bam_like
+AD 1	Hippocampus	113	112
+AD 2	Hippocampus	27	13
+AD 3	Hippocampus	15	19
+AD 4	Hippocampus	8	164
+AD 4	Superior frontal cortex	195	153
+AD 5	Hippocampus	15	11
+AD 5	Superior frontal cortex	146	26
+AD 6	Hippocampus	3	4
+AD 6	Superior frontal cortex	63	103
+AD 7	Hippocampus	2	11
+AD 7	Superior frontal cortex	9	13
+AD 8	Hippocampus	3	4
+AD 9	Hippocampus	458	213
+NCI 1	Hippocampus	45	37
+NCI 1	Superior frontal cortex	32	31
+NCI 2	Hippocampus	0	1
+NCI 3	Hippocampus	21	76
+NCI 4	Hippocampus	13	114
+NCI 5	Hippocampus	16	260
+NCI 6	Hippocampus	2	18
+NCI 6	Superior frontal cortex	9	48
+NCI 7	Hippocampus	12	89
+NCI 7	Superior frontal cortex	8	176
+NCI 8	Hippocampus	3	9
+NCI 8	Superior frontal cortex	13	53
