@@ -1,0 +1,20 @@
+interaction_input.csv 3cf0ceace45dcb42478f0e6a7be9a50104794eac68d731f7c82d4c13325175ab
+complex_input.csv c761b75f5438d5b23f9fefa5ddaac84acb127fe5dd72fe931d5c07d8a557b362
+protein_input.csv 322f277963ca2fc879c97660eb1409478603a3d2d7442c6606bce79a45f14ae2
+gene_input.csv 538fff62a77d9077e0307337552bed087817632da015c620f17666d088066623
+CellPhoneDB v5 interactions: 2911
+after is_ppi: 1878
+after directionality filter: 1717
+swapped to ligand-first: 22 ; dropped (gene unmapped): 0
+curated rows: 6 ; duplicates removed: 1 ; final interactions: 1722
+mode
+diffusion-dependent    1367
+contact-dependent       355
+interactions with an integrin receptor: 249
+SPP1 pairs: ITGA4+ITGB1; ITGA9+ITGB1; ITGAV+ITGB3; CD44; ITGAV+ITGB1; ITGAV+ITGB5
+APOE pairs: TREM2+TYROBP; LRP1; LDLR
+CSF1 pairs: CSF1R
+IL34 pairs: CSF1R
+PDGFB pairs: PDGFRA; PDGFRA+PDGFRB; PDGFRB
+UniProt from CytoSignal fallback table: [{'gene_name': 'LDLR', 'uniprot': 'P01130'}, {'gene_name': 'LRP1', 'uniprot': 'Q07954'}]
+genes: 1082 ; still without UniProt: []

@@ -1,0 +1,7 @@
+add_id,ligand_genes,receptor_genes,mode,reason_added,evidence_type,pmid,doi,note
+CUR01,SPP1,CD44,diffusible,absent from CellPhoneDB v5 (present in v2); De Schepper 2023 implicates SPP1 in perivascular-macrophage signalling,direct binding + chemotaxis (mouse/human cell lines),8560266,10.1126/science.271.5248.509,"Weber 1996. Later work ties binding to CD44 variant isoforms; RNA-level CD44 cannot resolve isoforms (limitation)"
+CUR02,SPP1,ITGAV+ITGB1,diffusible,absent from CellPhoneDB v5; integrin complexes dropped by CytoSignal DB (F1),purified-protein binding (Kd 18 nM in Mn2+) + adhesion,7592829,10.1074/jbc.270.44.26232,Hu 1995; adhesion corroborated by Liaw 1995 (PMID 7532190; doi 10.1172/JCI117718)
+CUR03,SPP1,ITGAV+ITGB5,diffusible,absent from CellPhoneDB v5,purified-protein binding (Kd 48 nM in Mn2+) + adhesion,7592829,10.1074/jbc.270.44.26232,Hu 1995; Liaw 1995 (PMID 7532190)
+CUR04,APOE,LRP1,diffusible,absent from CellPhoneDB v5 (v5 has APOE-TREM2 only),cross-linking of apoE liposomes to cell-surface LRP,2779654,10.1038/341162a0,Beisiegel 1989; lipidation-dependent
+CUR05,APOE,LDLR,diffusible,absent from CellPhoneDB v5,competitive binding to LDL receptors on fibroblasts,6313652,NA (JBC 258:12341; no DOI in PubMed),Innerarity 1983; lipid-bound apoE only
+CUR06,HLA-DRA+HLA-DRB1,CD4,contact,MHC-II absent from CellPhoneDB v2 and v5 for CD4; BAMs are MHC-II high,CD4-class II cell adhesion,2823150,10.1038/330256a0,Doyle & Strominger 1987; HLA-DR used as representative class II
