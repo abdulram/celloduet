@@ -62,7 +62,15 @@ for reg in regions:
     fn = os.path.join(tmp, f"{reg}-10X-raw.h5ad")
     if not os.path.exists(fn):
         log(reg, "downloading")
-        subprocess.run(["curl", "-s", "-S", "--retry", "4", "-o", fn, MAT.format(r=reg)], check=True)
+        part = fn + ".part"   # download to .part, resume on resets, rename only when complete
+        for attempt in range(8):
+            r = subprocess.run(["curl", "-s", "-S", "--retry", "4", "-C", "-", "-o", part, MAT.format(r=reg)])
+            if r.returncode == 0: break
+            log(reg, f"download interrupted (curl {r.returncode}); resuming, attempt {attempt + 2}")
+            time.sleep(10 * (attempt + 1))
+        else:
+            raise SystemExit(f"{reg}: download failed after retries")
+        os.rename(part, fn)
     f = h5py.File(fn, "r")
     obs_cells = strings(f["obs"]["cell_label"])
     genes = strings(f["var"]["gene_symbol"])
