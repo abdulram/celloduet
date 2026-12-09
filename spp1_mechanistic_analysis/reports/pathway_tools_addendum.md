@@ -56,3 +56,54 @@ Running the proper tools did not rescue the pathway claims; it sharpened them.
 - The lipid/sterol and lysosomal set-level claims remain **unsupported** by every correlation-aware method (camera FDR 0.29–0.91; decoupleR consensus p 0.30–0.38).
 - Two of the strongest raw footprint signals (TGF-β, hypoxia) are **carry-over artifacts**, which only became visible with the intrinsic-gene control.
 - One new, defensible signal: **PI3K, JAK-STAT and WNT pathway activity lower, NF-κB higher**, from a published footprint model, surviving the carry-over control at BH < 0.05 — though still on gene-level p-values, with sample permutation at its n=3v3 floor.
+
+---
+
+# MMP investigation (2026-12-09)
+
+Full table: `results/mmp_timp_full_table.tsv`. Figure: `figures/skeptic/mmp_investigation.png`.
+
+## Most MMPs are not expressed in these microglia
+Of 22 Mmp genes, **11 are flat zero** (Mmp1a, Mmp1b, Mmp3, Mmp7, Mmp10, Mmp13, Mmp20, Mmp21, Mmp27, and Mmp16/Mmp24 at <0.2 CPM). Only six MMP/TIMP genes clear 10 counts in all six libraries: Timp2 (1,011 CPM), Mmp14 (38), Timp3 (31), Mmp12 (24), Mmp2 (11).
+
+| Gene | CD11b CPM | log2FC | p | padj | intrinsic | r carry-over | r neutrophil |
+|---|---|---|---|---|---|---|---|
+| Timp2 | 1011 | −0.10 | 0.18 | 1.00 | yes | −0.52 | 0.07 |
+| Mmp14 | 38 | −0.02 | 0.90 | 1.00 | yes | 0.35 | 0.45 |
+| Timp3 | 31 | +0.44 | 0.0008 | 0.091 | **no** | **0.92** | 0.67 |
+| Mmp12 | 24 | +0.33 | 0.036 | 0.73 | yes | **0.87** | 0.83 |
+| Mmp2 | 11 | +0.18 | 0.35 | 1.00 | yes | 0.39 | −0.12 |
+
+Nothing reaches FDR. The two that move nominally (Timp3, Mmp12) both track the contamination axis.
+
+## Mmp9 specifically: a neutrophil readout, not a microglial measurement
+Raw counts per CD11b library: NTC 8, 21, 27 | Spp1 7, 18, **69**. Mean 2.6 CPM. In ACSA-2, 0–1 counts total.
+
+The apparent +0.94 log2FC (p 0.33, padj 1.00) is carried entirely by mouse 6, the animal with the neutrophil excess (446 vs 23–81 CPM neutrophil panel).
+
+| Correlation of Mmp9 with | r |
+|---|---|
+| neutrophil marker panel | **0.93** |
+| S100a8 / S100a9 | 0.93 / 0.92 |
+| Retnlg / Ngp / Camp | 0.94 / 0.88 / 0.91 |
+| Lcn2 / Ltf | 0.92 / 0.94 |
+
+MMP9 is a neutrophil secondary/tertiary-granule protein. Its signal here is contaminating granulocyte RNA.
+
+**There was also no power to detect it.** Of 2,268 tested genes with baseMean between 0.5 and 20 — the band Mmp9 sits in — **zero** reached padj < 0.05. At this depth the experiment cannot resolve any fold change in Mmp9, in either direction.
+
+## This retracts part of the earlier H7 claim
+I previously reported the extracellular Aβ-degrading protease module as nominally higher (NES +1.68, p 0.007). Gene by gene:
+
+| Gene | log2FC | status |
+|---|---|---|
+| Mmp9 | +0.94 | neutrophil contamination (r 0.93) |
+| Ace | +0.35 | non-intrinsic, r carry-over 0.78 |
+| Ece1 | +0.16 | non-intrinsic, r carry-over 0.76 |
+| Mmp2, Ide, Mmp14, Prep | −0.02 to +0.18 | intrinsic, all flat |
+| **Mme (neprilysin)** | — | **0.11 CPM, not testable** |
+
+The module's positive score came from the three contamination-linked genes; every microglia-intrinsic member is flat, and neprilysin — the single most important Aβ-degrading peptidase — is not expressed at a measurable level in these cells. **The protease arm of H7 is withdrawn.**
+
+## Implication for the SPP1 hypothesis
+MMP cleavage of osteopontin (exposing the SVVYGLR integrin-binding site) is a real and mechanistically relevant process, and MMP9 degrades Aβ. But this dataset cannot speak to it: microglia are not the brain's main MMP9 source, MMP9 is regulated largely post-transcriptionally and secreted as an inactive zymogen, and the transcript here is a contamination proxy. If MMP activity matters to the model, measure it directly — gelatin zymography or an activity assay on tissue/CSF, plus full-length versus cleaved SPP1 by western — not by RNA.
