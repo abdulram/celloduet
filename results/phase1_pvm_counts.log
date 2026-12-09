@@ -1,0 +1,10 @@
+nuclei in membership file: 6013346; Micro-PVM_1 nuclei: 7909 (matched in metadata: 7909)
+median UMI per PVM nucleus: 5351.0
+donors with any PVM: 84 | donor-region units: 528
+PVM per donor (all regions): {'count': 84.0, 'mean': 94.2, 'std': 77.4, 'min': 12.0, '25%': 42.0, '50%': 63.0, '75%': 125.2, 'max': 389.0}
+PVM per donor-region: {'count': 528.0, 'mean': 15.0, 'std': 14.0, 'min': 1.0, '25%': 6.0, '50%': 10.0, '75%': 19.0, 'max': 93.0}
+per region, median PVM per donor: {'AnG': 6.0, 'DFC': 12.0, 'FI': 19.0, 'HIP': 8.5, 'ITG': 8.0, 'LEC': 7.0, 'MEC': 14.0, 'MTG': 13.0, 'STG': 8.0, 'V1C': 8.0}
+donor-region units with >= 5 PVM: 450 | donors with >= 5 summed: 84
+donor-region units with >= 10 PVM: 294 | donors with >= 10 summed: 84
+donor-region units with >= 20 PVM: 124 | donors with >= 20 summed: 80
+donor-region units with >= 50 PVM: 16 | donors with >= 50 summed: 55
