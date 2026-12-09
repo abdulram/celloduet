@@ -1,6 +1,6 @@
-# Phase 1: the checker (proposal, for approval and then freezing)
+# Phase 1: the checker — FROZEN v1 (approved by the researcher 2026-12-09)
 
-*Draft 2026-12-09. Nothing here is frozen until the researcher approves it. Once frozen, a threshold changes only through a dated decision-log entry made **before** looking at any data it would affect.*
+*FROZEN v1, 2026-12-09 (decision D12). A threshold changes only through a dated decision-log entry made **before** looking at any data it would affect. One exception was approved with the freeze: §3 calibration (null splits, scrambled sections, simulations, CytoSignal reproduction) may show that a threshold cannot hold its target FPR or power. Because calibration uses only null or simulated data, the threshold may then be revised once, recorded as v2, before any discovery test runs.*
 
 ## 0. What the checker has to work with (from Phase 0)
 

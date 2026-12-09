@@ -1,0 +1,23 @@
+accepted seed: 9
+inputs sha256: {'mr_donor.csv': '47d17b539675506cbadf9746c55632c8db284941d8a0d2fb9fc67a75c863def7', 'mr_disease.csv': 'c7cfedf608cd5d3d779383e32648b2764cf9b6732acb64a70e50a623123102b0'}
+output sha256: 08be60aa66fa512bd370975ac4d6b7e4cded433c3ba5f5722b2cb391fe97e88e
+              E4  female  caa_any  caa_modsev
+set                                          
+discovery  0.311   0.623    0.590       0.443
+holdout    0.261   0.609    0.652       0.478
+           donor_age_value  PMI
+set                            
+discovery             90.0  7.0
+holdout               89.0  6.2
+set           discovery  holdout
+ADNC                            
+High                 30       12
+Intermediate         15        6
+Low                   9        3
+Not AD                7        2
+set                discovery  holdout
+Overall CAA Score                    
+Mild                       9        4
+Moderate                  26       10
+Not identified            25        8
+Severe                     1        1
