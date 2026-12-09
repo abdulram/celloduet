@@ -1,0 +1,99 @@
+celltype	donor	region	median_contam
+BAM	AD 1	Hippocampus	0.0627024031177212
+BAM	AD 2	Hippocampus	0.05496502862488625
+BAM	AD 3	Hippocampus	0.0494048417086657
+BAM	AD 4	Hippocampus	0.0246799685958574
+BAM	AD 4	Superior frontal cortex	0.122973632994679
+BAM	AD 5	Hippocampus	0.0237753249658739
+BAM	AD 5	Superior frontal cortex	0.117151369677113
+BAM	AD 6	Hippocampus	0.00998887080651736
+BAM	AD 6	Superior frontal cortex	0.076745269023893
+BAM	AD 7	Hippocampus	0.0152581766313471
+BAM	AD 7	Superior frontal cortex	0.0830216967589036
+BAM	AD 8	Hippocampus	0.0197451425621559
+BAM	AD 9	Hippocampus	0.110207161658239
+BAM	NCI 1	Hippocampus	0.0620341523327786
+BAM	NCI 1	Superior frontal cortex	0.108757357747265
+BAM	NCI 2	Hippocampus	0.0046086264218335
+BAM	NCI 3	Hippocampus	0.0342038639565344
+BAM	NCI 4	Hippocampus	0.0990938151403587
+BAM	NCI 5	Hippocampus	0.05019214278999655
+BAM	NCI 6	Hippocampus	0.0115608555985045
+BAM	NCI 6	Superior frontal cortex	0.099488461160206
+BAM	NCI 7	Hippocampus	0.03858530067326085
+BAM	NCI 7	Superior frontal cortex	0.113268437055875
+BAM	NCI 8	Hippocampus	0.061339120982006
+BAM	NCI 8	Superior frontal cortex	0.1460151561637685
+T_NK	AD 1	Hippocampus	0.020448356162459852
+T_NK	AD 2	Hippocampus	0.1300914296840125
+T_NK	AD 3	Hippocampus	0.007707113965644445
+T_NK	AD 4	Hippocampus	0.00725884740405635
+T_NK	AD 4	Superior frontal cortex	0.0104849810226494
+T_NK	AD 5	Hippocampus	0.0503519607535213
+T_NK	AD 5	Superior frontal cortex	0.262498037669995
+T_NK	AD 6	Hippocampus	0.0032079439803727
+T_NK	AD 6	Superior frontal cortex	0.010290453500160834
+T_NK	AD 7	Hippocampus	0.0128100788866595
+T_NK	AD 7	Superior frontal cortex	0.00839705318808016
+T_NK	AD 8	Hippocampus	0.0007247970749855435
+T_NK	AD 9	Hippocampus	0.034246884843451245
+T_NK	NCI 1	Hippocampus	0.00555628892876678
+T_NK	NCI 1	Superior frontal cortex	0.476714320758555
+T_NK	NCI 2	Hippocampus	0.00491206977278375
+T_NK	NCI 3	Hippocampus	0.0147315170262697
+T_NK	NCI 4	Hippocampus	0.0548928199052577
+T_NK	NCI 5	Hippocampus	0.002942400701900225
+T_NK	NCI 6	Hippocampus	0.00271616166329949
+T_NK	NCI 6	Superior frontal cortex	0.0167315290025463
+T_NK	NCI 7	Hippocampus	0.01999081722311975
+T_NK	NCI 7	Superior frontal cortex	0.0719006681386783
+T_NK	NCI 8	Hippocampus	0.09771528706525735
+T_NK	NCI 8	Superior frontal cortex	0.01505294223706925
+microglia	AD 1	Hippocampus	0.0444985555695912
+microglia	AD 2	Hippocampus	0.0331183919948733
+microglia	AD 3	Hippocampus	0.0414559036889717
+microglia	AD 4	Hippocampus	0.026200905650672103
+microglia	AD 4	Superior frontal cortex	0.0748905402317119
+microglia	AD 5	Hippocampus	0.023995349303112652
+microglia	AD 5	Superior frontal cortex	0.072955840308962
+microglia	AD 6	Hippocampus	0.012787920754573051
+microglia	AD 6	Superior frontal cortex	0.0671543634520829
+microglia	AD 7	Hippocampus	0.0166324990548575
+microglia	AD 7	Superior frontal cortex	0.028182469512998798
+microglia	AD 8	Hippocampus	0.00387514995559272
+microglia	AD 9	Hippocampus	0.08111254268192569
+microglia	NCI 1	Hippocampus	0.0187000069474551
+microglia	NCI 1	Superior frontal cortex	0.0379102995793246
+microglia	NCI 2	Hippocampus	0.00405419605144576
+microglia	NCI 3	Hippocampus	0.022229454897971603
+microglia	NCI 4	Hippocampus	0.0454423180508954
+microglia	NCI 5	Hippocampus	0.0226479634565993
+microglia	NCI 6	Hippocampus	0.00896709716183209
+microglia	NCI 6	Superior frontal cortex	0.038222895045852856
+microglia	NCI 7	Hippocampus	0.0186667093736751
+microglia	NCI 7	Superior frontal cortex	0.0779666695226198
+microglia	NCI 8	Hippocampus	0.0388798082673279
+microglia	NCI 8	Superior frontal cortex	0.06417365029024635
+monocyte	AD 1	Hippocampus	0.193166010721306
+monocyte	AD 2	Hippocampus	0.06236486917339926
+monocyte	AD 3	Hippocampus	0.05293931837208335
+monocyte	AD 4	Hippocampus	0.0467061837479919
+monocyte	AD 4	Superior frontal cortex	0.114779365919014
+monocyte	AD 5	Hippocampus	0.14911719190029948
+monocyte	AD 5	Superior frontal cortex	0.14496698753354148
+monocyte	AD 6	Superior frontal cortex	0.12607306874013902
+monocyte	AD 7	Hippocampus	0.03186675823278695
+monocyte	AD 7	Superior frontal cortex	0.0808350863855942
+monocyte	AD 9	Hippocampus	0.00523637926564729
+monocyte	NCI 1	Hippocampus	0.14636136093038
+monocyte	NCI 1	Superior frontal cortex	0.357258198952527
+monocyte	NCI 2	Hippocampus	0.00609424975414246
+monocyte	NCI 3	Hippocampus	0.0589853790110108
+monocyte	NCI 4	Hippocampus	0.284866690712486
+monocyte	NCI 5	Hippocampus	0.0813073712522847
+monocyte	NCI 6	Hippocampus	0.09996269191629052
+monocyte	NCI 6	Superior frontal cortex	0.05795195705800185
+monocyte	NCI 7	Hippocampus	0.0991027182542835
+monocyte	NCI 7	Superior frontal cortex	0.07394604895499099
+monocyte	NCI 8	Hippocampus	0.08147117853421845
+monocyte	NCI 8	Superior frontal cortex	0.10755077168788049

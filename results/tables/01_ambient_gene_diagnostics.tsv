@@ -1,0 +1,7 @@
+celltype	gene	n_samples	spearman_vs_library_lineage_fraction	p	median_frac_AD	median_frac_NCI	MWU_p_AD_vs_NCI
+microglia	MBP	25	-0.04	0.8351	0.288	0.236	0.183
+microglia	PLP1	25	0.41	0.0405	0.056	0.035	0.149
+microglia	GFAP	25	0.45	0.024	0.188	0.128	0.165
+BAM	MBP	21	0.2	0.3785	0.221	0.244	0.647
+BAM	PLP1	21	0.64	0.0017	0.042	0.0	0.007
+BAM	GFAP	21	0.64	0.0016	0.227	0.078	0.032
