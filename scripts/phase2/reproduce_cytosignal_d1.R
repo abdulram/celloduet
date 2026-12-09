@@ -64,6 +64,8 @@ cs <- findNN(cs)
 cs <- imputeLR(cs)
 cs <- inferIntrScore(cs, numCores = ncores)
 cs <- inferSignif(cs, p.thresh = 0.05, reads.thresh = 50, sig.thresh = 50)
+saveRDS(cs, file.path(out.dir, "cs_D1_16um_presparkx.rds"))   # checkpoint before SPARK-X
+log("checkpoint saved (before SPARK-X)")
 cs <- rankIntrSpatialVar(cs)
 log("after QC: ", ncol(cs@counts), " locations, ", nrow(cs@raw.counts), " genes; r.diffuse.scale ",
     cs@parameters$r.diffuse.scale, "; sigma.scale ", signif(cs@parameters$sigma.scale, 4))
