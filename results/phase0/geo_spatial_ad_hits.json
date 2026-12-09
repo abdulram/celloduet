@@ -1,0 +1,677 @@
+[
+ {
+  "acc": "GSE352490",
+  "date": "2026/11/05",
+  "taxon": "Homo sapiens",
+  "n": 24,
+  "gpl": "33762",
+  "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer\u2019s Disease through splicing dysregulation",
+  "pmids": []
+ },
+ {
+  "acc": "GSE292210",
+  "date": "2026/10/26",
+  "taxon": "Mus musculus; synthetic construct",
+  "n": 1,
+  "gpl": "31217",
+  "title": "Uncovering the dark spatial transcriptome in polarized neuronal compartments with mcDETECT",
+  "pmids": []
+ },
+ {
+  "acc": "GSE317240",
+  "date": "2026/10/13",
+  "taxon": "Homo sapiens",
+  "n": 2,
+  "gpl": "34281",
+  "title": "Spatial transcriptome of vascular amyloid pathologies",
+  "pmids": []
+ },
+ {
+  "acc": "GSE324193",
+  "date": "2026/09/09",
+  "taxon": "Mus musculus",
+  "n": 72,
+  "gpl": "24247",
+  "title": "Hepatic and Brain Spatial Gene Expression Changes in Intragastric Alcohol Fed APP/PS1 Alzheimer's Disease Mouse Model",
+  "pmids": [
+   "42687927"
+  ]
+ },
+ {
+  "acc": "GSE330686",
+  "date": "2026/08/04",
+  "taxon": "Mus musculus",
+  "n": 4,
+  "gpl": "33896",
+  "title": "CXCL10 contributes to female-specific pathological progression in tauopathy model mice",
+  "pmids": [
+   "42557563"
+  ]
+ },
+ {
+  "acc": "GSE330626",
+  "date": "2026/08/04",
+  "taxon": "Mus musculus",
+  "n": 4,
+  "gpl": "24247",
+  "title": "CXCL10 contributes to female-specific pathological progression in tauopathy model mice",
+  "pmids": [
+   "42557563"
+  ]
+ },
+ {
+  "acc": "GSE327442",
+  "date": "2026/04/20",
+  "taxon": "Homo sapiens",
+  "n": 4,
+  "gpl": "24676",
+  "title": "Cellular Signatures of Melanocortin Pathway Genes Across the Locus Coeruleus [snRNA-seq]",
+  "pmids": [
+   "41935248"
+  ]
+ },
+ {
+  "acc": "GSE327441",
+  "date": "2026/04/20",
+  "taxon": "Homo sapiens",
+  "n": 4,
+  "gpl": "34284",
+  "title": "Cellular Signatures of Melanocortin Pathway Genes Across the Locus Coeruleus [Spatial Transcriptomics]",
+  "pmids": [
+   "41935248"
+  ]
+ },
+ {
+  "acc": "GSE327581",
+  "date": "2026/04/13",
+  "taxon": "Mus musculus",
+  "n": 5,
+  "gpl": "36279",
+  "title": "Single-cell spatial transcriptomic profiling of 3xTg-AD mouse brains following fecal microbiota transplantation from stroke and healthy human donors",
+  "pmids": []
+ },
+ {
+  "acc": "GSE327095",
+  "date": "2026/04/10",
+  "taxon": "Mus musculus",
+  "n": 2,
+  "gpl": "24247",
+  "title": "C1q and immunoglobulins mediate activity-dependent synapse loss in the adult brain.",
+  "pmids": [
+   "42424464"
+  ]
+ },
+ {
+  "acc": "GSE325911",
+  "date": "2026/04/01",
+  "taxon": "Homo sapiens; Mus musculus",
+  "n": 37,
+  "gpl": "36744;36745",
+  "title": "Type-I Interferon drives T-cell responses to amyloid-beta in the central nervous system",
+  "pmids": []
+ },
+ {
+  "acc": "GSE282203",
+  "date": "2026/03/13",
+  "taxon": "Mus musculus",
+  "n": 65,
+  "gpl": "24247",
+  "title": "Spatial transcriptomics identifies regional disruptions in brain rhythmic gene expression in a mouse model of Alzheimer\u2019s disease",
+  "pmids": [
+   "41659563"
+  ]
+ },
+ {
+  "acc": "GSE307866",
+  "date": "2026/02/16",
+  "taxon": "Homo sapiens",
+  "n": 43,
+  "gpl": "24676",
+  "title": "Impact of Alzheimer\u2019s disease risk factors and local neuromelanin content on the transcriptomic landscape of the human locus coeruleus",
+  "pmids": [
+   "41278831"
+  ]
+ },
+ {
+  "acc": "GSE275131",
+  "date": "2026/01/22",
+  "taxon": "Mus musculus",
+  "n": 4,
+  "gpl": "24247",
+  "title": "Effects of inhibiting stearoyl-CoA desaturase (SCD) on the spatial transcriptome in a mouse model of Alzheimer's disease (AD)",
+  "pmids": [
+   "41539386"
+  ]
+ },
+ {
+  "acc": "GSE287470",
+  "date": "2026/01/17",
+  "taxon": "Mus musculus",
+  "n": 48,
+  "gpl": "13112",
+  "title": "Disease Associated Microglial TLR4-Lyn kinase is a critical regulator of neuroinflammation, A\u03b2 phagocytosis, neuronal damage and cell survival in a 5XFAD mouse model.",
+  "pmids": []
+ },
+ {
+  "acc": "GSE304497",
+  "date": "2026/01/14",
+  "taxon": "Homo sapiens",
+  "n": 8,
+  "gpl": "24676",
+  "title": "Multi-region spatial transcriptomics reveals region specific differences in response to amyloid beta (A\u03b2) plaque induced changes in Alzheimer\u2019s Disease (AD)",
+  "pmids": [
+   "41318546"
+  ]
+ },
+ {
+  "acc": "GSE290806",
+  "date": "2025/12/06",
+  "taxon": "Mus musculus",
+  "n": 12,
+  "gpl": "24247",
+  "title": "Spatial and single-cell transcriptomics reveal the reorganization of cerebellar microglia with aging",
+  "pmids": [
+   "41307999"
+  ]
+ },
+ {
+  "acc": "GSE305314",
+  "date": "2025/12/04",
+  "taxon": "Rattus norvegicus",
+  "n": 28,
+  "gpl": "32190;25947",
+  "title": "Intercellular signaling and synaptic deconstruction uncovered by single-cell and spatial transcriptomics in an AD tauopathy model",
+  "pmids": [
+   "41249845"
+  ]
+ },
+ {
+  "acc": "GSE308007",
+  "date": "2025/11/14",
+  "taxon": "Homo sapiens",
+  "n": 31,
+  "gpl": "24676",
+  "title": "Spatial and single cell transcriptomics in the human Entorhinal Cortex across diverse risk of Alzheimer\u2019s disease",
+  "pmids": [
+   "41332786"
+  ]
+ },
+ {
+  "acc": "GSE307990",
+  "date": "2025/11/14",
+  "taxon": "Homo sapiens",
+  "n": 31,
+  "gpl": "24676",
+  "title": "Spatial and single cell transcriptomics in the human Entorhinal Cortex across diverse risk of Alzheimer\u2019s disease [Visium]",
+  "pmids": [
+   "41332786"
+  ]
+ },
+ {
+  "acc": "GSE309053",
+  "date": "2025/09/29",
+  "taxon": "Homo sapiens",
+  "n": 277,
+  "gpl": "24676",
+  "title": "Genomic stress and STING activation in oligodendroytes drives Alzheimer's Disease",
+  "pmids": []
+ },
+ {
+  "acc": "GSE302160",
+  "date": "2025/09/29",
+  "taxon": "Homo sapiens",
+  "n": 4,
+  "gpl": "24676",
+  "title": "4R-Tau Seeding Activity Reveals Molecular Subtypes in Progressive Supranuclear Palsy",
+  "pmids": [
+   "41476155"
+  ]
+ },
+ {
+  "acc": "GSE306381",
+  "date": "2025/08/28",
+  "taxon": "Homo sapiens",
+  "n": 270,
+  "gpl": "30173",
+  "title": "Spatially Resolved Microglial Expression Around A\u03b2 Plaques in Human Alzheimer\u2019s Disease Tissue",
+  "pmids": []
+ },
+ {
+  "acc": "GSE263468",
+  "date": "2025/08/24",
+  "taxon": "Homo sapiens",
+  "n": 244,
+  "gpl": "24676;18573",
+  "title": "Molecular Signatures of Resilience to Alzheimer\u2019s Disease in Neocortical Layer 4 Neurons",
+  "pmids": [
+   "41620473"
+  ]
+ },
+ {
+  "acc": "GSE275026",
+  "date": "2025/08/07",
+  "taxon": "Mus musculus; synthetic construct",
+  "n": 8,
+  "gpl": "31217",
+  "title": "Plaque-induced transcriptional reprogramming of microglia towards lymphoid receptor expression protects against Alzheimer\u2019s disease.",
+  "pmids": [
+   "41193812"
+  ]
+ },
+ {
+  "acc": "GSE273591",
+  "date": "2025/07/01",
+  "taxon": "Mus musculus",
+  "n": 303,
+  "gpl": "34328",
+  "title": "Regional interneuron transcriptional changes reveal pathologic markers of disease progression in a mouse model of Alzheimer\u2019s disease -- Early-stage AD",
+  "pmids": [
+   "40578769"
+  ]
+ },
+ {
+  "acc": "GSE273590",
+  "date": "2025/07/01",
+  "taxon": "Mus musculus",
+  "n": 348,
+  "gpl": "34328",
+  "title": "Regional interneuron transcriptional changes reveal pathologic markers of disease progression in a mouse model of Alzheimer\u2019s disease -- Late-stage AD",
+  "pmids": [
+   "40578769"
+  ]
+ },
+ {
+  "acc": "GSE253570",
+  "date": "2025/06/20",
+  "taxon": "Mus musculus",
+  "n": 12,
+  "gpl": "24247",
+  "title": "Molecular signatures and spatial distribution of disease-associated cellular populations in early-onset Alzheimer's disease mouse brain",
+  "pmids": []
+ },
+ {
+  "acc": "GSE277463",
+  "date": "2025/04/13",
+  "taxon": "Mus musculus",
+  "n": 6,
+  "gpl": "33896",
+  "title": "Impaired parvalbumin interneurons in the retrosplenial cortex as the cause of sex-dependent vulnerability in Alzheimer\u2019s disease [Xenium]",
+  "pmids": [
+   "40305608",
+   "42161970"
+  ]
+ },
+ {
+  "acc": "GSE282928",
+  "date": "2025/03/03",
+  "taxon": "Homo sapiens",
+  "n": 3,
+  "gpl": "34284",
+  "title": "Microglial mechanisms drive amyloid-\u03b2 clearance in immunized patients with Alzheimer\u2019s disease",
+  "pmids": [
+   "40050704"
+  ]
+ },
+ {
+  "acc": "GSE263079",
+  "date": "2025/03/03",
+  "taxon": "Homo sapiens",
+  "n": 32,
+  "gpl": "34284;24676",
+  "title": "Microglial mechanisms drive amyloid-\u03b2 clearance in immunized patients with Alzheimer\u2019s disease [dataset3]",
+  "pmids": [
+   "40050704"
+  ]
+ },
+ {
+  "acc": "GSE263038",
+  "date": "2025/03/03",
+  "taxon": "Homo sapiens",
+  "n": 3,
+  "gpl": "34284",
+  "title": "Microglial mechanisms drive amyloid-\u03b2 clearance in immunized patients with Alzheimer\u2019s disease [dataset2]",
+  "pmids": [
+   "40050704"
+  ]
+ },
+ {
+  "acc": "GSE263034",
+  "date": "2025/03/03",
+  "taxon": "Homo sapiens",
+  "n": 25,
+  "gpl": "24676;34284",
+  "title": "Microglial mechanisms drive amyloid-\u03b2 clearance in immunized patients with Alzheimer\u2019s disease [dataset1]",
+  "pmids": [
+   "40050704"
+  ]
+ },
+ {
+  "acc": "GSE270382",
+  "date": "2024/12/16",
+  "taxon": "Mus musculus",
+  "n": 4,
+  "gpl": "24247",
+  "title": "Tau accumulation induces microglial state alterations in Alzheimer\u2019s disease model mice (Spatial Transcriptomics)",
+  "pmids": [
+   "39592224"
+  ]
+ },
+ {
+  "acc": "GSE270389",
+  "date": "2024/12/15",
+  "taxon": "Mus musculus",
+  "n": 10,
+  "gpl": "24247",
+  "title": "Tau accumulation induces microglial state alterations in Alzheimer\u2019s disease model mice",
+  "pmids": [
+   "39592224"
+  ]
+ },
+ {
+  "acc": "GSE282330",
+  "date": "2024/11/29",
+  "taxon": "Mus musculus",
+  "n": 11,
+  "gpl": "24247",
+  "title": "Tlr7 Drives Sex Differences in Age- and AD-related Demyelination [spatial transcriptomics]",
+  "pmids": [
+   "39607927"
+  ]
+ },
+ {
+  "acc": "GSE269906",
+  "date": "2024/11/12",
+  "taxon": "Homo sapiens",
+  "n": 12,
+  "gpl": "29480",
+  "title": "Stereo-seq on human prefrontal cortex from six AD and six normal samples",
+  "pmids": [
+   "39779708"
+  ]
+ },
+ {
+  "acc": "GSE274938",
+  "date": "2024/09/24",
+  "taxon": "Homo sapiens",
+  "n": 79,
+  "gpl": "24676",
+  "title": "Spatial transcriptomics n the postmortem brains of severe acute COVID19 [midbrain]",
+  "pmids": [
+   "39543407"
+  ]
+ },
+ {
+  "acc": "GSE274933",
+  "date": "2024/09/24",
+  "taxon": "Homo sapiens",
+  "n": 119,
+  "gpl": "24676",
+  "title": "Spatial transcriptomics in the postmortem brains of severe acute COVID19 [Pons]",
+  "pmids": [
+   "39543407"
+  ]
+ },
+ {
+  "acc": "GSE274932",
+  "date": "2024/09/24",
+  "taxon": "Homo sapiens",
+  "n": 121,
+  "gpl": "24676",
+  "title": "Spatial transcriptomics n the postmortem brains of severe acute COVID19 [FGWM]",
+  "pmids": [
+   "39543407"
+  ]
+ },
+ {
+  "acc": "GSE274266",
+  "date": "2024/09/24",
+  "taxon": "Homo sapiens",
+  "n": 12,
+  "gpl": "34810",
+  "title": "Bulk tissue direct gene expression in the postmortem brains of severe acute COVID19 patients and matched controls II",
+  "pmids": [
+   "39543407"
+  ]
+ },
+ {
+  "acc": "GSE274265",
+  "date": "2024/09/23",
+  "taxon": "Homo sapiens",
+  "n": 98,
+  "gpl": "34809",
+  "title": "Bulk tissue direct gene expression in the postmortem brains of severe acute COVID19 patients and matched controls I",
+  "pmids": [
+   "39543407"
+  ]
+ },
+ {
+  "acc": "GSE233208",
+  "date": "2024/09/12",
+  "taxon": "Homo sapiens; Mus musculus",
+  "n": 185,
+  "gpl": "24676;24247",
+  "title": "Single-nucleus RNA-Seq and spatial transcriptomics characterization of Alzheimer\u2019s Disease and Down Syndrome",
+  "pmids": [
+   "39578645"
+  ]
+ },
+ {
+  "acc": "GSE243120",
+  "date": "2024/05/14",
+  "taxon": "synthetic construct; Mus musculus",
+  "n": 5,
+  "gpl": "31217",
+  "title": "T cell mediated microglia activation triggers myelin pathology in a model of amyloidosis [MERFISH]",
+  "pmids": [
+   "38937583"
+  ]
+ },
+ {
+  "acc": "GSE263793",
+  "date": "2024/04/19",
+  "taxon": "Mus musculus",
+  "n": 7,
+  "gpl": "36279;28330",
+  "title": "Microglia - astrocyte cross-talk in the amyloid plaque niche of an Alzheimer's disease mouse model as revealed by spatial transcriptomics",
+  "pmids": [
+   "38819990"
+  ]
+ },
+ {
+  "acc": "GSE263791",
+  "date": "2024/04/19",
+  "taxon": "Mus musculus",
+  "n": 2,
+  "gpl": "36279",
+  "title": "Microglia - astrocyte cross-talk in the amyloid plaque niche of an Alzheimer\u2019s disease mouse model as revealed by spatial transcriptomics (CosMx)",
+  "pmids": [
+   "38819990"
+  ]
+ },
+ {
+  "acc": "GSE263789",
+  "date": "2024/04/19",
+  "taxon": "Mus musculus",
+  "n": 5,
+  "gpl": "28330",
+  "title": "Microglia - astrocyte cross-talk in the amyloid plaque niche of an Alzheimer\u2019s disease mouse model as revealed by spatial transcriptomics (Stereo-seq Spatial Transcriptomics)",
+  "pmids": [
+   "38819990"
+  ]
+ },
+ {
+  "acc": "GSE261969",
+  "date": "2024/03/26",
+  "taxon": "Macaca mulatta",
+  "n": 48,
+  "gpl": "27943",
+  "title": "Spatial transcriptomics of the Rhesus Macaque Hippocampus during homeostasis and chronic SIV CL757 infection",
+  "pmids": [
+   "38470479"
+  ]
+ },
+ {
+  "acc": "GSE222495",
+  "date": "2024/02/28",
+  "taxon": "Homo sapiens",
+  "n": 35,
+  "gpl": "24676;15520",
+  "title": "Single-nucleus RNA sequencing demonstrates an autosomal dominant Alzheimer's disease profile and possible mechanisms of disease protection",
+  "pmids": [
+   "38417436"
+  ]
+ },
+ {
+  "acc": "GSE222494",
+  "date": "2024/02/28",
+  "taxon": "Homo sapiens",
+  "n": 27,
+  "gpl": "24676",
+  "title": "Single-nucleus RNA sequencing demonstrates an autosomal dominant Alzheimer's disease profile and possible mechanisms of disease protection",
+  "pmids": [
+   "38417436"
+  ]
+ },
+ {
+  "acc": "GSE221365",
+  "date": "2024/02/28",
+  "taxon": "Homo sapiens",
+  "n": 8,
+  "gpl": "24676;15520",
+  "title": "Single-nucleus RNA sequencing demonstrates an autosomal dominant Alzheimer's disease profile and possible mechanisms of disease protection [spatial transcriptomics]",
+  "pmids": [
+   "38417436"
+  ]
+ },
+ {
+  "acc": "GSE209583",
+  "date": "2023/12/31",
+  "taxon": "Mus musculus",
+  "n": 14,
+  "gpl": "24247",
+  "title": "Spatial transcriptomics analysis of wild type, 5XFAD mice, 5XFAD mice treated with either vehicle or human neural stem cells (hNSC)",
+  "pmids": [
+   "38155736"
+  ]
+ },
+ {
+  "acc": "GSE226663",
+  "date": "2023/10/16",
+  "taxon": "Homo sapiens",
+  "n": 10,
+  "gpl": "24676",
+  "title": "Common Mitochondrial Deletions in RNA-Seq: Evaluation of Bulk, Single-Cell and Spatial Transcriptomic Datasets",
+  "pmids": [
+   "38368460"
+  ]
+ },
+ {
+  "acc": "GSE225181",
+  "date": "2023/09/07",
+  "taxon": "Mus musculus",
+  "n": 8,
+  "gpl": "24247",
+  "title": "Sleep-active hypothalamic MCH-system modulates hippocampal synaptic plasticity and is vulnerable in early Alzheimer\u2019s Disease",
+  "pmids": [
+   "37188873"
+  ]
+ },
+ {
+  "acc": "GSE218361",
+  "date": "2023/07/15",
+  "taxon": "Mus musculus",
+  "n": 51,
+  "gpl": "21626;24247",
+  "title": "Multi-transcriptomics reveals brain cellular responses to peripheral infection in Alzheimer's disease model mice",
+  "pmids": [
+   "37436901"
+  ]
+ },
+ {
+  "acc": "GSE218360",
+  "date": "2023/07/15",
+  "taxon": "Mus musculus",
+  "n": 8,
+  "gpl": "21626",
+  "title": "Multi-transcriptomics reveals brain cellular responses to peripheral infection in Alzheimer's disease model mice [spatial transcriptomics]",
+  "pmids": [
+   "37436901"
+  ]
+ },
+ {
+  "acc": "GSE218352",
+  "date": "2023/07/15",
+  "taxon": "Mus musculus",
+  "n": 7,
+  "gpl": "24247",
+  "title": "Multi-transcriptomics reveals brain cellular responses to peripheral infection in Alzheimer's disease model mice [scRNA-seq]",
+  "pmids": [
+   "37436901"
+  ]
+ },
+ {
+  "acc": "GSE218346",
+  "date": "2023/07/15",
+  "taxon": "Mus musculus",
+  "n": 36,
+  "gpl": "24247",
+  "title": "Multi-transcriptomics reveals brain cellular responses to peripheral infection in Alzheimer's disease model mice [RNA-seq]",
+  "pmids": [
+   "37436901"
+  ]
+ },
+ {
+  "acc": "GSE222981",
+  "date": "2023/02/22",
+  "taxon": "Mus musculus",
+  "n": 3,
+  "gpl": "24247",
+  "title": "Moxibustion Improves Hypothalamus Aqp4 Polarization in APP/PS1 Mice: Evidence from Spatial Transcriptomics",
+  "pmids": [
+   "36819717"
+  ]
+ },
+ {
+  "acc": "GSE220442",
+  "date": "2022/12/21",
+  "taxon": "Homo sapiens",
+  "n": 6,
+  "gpl": "24676",
+  "title": "Spatially resolved transcriptomics reveals genes associated with the vulnerability of middle temporal gyrus in Alzheimer\u2019s disease",
+  "pmids": [
+   "36544231",
+   "41331787"
+  ]
+ },
+ {
+  "acc": "GSE203424",
+  "date": "2022/09/26",
+  "taxon": "Mus musculus",
+  "n": 12,
+  "gpl": "24247",
+  "title": "INPP5D limits plaque formation and glial reactivity in the APP/PS1 mouse model of Alzheimer\u2019s disease",
+  "pmids": [
+   "36448627"
+  ]
+ },
+ {
+  "acc": "GSE174265",
+  "date": "2022/05/10",
+  "taxon": "Mus musculus",
+  "n": 47,
+  "gpl": "16417;19057;24247",
+  "title": "Neurons burdened by DNA double strand breaks incite microglia activation through antiviral-like signaling in neurodegeneration.",
+  "pmids": [
+   "36170369"
+  ]
+ },
+ {
+  "acc": "GSE152506",
+  "date": "2020/07/22",
+  "taxon": "Mus musculus",
+  "n": 20,
+  "gpl": "19057",
+  "title": "Spatial Transcriptomics and In Situ Sequencing to Study Alzheimer\u2019s Disease",
+  "pmids": []
+ }
+]
