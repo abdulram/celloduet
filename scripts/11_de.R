@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # Phase 2b: pseudobulk DE, AD vs NCI, per cell type + celltype:diagnosis interaction.
-# Usage: Rscript 11_de.R <layer: decontX|counts> <covset: base|batch|contam|ambient> [min_nuclei=10] [drop_donor|""] [hpconly]
+# Usage: Rscript 11_de.R <layer: decontX|counts> <covset: base|batch|contam|ambient|stress> [min_nuclei=10] [drop_donor|""] [hpconly]
 # Outputs results/tables/de/<tag>/{DE_microglia,DE_BAM,DE_interaction}[_bothregions].tsv
 suppressMessages({library(edgeR); library(limma); library(data.table)})
 # Donor random effect via limma::duplicateCorrelation (block = donor), not dream: lme4 in this env is ABI-broken
@@ -24,8 +24,11 @@ cd$region <- factor(ifelse(cd$region == "Hippocampus", "Hpc", "Ctx"), levels = c
 cd$age_z <- as.numeric(scale(cd$age)); cd$contam_z <- as.numeric(scale(cd$median_contam))
 cd$ambient_z <- as.numeric(scale(log(cd$glial_ambient_frac + 1e-4)))  # scaled over all samples in run
 cd$batch <- factor(cd$batch_prefix)
+if (covset == "stress") {  # library-level global stress score from non-myeloid cells (scripts/43_donor_stress_score.py)
+  ss <- fread(file.path(root, "data/processed/library_stress_score.tsv")); cd$stress_z <- as.numeric(scale(ss$stress_score[match(cd$gsm, ss$gsm)]))
+}
 cd$donor <- factor(cd$donor); rownames(cd) <- cd$sample
-covs <- switch(covset, base = "sex + age_z", batch = "sex + age_z + batch", contam = "sex + age_z + contam_z", ambient = "sex + age_z + ambient_z")
+covs <- switch(covset, base = "sex + age_z", batch = "sex + age_z + batch", contam = "sex + age_z + contam_z", ambient = "sex + age_z + ambient_z", stress = "sex + age_z + stress_z")
 
 fit_limma <- function(y, form, s, block = NULL) {
   X <- model.matrix(form, s)

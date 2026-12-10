@@ -1,0 +1,14 @@
+astrocyte        hippocampus  samples 17 donors 17 genes 14587 FDR<0.1  119 rho NA
+astrocyte        bothregions  samples 25 donors 17 genes 15031 FDR<0.1  470 rho 0.289
+endothelial      hippocampus  samples 17 donors 17 genes 14752 FDR<0.1  210 rho NA
+endothelial      bothregions  samples 25 donors 17 genes 15708 FDR<0.1  911 rho 0.396
+fibroblast       hippocampus  samples 17 donors 17 genes  6342 FDR<0.1   67 rho NA
+fibroblast       bothregions  samples 25 donors 17 genes  9356 FDR<0.1  546 rho 0.136
+mural            hippocampus  samples 17 donors 17 genes  9264 FDR<0.1  219 rho NA
+mural            bothregions  samples 25 donors 17 genes  9427 FDR<0.1  840 rho 0.236
+neuron           hippocampus  samples 16 donors 16 genes  4746 FDR<0.1   40 rho NA
+neuron           bothregions  samples 24 donors 16 genes  7720 FDR<0.1  284 rho 0.124
+oligodendrocyte  hippocampus  samples 17 donors 17 genes 13609 FDR<0.1   24 rho NA
+oligodendrocyte  bothregions  samples 25 donors 17 genes 14332 FDR<0.1  708 rho 0.241
+OPC              hippocampus  samples 17 donors 17 genes  7998 FDR<0.1    6 rho NA
+OPC              bothregions  samples 23 donors 17 genes  8687 FDR<0.1   32 rho 0.094
