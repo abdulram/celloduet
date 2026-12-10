@@ -1,6 +1,6 @@
-# Checker v2 (DRAFT): G2 radius tuning and LR positive controls
+# Checker v2 (FROZEN): G2 radius tuning and LR positive controls
 
-*Status: **DRAFT, not frozen.** Implements decision D14 (2026-12-10: "use both datasets"). This is the single pre-data revision the frozen checker v1 allows (§3 → v2). It replaces only the G2 "Radius" bullet and the §3 LR positive-control bullets. Everything else in v1 is unchanged. It is frozen when the researcher approves it, before any tuning run is looked at.*
+*Status: **FROZEN v2, 2026-12-10 (decision D16)**, items V1–V6 approved as written; no tuning run existed when it was frozen. Implements decision D14 (2026-12-10: "use both datasets"). This is the single pre-data revision the frozen checker v1 allows (§3 → v2). It replaces only the G2 "Radius" bullet and the §3 LR positive-control bullets. Everything else in v1 is unchanged.*
 
 ## Why v1's rule cannot run (F15)
 
