@@ -28,7 +28,7 @@ Tools: LIANA+ 2.1.2, consensus resource. The rank_aggregate baseline runs on ≤
 - **Interpretation** [hypothesis]: the AD vs NCI groups differ in a whole-tissue stress/hypoxia/inflammatory state. Candidate sources are agonal conditions, terminal hypoxia and tissue handling. AD-related whole-tissue biology isn't excluded, because the score is not independent of diagnosis. The myeloid shift goes beyond what the measured global axis explains, but residual confounding is possible because the score is an imperfect proxy. SEA-AD pH/RIN can test this (Phase 7).
 
 ## Ligand–receptor communication [data; descriptive]
-- **Differential screen** (ligand and receptor both P<0.05, same direction; no correction across pairs): 16 of 1,063 myeloid-involving pairs pass (`05_changed_lr_pairs.tsv`, figure `05_changed_lr_pairs`).
+- **Differential screen** (ligand and receptor both P<0.05, same direction; no correction across pairs): 16 of 1,161 myeloid-involving pairs pass (`05_changed_lr_pairs.tsv`, figure `05_changed_lr_pairs`).
   - Up: APOE from microglia and BAM → SORL1 (microglia), LRP4 (OPC), LRP6 (astrocytes); DSCAM→DCC; GNAS→ADCY9.
   - Down: BAM NAMPT → INSR / ITGA5-ITGB1 on vascular cells (NAMPT is ambient-prone, so this is not interpretable); BAM F13A1 → ITGA9 (OPC); ADAM10 → TSPAN14 onto microglia.
 - **Receiver comparison** across the 293 routes shared by microglia and BAMs (`05_receiver_comparison.tsv`, figure `05_receiver_comparison`): no receptor reaches interaction FDR<0.1. The two strongest:

@@ -1,0 +1,6 @@
+microglia: Hpc AD 9 NCI 8 | Ctx AD 4 NCI 4
+  cortex-only microglia: 8 samples, 3762 genes, FDR<0.1 5
+  dx x region microglia: 3762 genes, FDR<0.1 0, rho 0.254
+BAM: Hpc AD 7 NCI 7 | Ctx AD 3 NCI 4
+  cortex-only BAM: 7 samples, 925 genes, FDR<0.1 11
+  dx x region BAM: 925 genes, FDR<0.1 0, rho 0.196
