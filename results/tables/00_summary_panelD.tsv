@@ -1,0 +1,16 @@
+pathway	model	NES	padj	celltype	cohort	label
+Sun2023_MG5_markers	interaction_bothregions	-2.48337463789463	5.61493401598807e-10	interaction	Yang (AD vs NCI)	Sun MG5 phagocytic
+Sun2023_MG7_markers	interaction_bothregions	-2.32241920255024	8.96267230551083e-10	interaction	Yang (AD vs NCI)	Sun MG7 glycolytic
+Sun2023_MG0_markers	interaction_bothregions	2.24032359231558	0.000164040241420769	interaction	Yang (AD vs NCI)	Sun MG0 homeostatic
+Sun2023_MG4_markers	interaction_bothregions	-1.6247223088427	0.00851293700007119	interaction	Yang (AD vs NCI)	Sun MG4 lipid-processing
+Sun2023_MG10_markers	interaction_bothregions	-1.54371820833938	0.0193671048538692	interaction	Yang (AD vs NCI)	Sun MG10 inflammatory III
+Sun2023_MG0_markers	interaction_adnc	2.20826678560545	2.30698532810389e-06	interaction	SEA-AD (ADNC trend)	Sun MG0 homeostatic
+Sun2023_MG10_markers	interaction_adnc	-1.0807363543101	0.429966517857143	interaction	SEA-AD (ADNC trend)	Sun MG10 inflammatory III
+Sun2023_MG4_markers	interaction_adnc	-1.83943146646914	2.76637081170063e-05	interaction	SEA-AD (ADNC trend)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	interaction_adnc	-1.8727373990042	1.72919898829612e-05	interaction	SEA-AD (ADNC trend)	Sun MG5 phagocytic
+Sun2023_MG7_markers	interaction_adnc	-1.68909181946185	5.29357052637743e-06	interaction	SEA-AD (ADNC trend)	Sun MG7 glycolytic
+Sun2023_MG0_markers	interaction_binary	2.41937106056413	2.35027020723324e-09	interaction	SEA-AD (AD vs CTRL)	Sun MG0 homeostatic
+Sun2023_MG10_markers	interaction_binary	-1.52881781152128	0.00177742983567414	interaction	SEA-AD (AD vs CTRL)	Sun MG10 inflammatory III
+Sun2023_MG4_markers	interaction_binary	-2.0373288669506	4.97708758284173e-07	interaction	SEA-AD (AD vs CTRL)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	interaction_binary	-2.28361545513234	2.17035173351017e-10	interaction	SEA-AD (AD vs CTRL)	Sun MG5 phagocytic
+Sun2023_MG7_markers	interaction_binary	-1.61865585403904	0.000114139599677709	interaction	SEA-AD (AD vs CTRL)	Sun MG7 glycolytic

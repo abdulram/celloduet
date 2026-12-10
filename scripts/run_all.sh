@@ -29,3 +29,4 @@ PY scripts/33_seaad_replication.py; R scripts/34_seaad_gsea.R; PY scripts/35_sea
 # Phase 8 inputs: axes, divergent genes, BAM identity (+ BAM-strict sensitivity)
 PY scripts/52_axes.py; PY scripts/53_divergent_donor_plots.py; PY scripts/54_bam_identity.py
 BAM_STRICT=1 PY scripts/10_pseudobulk.py; PB_SUBDIR=pseudobulk_bamstrict R scripts/11_de.R decontX base 10
+.venv/bin/python -I scripts/60_summary_figure.py
