@@ -1,0 +1,5 @@
+step,nuclei
+all,5920
+doublet<0.3,5873
++>=2 BAM markers,5217
++<=1 microglial UMI,4623

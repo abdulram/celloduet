@@ -1,0 +1,19 @@
+PVM nuclei (discovery, all regions): 5920 | regions: ['AnG', 'DFC', 'FI', 'HIP', 'ITG', 'LEC', 'MEC', 'MTG', 'STG', 'V1C']
+               step  nuclei
+                all    5920
+        doublet<0.3    5873
+   +>=2 BAM markers    5217
++<=1 microglial UMI    4623
+units: 383 | with >= 10 nuclei: 182 | donors with >= 1 such unit: 50 | such units lacking local CPS: 5
+region
+AnG     8
+DFC    31
+FI     22
+HIP     9
+ITG    12
+LEC     5
+MEC    33
+MTG    36
+STG    15
+V1C    11
+batch purity (units >= 10): median 1.0 min 0.5

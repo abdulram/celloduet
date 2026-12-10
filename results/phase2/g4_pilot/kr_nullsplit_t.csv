@@ -1,0 +1,3 @@
+"mode","iter","term","units","genes","n_nominal","n_pass","min_p","ddf","dropped"
+"nullsplit",0,"pseudo",48,1116,118,3,5.76507735723459e-06,"Kenward-Roger","apoe4;batch10xV3.1;batch10xV3.1_HT"
+"nullsplit",1,"pseudo",48,1116,135,0,0.000118852119921337,"Kenward-Roger","apoe4;batch10xV3.1;batch10xV3.1_HT"
