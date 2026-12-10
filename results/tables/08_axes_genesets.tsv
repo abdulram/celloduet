@@ -1,0 +1,46 @@
+axis	set	model	size	NES	padj
+clearance/ECM/phagocytosis	REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION	microglia_bothregions	48.0	-1.27114877863574	0.728352034455401
+clearance/ECM/phagocytosis	REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION	BAM_bothregions			
+clearance/ECM/phagocytosis	REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION	interaction_bothregions			
+clearance/ECM/phagocytosis	GOBP_PHAGOCYTOSIS	microglia_bothregions	92.0	-1.47366042619091	0.475289953409632
+clearance/ECM/phagocytosis	GOBP_PHAGOCYTOSIS	BAM_bothregions	30.0	-1.62409470004047	0.450966310430279
+clearance/ECM/phagocytosis	GOBP_PHAGOCYTOSIS	interaction_bothregions	28.0	-0.957415702587934	0.939655172413793
+clearance/ECM/phagocytosis	GOBP_ENDOCYTOSIS	microglia_bothregions	272.0	-1.38261656051105	0.302191676616932
+clearance/ECM/phagocytosis	GOBP_ENDOCYTOSIS	BAM_bothregions	88.0	-1.32079113248038	0.585849928956449
+clearance/ECM/phagocytosis	GOBP_ENDOCYTOSIS	interaction_bothregions	85.0	-0.869683685966541	0.947408269846825
+clearance/ECM/phagocytosis	GOBP_RECEPTOR_MEDIATED_ENDOCYTOSIS	microglia_bothregions	102.0	-1.17252913483138	0.629534456633312
+clearance/ECM/phagocytosis	GOBP_RECEPTOR_MEDIATED_ENDOCYTOSIS	BAM_bothregions	37.0	-1.24634076954093	0.703374777975133
+clearance/ECM/phagocytosis	GOBP_RECEPTOR_MEDIATED_ENDOCYTOSIS	interaction_bothregions	36.0	-1.04863166334558	0.925158550554578
+BBB/antigen presentation/chemokines	REACTOME_MHC_CLASS_II_ANTIGEN_PRESENTATION	microglia_bothregions	39.0	-1.03543965464997	0.907687059777999
+BBB/antigen presentation/chemokines	REACTOME_MHC_CLASS_II_ANTIGEN_PRESENTATION	BAM_bothregions			
+BBB/antigen presentation/chemokines	REACTOME_MHC_CLASS_II_ANTIGEN_PRESENTATION	interaction_bothregions			
+BBB/antigen presentation/chemokines	GOBP_ANTIGEN_PROCESSING_AND_PRESENTATION	microglia_bothregions	34.0	-1.62961666916468	0.342428138956235
+BBB/antigen presentation/chemokines	GOBP_ANTIGEN_PROCESSING_AND_PRESENTATION	BAM_bothregions			
+BBB/antigen presentation/chemokines	GOBP_ANTIGEN_PROCESSING_AND_PRESENTATION	interaction_bothregions			
+BBB/antigen presentation/chemokines	GOBP_RESPONSE_TO_CHEMOKINE	microglia_bothregions	18.0	-1.17366367118931	0.679799426934098
+BBB/antigen presentation/chemokines	GOBP_RESPONSE_TO_CHEMOKINE	BAM_bothregions			
+BBB/antigen presentation/chemokines	GOBP_RESPONSE_TO_CHEMOKINE	interaction_bothregions			
+BBB/antigen presentation/chemokines	GOBP_LEUKOCYTE_CELL_CELL_ADHESION	microglia_bothregions	132.0	-1.02485507350747	0.771236288717762
+BBB/antigen presentation/chemokines	GOBP_LEUKOCYTE_CELL_CELL_ADHESION	BAM_bothregions	37.0	-0.827410011097533	0.912467252273078
+BBB/antigen presentation/chemokines	GOBP_LEUKOCYTE_CELL_CELL_ADHESION	interaction_bothregions	37.0	1.06136137293635	0.925158550554578
+lipid/APOE/lysosome	GOBP_CHOLESTEROL_EFFLUX	microglia_bothregions	18.0	1.21140629415078	0.641944290097359
+lipid/APOE/lysosome	GOBP_CHOLESTEROL_EFFLUX	BAM_bothregions			
+lipid/APOE/lysosome	GOBP_CHOLESTEROL_EFFLUX	interaction_bothregions			
+lipid/APOE/lysosome	GOBP_INTRACELLULAR_LIPID_TRANSPORT	microglia_bothregions	16.0	-0.694447645146302	0.990579019143417
+lipid/APOE/lysosome	GOBP_INTRACELLULAR_LIPID_TRANSPORT	BAM_bothregions			
+lipid/APOE/lysosome	GOBP_INTRACELLULAR_LIPID_TRANSPORT	interaction_bothregions			
+lipid/APOE/lysosome	GOBP_ENDOSOME_TO_LYSOSOME_TRANSPORT	microglia_bothregions	20.0	0.856582482001773	0.899346600827971
+lipid/APOE/lysosome	GOBP_ENDOSOME_TO_LYSOSOME_TRANSPORT	BAM_bothregions			
+lipid/APOE/lysosome	GOBP_ENDOSOME_TO_LYSOSOME_TRANSPORT	interaction_bothregions			
+complement/synapse	HALLMARK_COMPLEMENT	microglia_bothregions	63.0	-1.01775063392976	0.570886075949367
+complement/synapse	HALLMARK_COMPLEMENT	BAM_bothregions	19.0	-0.911946130244664	0.778524449528167
+complement/synapse	HALLMARK_COMPLEMENT	interaction_bothregions	19.0	1.08956090983464	0.82843137254902
+complement/synapse	WP_COMPLEMENT_SYSTEM	microglia_bothregions	19.0	-1.46285359308312	0.36456400742115
+complement/synapse	WP_COMPLEMENT_SYSTEM	BAM_bothregions			
+complement/synapse	WP_COMPLEMENT_SYSTEM	interaction_bothregions			
+iron/heme scavenging	HALLMARK_HEME_METABOLISM	microglia_bothregions	64.0	-0.979887910199598	0.593128390596745
+iron/heme scavenging	HALLMARK_HEME_METABOLISM	BAM_bothregions	20.0	-1.01378003188086	0.683085501858736
+iron/heme scavenging	HALLMARK_HEME_METABOLISM	interaction_bothregions	20.0	-0.8968748688879	0.950381679389313
+iron/heme scavenging	GOBP_INTRACELLULAR_IRON_ION_HOMEOSTASIS	microglia_bothregions	20.0	-1.95199400592053	0.229158172496496
+iron/heme scavenging	GOBP_INTRACELLULAR_IRON_ION_HOMEOSTASIS	BAM_bothregions			
+iron/heme scavenging	GOBP_INTRACELLULAR_IRON_ION_HOMEOSTASIS	interaction_bothregions			

@@ -11,8 +11,8 @@ minN <- ifelse(length(a) >= 3, as.integer(a[3]), 10L); drop <- ifelse(length(a) 
 hpc_only <- length(a) >= 5 && a[5] == "hpconly"  # LODO runs: hippocampus models only
 minCount <- as.numeric(Sys.getenv("DE_MIN_COUNT", "5"))  # filterByExpr min.count; primary = 5 (user decision), 10 = edgeR default (sensitivity)
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(FALSE), value = TRUE))), ".."))
-pbdir <- file.path(root, "data/processed/pseudobulk")
-tag <- paste0(layer, "_", covset, "_min", minN, "_mc", minCount, ifelse(drop == "", "", paste0("_drop_", gsub(" ", "", drop))))
+pbsub <- Sys.getenv("PB_SUBDIR", "pseudobulk"); pbdir <- file.path(root, "data/processed", pbsub)  # PB_SUBDIR=pseudobulk_bamstrict for the BAM-strict sensitivity
+tag <- paste0(ifelse(pbsub == "pseudobulk", "", paste0(sub("pseudobulk_", "", pbsub), "_")), layer, "_", covset, "_min", minN, "_mc", minCount, ifelse(drop == "", "", paste0("_drop_", gsub(" ", "", drop))))
 out <- file.path(root, "results/tables/de", tag); dir.create(out, recursive = TRUE, showWarnings = FALSE)
 pb <- as.matrix(data.frame(fread(file.path(pbdir, paste0("pb_", layer, ".tsv.gz"))), row.names = 1, check.names = FALSE))
 cd <- data.frame(fread(file.path(pbdir, "pb_coldata.tsv")))

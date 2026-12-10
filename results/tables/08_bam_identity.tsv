@@ -1,0 +1,9 @@
+test	n	rho	p	n_pairs
+interaction logFC vs baseline BAM-MG	918	-0.5704193236213213	2.362395951733058e-80	11.0
+BAM AD logFC vs baseline BAM-MG	918	-0.3674539271112731	1.0021209281657516e-30	11.0
+microglia AD logFC vs baseline BAM-MG	918	-0.05157938102906203	0.11836128717471665	11.0
+median BAM AD logFC, top-50 BAM-enriched genes	50	-0.4261506897650005		
+median BAM AD logFC, top-50 microglia-enriched genes	50	0.34448792584558396		
+BAM samples mg_marker_logCPM: AD median 5.28 vs NCI 2.87 (MWU)	21		0.012425126520044185	
+BAM samples n_nuclei: AD median 43 vs NCI 41 (MWU)	21		0.18020731499626497	
+BAM samples median_contam: AD median 0.0588 vs NCI 0.062 (MWU)	21		0.7513343125576336	

@@ -2,10 +2,15 @@
 """Phase 2a: donor x region x cell-type pseudobulk (sum of counts) for microglia and BAM.
 Layers: decontX (primary) and raw counts (sensitivity). Also per-gene % nuclei expressing by cell type x diagnosis x region."""
 import pathlib, numpy as np, pandas as pd, scanpy as sc, scipy.sparse as sp
-ROOT = pathlib.Path(__file__).resolve().parents[1]; PROC = ROOT / "data/processed"; OUT = PROC / "pseudobulk"
-OUT.mkdir(exist_ok=True)
+import os
+ROOT = pathlib.Path(__file__).resolve().parents[1]; PROC = ROOT / "data/processed"
+STRICT = os.environ.get("BAM_STRICT", "0") == "1"   # sensitivity: drop BAM nuclei detecting any microglial marker (P2RY12, CX3CR1, TMEM119, SALL1)
+OUT = PROC / ("pseudobulk_bamstrict" if STRICT else "pseudobulk"); OUT.mkdir(exist_ok=True)
 K = sc.read_h5ad(PROC / "myeloid_clean.h5ad")
 K = K[K.obs.celltype.isin(["microglia", "BAM"])].copy()
+if STRICT:
+    mgk = np.asarray((K[:, ["P2RY12", "CX3CR1", "TMEM119", "SALL1"]].layers["decontX"] > 0).sum(1)).ravel()
+    drop = (K.obs.celltype == "BAM").values & (mgk > 0); print("BAM_STRICT: dropping", drop.sum(), "BAM nuclei"); K = K[~drop].copy()
 meta = pd.read_csv(PROC / "sample_metadata.tsv", sep="\t").set_index("gsm")
 K.obs["sample"] = K.obs["gsm"].astype(str) + "|" + K.obs["celltype"].astype(str)
 groups = K.obs["sample"].astype("category")
