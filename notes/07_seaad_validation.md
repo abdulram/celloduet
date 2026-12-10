@@ -45,7 +45,7 @@ All correlations p < 1e-5. The pH + RIN covariates change these only slightly.
     | MG4 | −1.62 | −2.04 / −1.84 |
     | MG5 | −2.48 | −2.28 / −1.87 |
     | MG7 | −2.32 | −1.62 / −1.69 |
-    | MG10 | −1.55 | −1.53 / −1.08 |
+    | MG10 | −1.54 | −1.53 / −1.08 |
 
     **This is the most robust BAM-vs-microglia result in the project.**
 - **Not replicated, reversed:** Yang's microglial stress-program *decrease* (hypoxia, TNFα→NF-κB, IFN-γ, MG6, MG7, MG10) and MG0 *increase*. In SEA-AD microglia these go the other way: hypoxia +2.08, IFN-γ +2.04, MG7 +3.20, MG0 −1.77 (binary). The MG0 direction in SEA-AD agrees with Sun et al. 2023 [literature: "the homeostatic genes were significantly down-regulated in AD"].

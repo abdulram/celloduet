@@ -45,5 +45,5 @@ log2FC values below are microglia / BAM:
 
 ## Caveats
 - The permutation reuses the observed duplicateCorrelation consensus, which is label-independent, for speed.
-- Cortex adds only 8 donors, and AD and NCI cortex donors are not the same individuals as in hippocampus for every donor.
+- Cortex adds only 8 libraries, all from donors also sampled in hippocampus (AD 4–7; NCI 1, 6, 7, 8), so it adds replicates within donors rather than new donors.
 - The class sizes are small; Phase 4 ORA on them is low-powered, so GSEA on the full ranking is the main pathway evidence.
