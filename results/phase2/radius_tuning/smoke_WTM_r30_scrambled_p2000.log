@@ -1,0 +1,84 @@
+2026-12-10 19:28:36 cytosignal 0.5.1; prep /home/user/runs/radius_tuning/prep_WTM; radius 30 um; coords scrambled; perm.size 2000; cores 4; seed 1
+Number of genes in the database: 676
+Number of low-quality intr genes: 118
+Cell count threshold: 50
+Removed 597/57883 low quality cells.
+Gene count threshold: 50
+Removed 433/4654 low quality genes.
+Number of genes in the database: 676
+Finding neighbors in epsilon circle for imputing diffusion-dependent interaction, storing at: diffusion
+- GauEps: Selecting neighbors within the radius of 30 from 57286 spots
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+- GauEps: 81 spots have no neighbors within the radius of 30
+Determining self weight automatically...
+Finding neighbors using DT for contact-dependent interactions, stored at: contact
+Setting original expression as raw imputation, stored at: Raw
+DT has been done before, taking the same neighbors.
+Imputing using diffusion...
+Imputing using contact...
+== Calculating diffusible ligand-receptor scores ==
+Computing LR-scores using diff_dep database.
+- Ligand: diffusion, Receptor: Raw.
+- Number of valid intrs: 816 out of 1367 from database.
+Permutation size too small, using 57286 instead.
+Permuting whole dataset 1 times...
+- Permuting ligand Imp slot: diffusion...
+  |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+- Permuting receptor Imp slot: Raw...
+  |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+- Calculating NULL scores...
+Permuting scores on Score slot: diffusion-Raw...
+- A total of 4 interactions are empty in NULL scores.
+- Removing 4 corresponding intr from REAL scores.
+GauEps NN with eps = 30 already pre-calculated, using it.
+Smoothing LR-scores from diffusion-Raw using NN from diffusion...
+Imputing Null LR-scores...
+== Calculating contact-dependent ligand-receptor scores ==
+Computing LR-scores using cont_dep database.
+- Ligand: contact, Receptor: Raw.
+- Number of valid intrs: 157 out of 355 from database.
+Permutation size too small, using 57286 instead.
+Permuting whole dataset 1 times...
+- Permuting ligand Imp slot: contact...
+  |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+- Permuting receptor Imp slot: Raw...
+  |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+- Calculating NULL scores...
+Permuting scores on Score slot: contact-Raw...
+GauEps NN with eps = 30 already pre-calculated, using it.
+Smoothing LR-scores from contact-Raw using NN from diffusion...
+Imputing Null LR-scores...
+Computing LR-scores using cont_dep database.
+- Ligand: Raw, Receptor: Raw.
+- Number of valid intrs: 157 out of 355 from database.
+Permutation size too small, using 57286 instead.
+Permuting whole dataset 1 times...
+- Permuting ligand Imp slot: Raw...
+  |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+- Permuting receptor Imp slot: Raw...
+  |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+- Calculating NULL scores...
+Permuting scores on Score slot: Raw-Raw...
+- A total of 1 interactions are empty in NULL scores.
+- Removing 1 corresponding intr from REAL scores.
+GauEps NN with eps = 30 already pre-calculated, using it.
+Smoothing LR-scores from Raw-Raw using NN from diffusion...
+Imputing Null LR-scores...
+Inferring significant beads on LR-score 'diffusion-Raw_smooth', using imputation 'Raw'... 
+- Number of interactions that have significant i-niche: 702
+- Number of high quality interactions: 71
+Inferring significant beads on LR-score 'contact-Raw_smooth', using imputation 'Raw'... 
+- Number of interactions that have significant i-niche: 150
+- Number of high quality interactions: 42
+Inferring significant beads on LR-score 'Raw-Raw_smooth', using imputation 'Raw'... 
+- Number of interactions that have significant i-niche: 104
+- Number of high quality interactions: 0
+2026-12-10 19:36:27 diffusion-Raw: tested 812, with significant cells 0, high-quality 0
+2026-12-10 19:36:27 diffusion-Raw_smooth: tested 812, with significant cells 702, high-quality 71
+2026-12-10 19:36:27 contact-Raw: tested 157, with significant cells 0, high-quality 0
+2026-12-10 19:36:27 contact-Raw_smooth: tested 157, with significant cells 150, high-quality 42
+2026-12-10 19:36:27 Raw-Raw: tested 156, with significant cells 0, high-quality 0
+2026-12-10 19:36:27 Raw-Raw_smooth: tested 156, with significant cells 104, high-quality 0
+2026-12-10 19:36:27 done in 7.8 min

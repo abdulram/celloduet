@@ -1,0 +1,6 @@
+input GSM9730462_WTM_cell_feature_matrix.h5.gz: cells 57883, gene features 5006
+markers on panel: BAM ['Mrc1', 'Cd163', 'F13a1', 'Lyve1', 'Siglec1', 'Ms4a7', 'Folr2'] | microglia ['Tmem119', 'Cx3cr1', 'Sall1'] | endothelial ['Pecam1', 'Flt1', 'Esam'] | mural ['Kcnj8', 'Vtn', 'Abcc9', 'Notch3', 'Cspg4', 'Des', 'Myh11']
+overlaps: BAM&endo 13 | microglia&endo 77 | mural&BAM 17 (precedence BAM > microglia > endothelial > mural)
+cell types: {'other': 51469, 'endothelial': 3318, 'microglia': 1760, 'mural': 1221, 'BAM': 115}
+1:1 ortholog mapping: kept 4654 of 5006 genes; dropped 352
+scramble seed 1; orthologs resources/orthologs_mgi/mouse_human_1to1.csv sha256 7e689d0d27d20a508514f28410aabb57494f1b5971afd0b3fb2da6fef8a44671

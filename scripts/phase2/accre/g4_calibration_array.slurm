@@ -1,4 +1,6 @@
 #!/bin/bash
+# SUPERSEDED 2026-12-10 (D15): the null splits use donor-level limma (scripts/phase2/g4_nullsplit_diagnostics.R, method D,
+# 200 splits run in the cloud container) and the 1,000 CPS permutations are run in the cloud container. Kept for the record.
 # G4 calibration on ACCRE (checker v1 §3 FPR 1 + G4 donor-structure check).
 # Submit from the repository root after copying the pseudobulk folder (PB_DIR):
 #   sbatch --array=0-19  --export=ALL,MODE=nullsplit,NPER=10 scripts/phase2/accre/g4_calibration_array.slurm   # 200 null splits
