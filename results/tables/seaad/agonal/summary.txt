@@ -1,0 +1,26 @@
+    celltype  group     N
+      <char> <char> <int>
+1:       BAM     AD    25
+2:       BAM   CTRL    12
+3:       BAM   <NA>    19
+4: microglia     AD    36
+5: microglia   CTRL    17
+6: microglia   <NA>    29
+    celltype         adnc     N
+      <char>       <char> <int>
+1:       BAM         High    27
+2:       BAM Intermediate    14
+3:       BAM          Low     9
+4:       BAM       Not AD     6
+5: microglia         High    40
+6: microglia Intermediate    21
+7: microglia          Low    12
+8: microglia       Not AD     9
+microglia_binary                         genes 18758  FDR<0.1  752  FDR<0.05  278
+microglia_adnc                           genes 18849  FDR<0.1  179  FDR<0.05   34
+BAM_binary                               genes  8245  FDR<0.1   20  FDR<0.05    2
+BAM_adnc                                 genes  7912  FDR<0.1    6  FDR<0.05    0
+interaction binary donors 37 rho 0.282 
+interaction_binary                       genes  8240  FDR<0.1    0  FDR<0.05    0
+interaction adnc donors 56 rho 0.278 
+interaction_adnc                         genes  7906  FDR<0.1    8  FDR<0.05    0

@@ -29,10 +29,10 @@ for cv in ["base", "agonal"]:
                 crow.append(dict(covset=cv, model=k, contrast=con, cls=c, n=len(gg), same_sign=agree, frac=agree / len(gg), binom_p=binomtest(agree, len(gg), 0.5, alternative="greater").pvalue,
                                  seaad_P05_same_sign=int(((np.sign(cls.loc[gg, col]) == np.sign(S.loc[gg, "logFC"])) & (S.loc[gg, "P"] < 0.05)).sum()),
                                  genes=",".join(f"{x}({S.loc[x,'logFC']:+.2f})" for x in gg)))
-R = pd.DataFrame(rows); C = pd.DataFrame(crow)
-R.to_csv(tab / "07_seaad_replication.tsv", sep="\t", index=False); C.to_csv(tab / "07_seaad_class_replication.tsv", sep="\t", index=False)
+R = pd.DataFrame(rows); CL = pd.DataFrame(crow)
+R.to_csv(tab / "07_seaad_replication.tsv", sep="\t", index=False); CL.to_csv(tab / "07_seaad_class_replication.tsv", sep="\t", index=False)
 pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 120)
-print(R.round(3).to_string()); print(C.drop(columns="genes").round(3).to_string())
+print(R.round(3).to_string()); print(CL.drop(columns="genes").round(3).to_string())
 # agonal scores
 pb = pd.read_csv(root / "data/processed/seaad/pb_counts.tsv.gz", sep="\t", index_col=0)
 D = pd.read_csv(sd / "base/seaad_donor_samples.tsv", sep="\t")

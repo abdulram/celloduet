@@ -1,0 +1,96 @@
+pathway	model	NES	padj	celltype	cohort	label
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	BAM_bothregions	-1.97152722363507	0.00623277504449712	BAM	Yang (AD vs NCI)	TNFA_SIGNALING_VIA_NFKB
+HALLMARK_INTERFERON_GAMMA_RESPONSE	BAM_bothregions	-1.53832917165502	0.190329392865386	BAM	Yang (AD vs NCI)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	interaction_bothregions	-1.93081397705227	0.0103111560178706	interaction	Yang (AD vs NCI)	TNFA_SIGNALING_VIA_NFKB
+HALLMARK_INTERFERON_GAMMA_RESPONSE	interaction_bothregions	-0.99633332153632	0.950381679389313	interaction	Yang (AD vs NCI)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	microglia_bothregions	-2.40693962258855	3.17166812032445e-06	microglia	Yang (AD vs NCI)	TNFA_SIGNALING_VIA_NFKB
+HALLMARK_HYPOXIA	microglia_bothregions	-2.21819446038892	6.51406569764843e-05	microglia	Yang (AD vs NCI)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	microglia_bothregions	-1.97608181186673	0.000991245156801135	microglia	Yang (AD vs NCI)	INTERFERON_GAMMA_RESPONSE
+Sun2023_MG7_markers	BAM_bothregions	-2.92954206137882	3.37867683863913e-23	BAM	Yang (AD vs NCI)	Sun MG7 glycolytic
+Sun2023_MG2_markers	BAM_bothregions	-2.57493948711319	9.25381109718816e-11	BAM	Yang (AD vs NCI)	Sun MG2 inflammatory I
+Sun2023_MG10_markers	BAM_bothregions	-2.31547416427361	5.85876857934982e-08	BAM	Yang (AD vs NCI)	Sun MG10 inflammatory III
+Sun2023_MG5_markers	BAM_bothregions	-1.99507287657939	5.62945858743873e-06	BAM	Yang (AD vs NCI)	Sun MG5 phagocytic
+Sun2023_MG0_markers	BAM_bothregions	2.30947121425275	1.44362572476947e-05	BAM	Yang (AD vs NCI)	Sun MG0 homeostatic
+Sun2023_MG6_markers	BAM_bothregions	-2.09186215755097	1.44362572476947e-05	BAM	Yang (AD vs NCI)	Sun MG6 stress-related
+Sun2023_MG4_markers	BAM_bothregions	0.981584424906421	0.616050955414013	BAM	Yang (AD vs NCI)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	interaction_bothregions	-2.48337463789463	5.61493401598807e-10	interaction	Yang (AD vs NCI)	Sun MG5 phagocytic
+Sun2023_MG7_markers	interaction_bothregions	-2.32241920255024	8.96267230551083e-10	interaction	Yang (AD vs NCI)	Sun MG7 glycolytic
+Sun2023_MG0_markers	interaction_bothregions	2.24032359231558	0.000164040241420769	interaction	Yang (AD vs NCI)	Sun MG0 homeostatic
+Sun2023_MG4_markers	interaction_bothregions	-1.6247223088427	0.00851293700007119	interaction	Yang (AD vs NCI)	Sun MG4 lipid-processing
+Sun2023_MG6_markers	interaction_bothregions	-1.65929307440556	0.0108750483157895	interaction	Yang (AD vs NCI)	Sun MG6 stress-related
+Sun2023_MG10_markers	interaction_bothregions	-1.54371820833938	0.0193671048538692	interaction	Yang (AD vs NCI)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	interaction_bothregions	-1.0655222326632	0.636029411764706	interaction	Yang (AD vs NCI)	Sun MG2 inflammatory I
+Sun2023_MG7_markers	microglia_bothregions	-3.21377495858826	2.3111718029269e-48	microglia	Yang (AD vs NCI)	Sun MG7 glycolytic
+Sun2023_MG2_markers	microglia_bothregions	-3.24368997763501	6.4947890991002e-31	microglia	Yang (AD vs NCI)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	microglia_bothregions	2.72952691539809	7.43269498356569e-19	microglia	Yang (AD vs NCI)	Sun MG4 lipid-processing
+Sun2023_MG10_markers	microglia_bothregions	-2.50446001805137	1.97710443876617e-15	microglia	Yang (AD vs NCI)	Sun MG10 inflammatory III
+Sun2023_MG6_markers	microglia_bothregions	-2.39643185771562	2.29669122577556e-13	microglia	Yang (AD vs NCI)	Sun MG6 stress-related
+Sun2023_MG0_markers	microglia_bothregions	2.39112931933065	1.2895090467834e-09	microglia	Yang (AD vs NCI)	Sun MG0 homeostatic
+HAM_up_Srinivasan2020	microglia_bothregions	1.88971849311524	0.00367546474688153	microglia	Yang (AD vs NCI)	HAM_up (HAM)
+Sun2023_MG5_markers	microglia_bothregions	-1.36732871747315	0.0664505177150234	microglia	Yang (AD vs NCI)	Sun MG5 phagocytic
+HALLMARK_HYPOXIA	BAM_adnc	-1.31384200214115	0.325318246110325	BAM	SEA-AD (ADNC trend)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	BAM_adnc	-1.07571147026598	0.523338048090523	BAM	SEA-AD (ADNC trend)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	BAM_adnc	-1.63062037967296	0.0837198725003714	BAM	SEA-AD (ADNC trend)	TNFA_SIGNALING_VIA_NFKB
+HAM_up_Srinivasan2020	BAM_adnc	1.04481727750038	0.463369963369963	BAM	SEA-AD (ADNC trend)	HAM_up (HAM)
+Sun2023_MG0_markers	BAM_adnc	2.25690572811555	1.55877563245762e-07	BAM	SEA-AD (ADNC trend)	Sun MG0 homeostatic
+Sun2023_MG10_markers	BAM_adnc	-2.08216410892174	1.24802897639384e-09	BAM	SEA-AD (ADNC trend)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	BAM_adnc	-2.77799979365182	5.1187569478354e-20	BAM	SEA-AD (ADNC trend)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	BAM_adnc	1.4263761015449	0.0101972058183284	BAM	SEA-AD (ADNC trend)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	BAM_adnc	1.43977031601428	0.0103086176809274	BAM	SEA-AD (ADNC trend)	Sun MG5 phagocytic
+Sun2023_MG6_markers	BAM_adnc	-1.21107326053151	0.118586519114688	BAM	SEA-AD (ADNC trend)	Sun MG6 stress-related
+Sun2023_MG7_markers	BAM_adnc	-1.71548973037287	2.6893680898348e-06	BAM	SEA-AD (ADNC trend)	Sun MG7 glycolytic
+HALLMARK_HYPOXIA	BAM_binary	1.03567744360717	0.642857142857143	BAM	SEA-AD (AD vs CTRL)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	BAM_binary	-1.00324011455135	0.706850019277728	BAM	SEA-AD (AD vs CTRL)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	BAM_binary	-1.11351275542966	0.466317249884384	BAM	SEA-AD (AD vs CTRL)	TNFA_SIGNALING_VIA_NFKB
+HAM_up_Srinivasan2020	BAM_binary	1.1161619260982	0.35374149659864	BAM	SEA-AD (AD vs CTRL)	HAM_up (HAM)
+Sun2023_MG0_markers	BAM_binary	1.96907747812526	6.28271870960476e-05	BAM	SEA-AD (AD vs CTRL)	Sun MG0 homeostatic
+Sun2023_MG10_markers	BAM_binary	-1.78434239261253	8.57134708492359e-06	BAM	SEA-AD (AD vs CTRL)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	BAM_binary	-2.4586823851371	5.86247900162793e-14	BAM	SEA-AD (AD vs CTRL)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	BAM_binary	1.36456581922619	0.0479114898003601	BAM	SEA-AD (AD vs CTRL)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	BAM_binary	1.47015870826139	0.0104593905226117	BAM	SEA-AD (AD vs CTRL)	Sun MG5 phagocytic
+Sun2023_MG6_markers	BAM_binary	1.15386436764676	0.2494708994709	BAM	SEA-AD (AD vs CTRL)	Sun MG6 stress-related
+Sun2023_MG7_markers	BAM_binary	1.10483572979325	0.252475838205465	BAM	SEA-AD (AD vs CTRL)	Sun MG7 glycolytic
+HALLMARK_HYPOXIA	interaction_adnc	-1.67129414247859	0.0629269831032537	interaction	SEA-AD (ADNC trend)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	interaction_adnc	0.930522062003313	0.848648648648649	interaction	SEA-AD (ADNC trend)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	interaction_adnc	-1.05833797062177	0.668016194331984	interaction	SEA-AD (ADNC trend)	TNFA_SIGNALING_VIA_NFKB
+HAM_up_Srinivasan2020	interaction_adnc	-2.11788793452031	0.0002388119087922	interaction	SEA-AD (ADNC trend)	HAM_up (HAM)
+Sun2023_MG0_markers	interaction_adnc	2.20826678560545	2.30698532810389e-06	interaction	SEA-AD (ADNC trend)	Sun MG0 homeostatic
+Sun2023_MG10_markers	interaction_adnc	-1.0807363543101	0.429966517857143	interaction	SEA-AD (ADNC trend)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	interaction_adnc	1.62872168140441	0.00106410171609116	interaction	SEA-AD (ADNC trend)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	interaction_adnc	-1.83943146646914	2.76637081170063e-05	interaction	SEA-AD (ADNC trend)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	interaction_adnc	-1.8727373990042	1.72919898829612e-05	interaction	SEA-AD (ADNC trend)	Sun MG5 phagocytic
+Sun2023_MG6_markers	interaction_adnc	-1.03668561065168	0.560026041666667	interaction	SEA-AD (ADNC trend)	Sun MG6 stress-related
+Sun2023_MG7_markers	interaction_adnc	-1.68909181946185	5.29357052637743e-06	interaction	SEA-AD (ADNC trend)	Sun MG7 glycolytic
+HALLMARK_HYPOXIA	interaction_binary	-1.47803681540566	0.183749630279318	interaction	SEA-AD (AD vs CTRL)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	interaction_binary	-0.851374697707461	0.920177383592018	interaction	SEA-AD (AD vs CTRL)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	interaction_binary	-1.1897990882508	0.455373406193078	interaction	SEA-AD (AD vs CTRL)	TNFA_SIGNALING_VIA_NFKB
+HAM_up_Srinivasan2020	interaction_binary	-2.08183209295842	0.000488308480556906	interaction	SEA-AD (AD vs CTRL)	HAM_up (HAM)
+Sun2023_MG0_markers	interaction_binary	2.41937106056413	2.35027020723324e-09	interaction	SEA-AD (AD vs CTRL)	Sun MG0 homeostatic
+Sun2023_MG10_markers	interaction_binary	-1.52881781152128	0.00177742983567414	interaction	SEA-AD (AD vs CTRL)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	interaction_binary	-1.16516863407076	0.29144305307096	interaction	SEA-AD (AD vs CTRL)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	interaction_binary	-2.0373288669506	4.97708758284173e-07	interaction	SEA-AD (AD vs CTRL)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	interaction_binary	-2.28361545513234	2.17035173351017e-10	interaction	SEA-AD (AD vs CTRL)	Sun MG5 phagocytic
+Sun2023_MG6_markers	interaction_binary	-1.08166667224613	0.44840848806366	interaction	SEA-AD (AD vs CTRL)	Sun MG6 stress-related
+Sun2023_MG7_markers	interaction_binary	-1.61865585403904	0.000114139599677709	interaction	SEA-AD (AD vs CTRL)	Sun MG7 glycolytic
+HALLMARK_HYPOXIA	microglia_adnc	1.35722250043087	0.0805795576319197	microglia	SEA-AD (ADNC trend)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	microglia_adnc	1.64836351499946	0.00287030641427892	microglia	SEA-AD (ADNC trend)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	microglia_adnc	1.01450192861961	0.638120229007634	microglia	SEA-AD (ADNC trend)	TNFA_SIGNALING_VIA_NFKB
+HAM_up_Srinivasan2020	microglia_adnc	2.63303095688473	6.4562651095721e-10	microglia	SEA-AD (ADNC trend)	HAM_up (HAM)
+Sun2023_MG0_markers	microglia_adnc	-1.89079684732073	4.85229091036429e-05	microglia	SEA-AD (ADNC trend)	Sun MG0 homeostatic
+Sun2023_MG10_markers	microglia_adnc	-1.57926291082274	0.000391460161318187	microglia	SEA-AD (ADNC trend)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	microglia_adnc	-2.59915579199388	2.9203178108238e-16	microglia	SEA-AD (ADNC trend)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	microglia_adnc	2.78684984721421	5.34071619796951e-20	microglia	SEA-AD (ADNC trend)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	microglia_adnc	3.13126085016375	6.27872547524863e-29	microglia	SEA-AD (ADNC trend)	Sun MG5 phagocytic
+Sun2023_MG6_markers	microglia_adnc	-1.13399096126717	0.231345029239766	microglia	SEA-AD (ADNC trend)	Sun MG6 stress-related
+Sun2023_MG7_markers	microglia_adnc	0.935423035146249	0.693203883495146	microglia	SEA-AD (ADNC trend)	Sun MG7 glycolytic
+HALLMARK_HYPOXIA	microglia_binary	2.08115789602806	5.11776420888798e-07	microglia	SEA-AD (AD vs CTRL)	HYPOXIA
+HALLMARK_INTERFERON_GAMMA_RESPONSE	microglia_binary	2.03732432930783	5.11776420888798e-07	microglia	SEA-AD (AD vs CTRL)	INTERFERON_GAMMA_RESPONSE
+HALLMARK_TNFA_SIGNALING_VIA_NFKB	microglia_binary	1.51997501007936	0.00364804713665034	microglia	SEA-AD (AD vs CTRL)	TNFA_SIGNALING_VIA_NFKB
+HAM_up_Srinivasan2020	microglia_binary	2.81776123983436	1.68947730541571e-10	microglia	SEA-AD (AD vs CTRL)	HAM_up (HAM)
+Sun2023_MG0_markers	microglia_binary	-1.76508068810112	0.000364627468072075	microglia	SEA-AD (AD vs CTRL)	Sun MG0 homeostatic
+Sun2023_MG10_markers	microglia_binary	1.89293947013445	5.2497436701098e-08	microglia	SEA-AD (AD vs CTRL)	Sun MG10 inflammatory III
+Sun2023_MG2_markers	microglia_binary	-1.09320983376065	0.305253456221198	microglia	SEA-AD (AD vs CTRL)	Sun MG2 inflammatory I
+Sun2023_MG4_markers	microglia_binary	3.36607454123628	3.23676130939797e-34	microglia	SEA-AD (AD vs CTRL)	Sun MG4 lipid-processing
+Sun2023_MG5_markers	microglia_binary	3.69655444739787	3.21769839898464e-45	microglia	SEA-AD (AD vs CTRL)	Sun MG5 phagocytic
+Sun2023_MG6_markers	microglia_binary	2.30578222673101	5.41851801840075e-14	microglia	SEA-AD (AD vs CTRL)	Sun MG6 stress-related
+Sun2023_MG7_markers	microglia_binary	3.20124155201839	7.49077574612123e-45	microglia	SEA-AD (AD vs CTRL)	Sun MG7 glycolytic
