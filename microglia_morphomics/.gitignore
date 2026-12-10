@@ -1,0 +1,20 @@
+# Raw microscopy and derived image data: never commit
+*.czi
+*.lif
+*.nd2
+*.ims
+*.vsi
+*.tif
+*.tiff
+*.zarr/
+*.ome.zarr/
+*.npy
+*.npz
+*.h5
+# Pipeline outputs and local data folders
+work/
+data/
+audit/thumbnails/
+# Environments
+.venv/
+__pycache__/

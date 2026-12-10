@@ -1,0 +1,2 @@
+file	animal_id	treatment	section_id	sagittal_level	imaging_batch	sex	age_weeks	notes
+example_section1.czi	M01	NTC	S1		2026-11-01	M	24	delete this example row
