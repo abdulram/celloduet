@@ -1,0 +1,7 @@
+model	n	rho_logFC_vs_logspan	p_span	rho_logFC_vs_AveExpr	p_expr
+microglia_bothregions	3406	0.0735	0.0	0.0218	0.2024
+microglia_hippocampus	3406	0.0445	0.0094	0.0101	0.5556
+BAM_bothregions	864	0.1245	0.0002	0.0534	0.1169
+BAM_hippocampus	910	0.0683	0.0395	0.038	0.252
+interaction_bothregions	858	0.0234	0.4932	0.1378	0.0001
+interaction_hippocampus	902	0.0136	0.6844	0.1063	0.0014

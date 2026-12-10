@@ -1,0 +1,9 @@
+celltype	metric	median_AD	median_NCI	MWU_p
+microglia	median_umi	587.0	690.25	0.7648
+microglia	median_genes	479.0	560.25	0.7648
+microglia	median_pct_mt	0.1702	0.1751	0.3974
+microglia	median_contam	0.0331	0.0303	0.4966
+BAM	median_umi	615.75	682.0	0.6985
+BAM	median_genes	505.0	549.0	0.8603
+BAM	median_pct_mt	0.3441	0.2741	0.8053
+BAM	median_contam	0.0588	0.062	0.7513

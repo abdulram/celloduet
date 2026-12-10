@@ -1,0 +1,7 @@
+class	n	robust_ambient	hpc_same_sign
+BAM_specific	3	1.0	1.0
+ambient_prone	15		1.0
+ambiguous	16		0.81
+concordant_down	20	0.95	1.0
+concordant_up	10	0.7	1.0
+interaction_other	3	1.0	1.0
