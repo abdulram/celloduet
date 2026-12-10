@@ -9,9 +9,10 @@ set.seed(0)
 a <- commandArgs(TRUE); layer <- ifelse(length(a) >= 1, a[1], "decontX"); covset <- ifelse(length(a) >= 2, a[2], "base")
 minN <- ifelse(length(a) >= 3, as.integer(a[3]), 10L); drop <- ifelse(length(a) >= 4, a[4], "")
 hpc_only <- length(a) >= 5 && a[5] == "hpconly"  # LODO runs: hippocampus models only
+minCount <- as.numeric(Sys.getenv("DE_MIN_COUNT", "5"))  # filterByExpr min.count; primary = 5 (user decision), 10 = edgeR default (sensitivity)
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(FALSE), value = TRUE))), ".."))
 pbdir <- file.path(root, "data/processed/pseudobulk")
-tag <- paste0(layer, "_", covset, "_min", minN, ifelse(drop == "", "", paste0("_drop_", gsub(" ", "", drop))))
+tag <- paste0(layer, "_", covset, "_min", minN, "_mc", minCount, ifelse(drop == "", "", paste0("_drop_", gsub(" ", "", drop))))
 out <- file.path(root, "results/tables/de", tag); dir.create(out, recursive = TRUE, showWarnings = FALSE)
 pb <- as.matrix(data.frame(fread(file.path(pbdir, paste0("pb_", layer, ".tsv.gz"))), row.names = 1, check.names = FALSE))
 cd <- data.frame(fread(file.path(pbdir, "pb_coldata.tsv")))
@@ -49,7 +50,7 @@ add_cols <- function(tt, fit, coef, ct, regions) {
 log <- c()
 run_ct <- function(ct, regs) {
   s <- cd[cd$celltype == ct & cd$region %in% regs, ]; s <- droplevels(s)
-  y <- DGEList(pb[, s$sample]); keep <- filterByExpr(y, group = s$diagnosis); y <- calcNormFactors(y[keep, , keep.lib.sizes = FALSE])
+  y <- DGEList(pb[, s$sample]); keep <- filterByExpr(y, group = s$diagnosis, min.count = minCount); y <- calcNormFactors(y[keep, , keep.lib.sizes = FALSE])
   both <- length(regs) == 2
   form <- as.formula(paste("~ diagnosis +", covs, if (both) "+ region" else ""))
   ff <- fit_limma(y, form, s, if (both) s$donor else NULL); fit <- ff$fit
@@ -76,6 +77,6 @@ for (regs in if (hpc_only) list(c("Hpc")) else list(c("Hpc"), c("Hpc", "Ctx"))) 
   fwrite(run_int(regs, intersect(mg$keep, bam$keep)), file.path(out, paste0("DE_interaction", sfx, ".tsv")), sep = "\t")
 }
 fwrite(cd, file.path(out, "samples_used.tsv"), sep = "\t")
-writeLines(c(paste("layer:", layer, "| covariates:", covs, "| min nuclei:", minN, "| dropped donor:", drop), log), file.path(out, "summary.txt"))
+writeLines(c(paste("layer:", layer, "| covariates:", covs, "| min nuclei:", minN, "| filterByExpr min.count:", minCount, "| dropped donor:", drop), log), file.path(out, "summary.txt"))
 writeLines(capture.output(sessionInfo()), file.path(out, "sessionInfo.txt"))
 cat(log, sep = "\n")

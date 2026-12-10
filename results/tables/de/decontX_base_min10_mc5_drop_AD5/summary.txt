@@ -1,0 +1,4 @@
+layer: decontX | covariates: sex + age_z | min nuclei: 10 | filterByExpr min.count: 5 | dropped donor: AD 5
+microglia Hpc: 16 samples (AD 8 / NCI 8), 3727 genes, FDR<0.1: 2, FDR<0.05: 2, donor corr: NA
+BAM Hpc: 14 samples (AD 7 / NCI 7), 973 genes, FDR<0.1: 8, FDR<0.05: 2, donor corr: NA
+interaction Hpc: 30 samples, 966 genes, FDR<0.1: 0, donor corr: 0.344

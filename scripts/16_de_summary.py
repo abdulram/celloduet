@@ -4,17 +4,17 @@
 import pathlib, numpy as np, pandas as pd
 from scipy.stats import spearmanr
 ROOT = pathlib.Path(__file__).resolve().parents[1]; DE = ROOT / "results/tables/de"; TAB = ROOT / "results/tables"
-P = DE / "decontX_base_min10"
+P = DE / "decontX_base_min10_mc5"
 rd = lambda p: pd.read_csv(p, sep="\t").set_index("gene")
 prim = {k: rd(P / f"DE_{k}.tsv") for k in ["microglia", "BAM", "interaction"]}
 amb = pd.read_csv(ROOT / "data/processed/pseudobulk/ambient_prone_genes.tsv", sep="\t", index_col=0)["ambient_source"]
-amb_sens = {k: rd(DE / "decontX_ambient_min10" / f"DE_{k}.tsv") for k in prim if (DE / "decontX_ambient_min10" / f"DE_{k}.tsv").exists()}
+amb_sens = {k: rd(DE / "decontX_ambient_min10_mc5" / f"DE_{k}.tsv") for k in prim if (DE / "decontX_ambient_min10_mc5" / f"DE_{k}.tsv").exists()}
 for k in prim:
     prim[k]["ambient_prone"] = prim[k].index.isin(amb.index); prim[k]["ambient_source"] = amb.reindex(prim[k].index).values
     if k in amb_sens:
         prim[k]["logFC_ambientadj"] = amb_sens[k].logFC.reindex(prim[k].index); prim[k]["FDR_ambientadj"] = amb_sens[k].FDR.reindex(prim[k].index)
 # LODO sign stability (hippocampus)
-lodo_dirs = sorted(DE.glob("decontX_base_min10_drop_*"))
+lodo_dirs = sorted(DE.glob("decontX_base_min10_mc5_drop_*"))
 for k in ["microglia", "BAM", "interaction"]:
     base = prim[k]; signs, sig = [], []
     for d in lodo_dirs:
@@ -37,12 +37,12 @@ def comp(name, k, other, lfc_col="logFC", fdr_col="FDR"):
         sign_agree_all=(np.sign(a.logFC) == np.sign(o[lfc_col])).mean(),
         sign_agree_top200=(np.sign(a.loc[top, "logFC"]) == np.sign(o.loc[top, lfc_col])).mean(),
         n_sig_primary=int(sa.sum()), n_sig_other=int(so.sum()), n_sig_both=int((sa & so).sum())))
-for tag in ["decontX_batch_min10", "decontX_contam_min10", "decontX_ambient_min10", "counts_base_min10"]:
+for tag in ["decontX_batch_min10_mc5", "decontX_contam_min10_mc5", "decontX_ambient_min10_mc5", "counts_base_min10_mc5", "decontX_base_min10_mc10"]:
     for k in ["microglia", "BAM", "interaction"]:
         f = DE / tag / f"DE_{k}.tsv"
         if f.exists(): comp(tag, k, rd(f))
 for k in ["microglia", "BAM"]:
-    f = DE / "deseq2_decontX_min10" / f"DESeq2_{k}.tsv"
+    f = DE / "deseq2_decontX_min10_mc5" / f"DESeq2_{k}.tsv"
     if f.exists(): comp("DESeq2", k, rd(f), "log2FC", "FDR")
     f = DE / "mast_paper" / f"MAST_{k}_hippocampus.tsv"
     if f.exists():

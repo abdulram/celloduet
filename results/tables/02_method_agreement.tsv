@@ -1,0 +1,20 @@
+cell_or_test	comparison	n_genes	spearman_logFC	sign_agree_all	sign_agree_top200	n_sig_primary	n_sig_other	n_sig_both
+microglia	decontX_batch_min10_mc5	3752	0.851	0.84	1.0	5	14	5
+BAM	decontX_batch_min10_mc5	973	0.853	0.834	1.0	8	11	7
+interaction	decontX_batch_min10_mc5	965	0.958	0.917	1.0	0	0	0
+microglia	decontX_contam_min10_mc5	3752	0.899	0.873	1.0	5	5	3
+BAM	decontX_contam_min10_mc5	973	0.979	0.952	1.0	8	13	8
+interaction	decontX_contam_min10_mc5	965	0.958	0.912	1.0	0	0	0
+microglia	decontX_ambient_min10_mc5	3752	0.933	0.906	1.0	5	10	5
+BAM	decontX_ambient_min10_mc5	973	0.965	0.927	1.0	8	19	8
+interaction	decontX_ambient_min10_mc5	965	0.968	0.933	1.0	0	1	0
+microglia	counts_base_min10_mc5	3749	0.986	0.982	0.995	5	4	4
+BAM	counts_base_min10_mc5	953	0.998	0.979	1.0	8	9	8
+interaction	counts_base_min10_mc5	945	0.996	0.984	1.0	0	0	0
+microglia	decontX_base_min10_mc10	2210	0.996	0.977	1.0	2	0	0
+BAM	decontX_base_min10_mc10	363	0.984	0.917	1.0	4	5	4
+interaction	decontX_base_min10_mc10	358	0.988	0.955	1.0	0	1	0
+microglia	DESeq2	3752	0.914	0.892	1.0	5	3	2
+microglia	MAST_paper_settings(sig=paper thresholds)	1219	0.786	0.816	0.99	1	87	1
+BAM	DESeq2	973	0.927	0.909	0.995	8	5	4
+BAM	MAST_paper_settings(sig=paper thresholds)	949	0.786	0.815	0.995	4	14	4

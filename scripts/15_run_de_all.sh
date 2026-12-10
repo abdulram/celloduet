@@ -10,6 +10,7 @@ R scripts/11_de.R decontX batch 10 &                  # sensitivity: inferred ba
 R scripts/11_de.R decontX contam 10 &                 # sensitivity: DecontX contamination covariate
 R scripts/11_de.R decontX ambient 10 &                # sensitivity: glial ambient covariate
 R scripts/11_de.R counts base 10 &                    # sensitivity: no DecontX
+DE_MIN_COUNT=10 R scripts/11_de.R decontX base 10 &  # sensitivity: edgeR default gene filter
 R scripts/14_deseq2.R &                               # sensitivity: DESeq2
 wait
 .venv/bin/python -I -W ignore scripts/12_mast_export.py
