@@ -1,0 +1,13 @@
+state	label	quote_from_PMC10644954_fulltext
+MG0	homeostatic	"We annotated homeostatic microglia (MG0) with high expression of well-known homeostatic markers P2RY12 and CX3CR1"
+MG1	neuronal surveillance	"neuronal surveillance microglia (MG1) with high expression of neurotransmitter receptors"
+MG2	inflammatory I	"We further annotated MG2 as inflammatory I ( CPEB4 / TMEM163/IL4R )"
+MG3	ribosome biogenesis	"We found that MG3 showed strongest enrichment to ribosome biogenesis"
+MG4	lipid-processing	"We annotated MG4 as a lipid-processing state"
+MG5	phagocytic	"We annotated MG5 as a phagocytic state"
+MG6	stress-related	"We annotated MG6 as a stress-related state based on the significant enrichment in response to unfolded protein"
+MG7	glycolytic	"MG7 as a glycolytic state because of the enrichment in glycolytic process"
+MG8	inflammatory II	"MG8 as inflammatory II ( LRRK2 / SPON1/FOXP1 )"
+MG10	inflammatory III	"MG10 as inflammatory III ( IL1B / CCL3/RELB )"
+MG11	antiviral	"MG11 as an antiviral state"
+MG12	cycling	"MG12 as a cycling state due to the enrichment in DNA replication"

@@ -1,0 +1,10 @@
+cluster	label	quote_from_PMC7704703_fulltext
+1	no clear signature	"Since some clusters lack a clearly distinguishing signature (such as clusters 1, 2, and 8)"
+2	no clear signature	"Since some clusters lack a clearly distinguishing signature (such as clusters 1, 2, and 8)"
+3	not described	"This inter-relatedness among clusters 1, 2, and 3 suggests that they comprise cells with closely related transcriptomic signatures."
+4	interferon response	"Cluster 4 is enriched in genes belonging to the interferon response signaling pathway"
+5	cytokine signalling / anti-inflammatory (CD83+; CREB/ATF)	"the closely related clusters 5 and 6 feature genes related to anti-inflammatory responses (IL-10, IL-4, and IL-13)"; "CD83 for the cytokine signaling enriched clusters 5 and 6"; "strongest enrichments for CREB and ATF transcription factors in cluster 5"
+6	cytokine signalling / anti-inflammatory (CD83+)	"CD83 for the cytokine signaling enriched clusters 5 and 6"
+7	antigen presentation (CD74-high); reduced in AD cortex	"cluster 7 is enriched in genes related to antigen presentation"; "the cluster 7 signature is reduced in expression in AD"
+8	no clear signature	"Since some clusters lack a clearly distinguishing signature (such as clusters 1, 2, and 8)"
+9	proliferative	"cluster 9 is enriched in genes associated with the cell cycle, suggesting that it may constitute a pool of proliferating microglial cells"

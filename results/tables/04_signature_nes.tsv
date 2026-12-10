@@ -1,0 +1,175 @@
+label	model	NES	padj
+Sun23 MG2 inflammatory I	microglia_bothregions	-3.24368997763501	6.4947890991002e-31
+Sun23 MG2 inflammatory I	BAM_bothregions	-2.57493948711319	9.25381109718816e-11
+Sun23 MG2 inflammatory I	interaction_bothregions	-1.0655222326632	0.636029411764706
+Sun23 MG2 inflammatory I	microglia_hippocampus	-3.2157386968279	1.01610641646984e-30
+Sun23 MG2 inflammatory I	BAM_hippocampus	-2.85101794547563	2.66633481930485e-14
+Sun23 MG2 inflammatory I	interaction_hippocampus	0.962626375275914	0.745223598572328
+Sun23 MG7 glycolytic	microglia_bothregions	-3.21377495858826	2.3111718029269e-48
+Sun23 MG7 glycolytic	BAM_bothregions	-2.92954206137882	3.37867683863913e-23
+Sun23 MG7 glycolytic	interaction_bothregions	-2.32241920255024	8.96267230551083e-10
+Sun23 MG7 glycolytic	microglia_hippocampus	-3.01799966403121	3.07446650454121e-36
+Sun23 MG7 glycolytic	BAM_hippocampus	-2.71745310680246	2.22503312852973e-17
+Sun23 MG7 glycolytic	interaction_hippocampus	-2.10976693528978	4.73258681236339e-07
+Sun23 MG10 inflammatory III	microglia_bothregions	-2.50446001805137	1.97710443876617e-15
+Sun23 MG10 inflammatory III	BAM_bothregions	-2.31547416427361	5.85876857934982e-08
+Sun23 MG10 inflammatory III	interaction_bothregions	-1.54371820833938	0.0193671048538692
+Sun23 MG10 inflammatory III	microglia_hippocampus	-2.3186732821237	3.21782258426118e-12
+Sun23 MG10 inflammatory III	BAM_hippocampus	-2.20749086880403	3.02797353138596e-06
+Sun23 MG10 inflammatory III	interaction_hippocampus	-0.978704407015771	0.745223598572328
+Sun23 MG6 stress-related	microglia_bothregions	-2.39643185771562	2.29669122577556e-13
+Sun23 MG6 stress-related	BAM_bothregions	-2.09186215755097	1.44362572476947e-05
+Sun23 MG6 stress-related	interaction_bothregions	-1.65929307440556	0.0108750483157895
+Sun23 MG6 stress-related	microglia_hippocampus	-2.4467898140018	7.5815105892908e-14
+Sun23 MG6 stress-related	BAM_hippocampus	-2.07436749182476	3.0913159698829e-05
+Sun23 MG6 stress-related	interaction_hippocampus	-1.56851361909794	0.0206646133590159
+Olah20 c3 not described	microglia_bothregions	-2.38656166012416	4.2882404168205e-08
+Olah20 c3 not described	BAM_bothregions	-1.51851571728447	0.153348414306599
+Olah20 c3 not described	interaction_bothregions	0.798279513039479	0.802569169960474
+Olah20 c3 not described	microglia_hippocampus	-2.18321035668175	4.28123891592293e-06
+Olah20 c3 not described	BAM_hippocampus	-1.15322182592063	0.447330447330447
+Olah20 c3 not described	interaction_hippocampus	0.85038178032087	0.815652756829227
+Olah20 c8 no clear signature	microglia_bothregions	-2.03170557844816	7.85417141553512e-05
+Olah20 c8 no clear signature	BAM_bothregions	-1.18404132263217	0.448235974551764
+Olah20 c8 no clear signature	interaction_bothregions	-0.76341094089455	0.802569169960474
+Olah20 c8 no clear signature	microglia_hippocampus	-1.9358276939318	0.000338445958229391
+Olah20 c8 no clear signature	BAM_hippocampus	-0.894784395528565	0.704344729344729
+Olah20 c8 no clear signature	interaction_hippocampus	0.973940644204459	0.745223598572328
+Olah20 c5 cytokine signalling / anti-inflammator	microglia_bothregions	-1.60232081304334	0.000269665003339051
+Olah20 c5 cytokine signalling / anti-inflammator	BAM_bothregions	-1.7039193742943	0.00176758452182473
+Olah20 c5 cytokine signalling / anti-inflammator	interaction_bothregions	-1.24758427890242	0.251502403846154
+Olah20 c5 cytokine signalling / anti-inflammator	microglia_hippocampus	-1.79427064573953	1.77415896520499e-06
+Olah20 c5 cytokine signalling / anti-inflammator	BAM_hippocampus	-1.67389401425729	0.00321296411444685
+Olah20 c5 cytokine signalling / anti-inflammator	interaction_hippocampus	-1.10076858903029	0.4676521210894
+Sun23 MG3 ribosome biogenesis	microglia_bothregions	-1.54410792650081	0.0405352154918714
+Sun23 MG3 ribosome biogenesis	BAM_bothregions	0.944216853442002	0.616050955414013
+Sun23 MG3 ribosome biogenesis	interaction_bothregions	-0.817165735078816	0.802569169960474
+Sun23 MG3 ribosome biogenesis	microglia_hippocampus	-1.93133940023512	9.41927591262533e-05
+Sun23 MG3 ribosome biogenesis	BAM_hippocampus	0.655129697188121	0.926205903527718
+Sun23 MG3 ribosome biogenesis	interaction_hippocampus	1.20754872541333	0.448347107438017
+Sun23 MG5 phagocytic	microglia_bothregions	-1.36732871747315	0.0664505177150234
+Sun23 MG5 phagocytic	BAM_bothregions	-1.99507287657939	5.62945858743873e-06
+Sun23 MG5 phagocytic	interaction_bothregions	-2.48337463789463	5.61493401598807e-10
+Sun23 MG5 phagocytic	microglia_hippocampus	-1.62170784305366	0.00197581278881117
+Sun23 MG5 phagocytic	BAM_hippocampus	-1.76182190355223	0.000929561106821887
+Sun23 MG5 phagocytic	interaction_hippocampus	-1.7286057402979	0.00325172982252151
+DAM overall (Keren-Shaul17)_up	microglia_bothregions	-1.2055032725049	0.264758497316637
+DAM overall (Keren-Shaul17)_up	BAM_bothregions	-1.21459319944769	0.399157641395909
+DAM overall (Keren-Shaul17)_up	interaction_bothregions	-1.00371895320035	0.642199488491049
+DAM overall (Keren-Shaul17)_up	microglia_hippocampus	-1.11345864213175	0.323352076417587
+DAM overall (Keren-Shaul17)_up	BAM_hippocampus	-0.975669301471252	0.654297872340425
+DAM overall (Keren-Shaul17)_up	interaction_hippocampus	0.554074755872936	0.990196078431373
+Sun23 MG8 inflammatory II	microglia_bothregions	-1.18122718741753	0.264758497316637
+Sun23 MG8 inflammatory II	BAM_bothregions	-1.03178456994367	0.547643020594966
+Sun23 MG8 inflammatory II	interaction_bothregions	-1.56895994865752	0.0193952022454645
+Sun23 MG8 inflammatory II	microglia_hippocampus	-1.20258011936957	0.206877271456528
+Sun23 MG8 inflammatory II	BAM_hippocampus	1.03835809096391	0.532448832664815
+Sun23 MG8 inflammatory II	interaction_hippocampus	-1.27996356839822	0.308705428846772
+DAM overall (Keren-Shaul17)_down	microglia_bothregions	-1.17724493828945	0.377348362855609
+DAM overall (Keren-Shaul17)_down	BAM_bothregions	0.769347373398105	0.853913373860183
+DAM overall (Keren-Shaul17)_down	interaction_bothregions	1.29423562442675	0.386985391766268
+DAM overall (Keren-Shaul17)_down	microglia_hippocampus	-1.36486761609616	0.206877271456528
+DAM overall (Keren-Shaul17)_down	BAM_hippocampus	1.02134093749458	0.608607350096712
+DAM overall (Keren-Shaul17)_down	interaction_hippocampus	1.68887633171787	0.0403091712044875
+Olah20 c4 interferon response	microglia_bothregions	-1.07257058500965	0.403960029607698
+Olah20 c4 interferon response	BAM_bothregions	-0.806273649090552	0.853913373860183
+Olah20 c4 interferon response	interaction_bothregions	0.819204679416981	0.802569169960474
+Olah20 c4 interferon response	microglia_hippocampus	1.16152136716703	0.238845642680843
+Olah20 c4 interferon response	BAM_hippocampus	-1.08091096018245	0.523230490018149
+Olah20 c4 interferon response	interaction_hippocampus	-0.915346558752752	0.754293893129771
+Olah20 c6 cytokine signalling / anti-inflammator	microglia_bothregions	-1.0275227268587	0.473537137428045
+Olah20 c6 cytokine signalling / anti-inflammator	BAM_bothregions	1.22503729013104	0.197595248442706
+Olah20 c6 cytokine signalling / anti-inflammator	interaction_bothregions	1.29436728354482	0.140068678836075
+Olah20 c6 cytokine signalling / anti-inflammator	microglia_hippocampus	1.13166596998551	0.206877271456528
+Olah20 c6 cytokine signalling / anti-inflammator	BAM_hippocampus	1.06661327082391	0.487207602339181
+Olah20 c6 cytokine signalling / anti-inflammator	interaction_hippocampus	0.853638849741172	0.906354802648551
+Olah20 c1 no clear signature	microglia_bothregions	-0.977441236121207	0.568129032258065
+Olah20 c1 no clear signature	BAM_bothregions	-1.24224937918638	0.440515532055519
+Olah20 c1 no clear signature	interaction_bothregions	-1.02389201059837	0.642199488491049
+Olah20 c1 no clear signature	microglia_hippocampus	-1.3505750506441	0.206877271456528
+Olah20 c1 no clear signature	BAM_hippocampus	-1.3521170883678	0.299115518627714
+Olah20 c1 no clear signature	interaction_hippocampus	0.774304135033995	0.819105691056911
+Sun23 MG11 antiviral	microglia_bothregions	-0.874044146936063	0.802867965367965
+Sun23 MG11 antiviral	BAM_bothregions	0.706109073218176	0.911212121212121
+Sun23 MG11 antiviral	interaction_bothregions	1.30326001141329	0.345555881490173
+Sun23 MG11 antiviral	microglia_hippocampus	0.695196985381331	0.977437641723356
+Sun23 MG11 antiviral	BAM_hippocampus	-0.751160981389428	0.888125486129116
+Sun23 MG11 antiviral	interaction_hippocampus	0.993266315253692	0.745223598572328
+Sun23 MG1 neuronal surveillance	microglia_bothregions	-0.6192572898259	0.982421875
+Sun23 MG1 neuronal surveillance	BAM_bothregions	1.12769263582295	0.448235974551764
+Sun23 MG1 neuronal surveillance	interaction_bothregions	0.938059855195283	0.696049896049896
+Sun23 MG1 neuronal surveillance	microglia_hippocampus	-1.03901557443635	0.484025157232705
+Sun23 MG1 neuronal surveillance	BAM_hippocampus	0.900987905929628	0.704344729344729
+Sun23 MG1 neuronal surveillance	interaction_hippocampus	1.27876239479782	0.377383396890584
+Bellenguez2022_newloci_tier2	microglia_bothregions	0.759153886997479	0.827731092436975
+Bellenguez2022_newloci_tier2	BAM_bothregions		
+Bellenguez2022_newloci_tier2	interaction_bothregions		
+Bellenguez2022_newloci_tier2	microglia_hippocampus	-0.7050060836142	0.877451907915484
+Bellenguez2022_newloci_tier2	BAM_hippocampus		
+Bellenguez2022_newloci_tier2	interaction_hippocampus		
+Sun23 MG12 cycling	microglia_bothregions	0.832004530916197	0.96016081871345
+Sun23 MG12 cycling	BAM_bothregions	-1.30256826216601	0.256557168321874
+Sun23 MG12 cycling	interaction_bothregions	-1.29634814202263	0.251502403846154
+Sun23 MG12 cycling	microglia_hippocampus	-0.767691880706404	0.978142076502732
+Sun23 MG12 cycling	BAM_hippocampus	-1.35591746602722	0.225045372050817
+Sun23 MG12 cycling	interaction_hippocampus	-1.56503660643738	0.0398254350417591
+Olah20 c9 proliferative	microglia_bothregions	0.851741069370323	0.96016081871345
+Olah20 c9 proliferative	BAM_bothregions	0.643821933917446	1.0
+Olah20 c9 proliferative	interaction_bothregions	0.691443397179902	0.984031936127744
+Olah20 c9 proliferative	microglia_hippocampus	0.889504383715136	0.877451907915484
+Olah20 c9 proliferative	BAM_hippocampus	0.646829895878201	0.99548532731377
+Olah20 c9 proliferative	interaction_hippocampus	-1.16782228848291	0.377383396890584
+Bellenguez2022_newloci_tier1	microglia_bothregions	0.883926233118715	0.72265625
+Bellenguez2022_newloci_tier1	BAM_bothregions	-1.4568095610196	0.197595248442706
+Bellenguez2022_newloci_tier1	interaction_bothregions	-1.00919177915899	0.642199488491049
+Bellenguez2022_newloci_tier1	microglia_hippocampus	0.974906501829572	0.57484640831758
+Bellenguez2022_newloci_tier1	BAM_hippocampus	-1.32019987719827	0.308815502183406
+Bellenguez2022_newloci_tier1	interaction_hippocampus	-0.898208360937925	0.754293893129771
+Olah20 c7 antigen presentation (CD74-high); redu	microglia_bothregions	1.09094271738662	0.377348362855609
+Olah20 c7 antigen presentation (CD74-high); redu	BAM_bothregions	1.10245594966528	0.448235974551764
+Olah20 c7 antigen presentation (CD74-high); redu	interaction_bothregions	0.967350300274538	0.688204108681246
+Olah20 c7 antigen presentation (CD74-high); redu	microglia_hippocampus	1.13549132685843	0.268480725623583
+Olah20 c7 antigen presentation (CD74-high); redu	BAM_hippocampus	1.25070035775012	0.299115518627714
+Olah20 c7 antigen presentation (CD74-high); redu	interaction_hippocampus	1.17933575524092	0.38896447467876
+Olah20 c2 no clear signature	microglia_bothregions	1.12005868881137	0.264362787984835
+Olah20 c2 no clear signature	BAM_bothregions	1.60636403788274	0.00176758452182473
+Olah20 c2 no clear signature	interaction_bothregions	1.76377354886755	0.000164040241420769
+Olah20 c2 no clear signature	microglia_hippocampus	1.21757414144827	0.0660507282020668
+Olah20 c2 no clear signature	BAM_hippocampus	1.41485086834139	0.0148617823029547
+Olah20 c2 no clear signature	interaction_hippocampus	1.52094650584746	0.0087116343741104
+MGnD_down (Krasemann17)	microglia_bothregions	1.1642529347523	0.356013745704467
+MGnD_down (Krasemann17)	BAM_bothregions	1.55291326280858	0.153348414306599
+MGnD_down (Krasemann17)	interaction_bothregions	1.53753110837542	0.120182951751314
+MGnD_down (Krasemann17)	microglia_hippocampus	-1.14741725734339	0.323352076417587
+MGnD_down (Krasemann17)	BAM_hippocampus	1.45006242261012	0.243471431376399
+MGnD_down (Krasemann17)	interaction_hippocampus	1.82018444963844	0.0177908146764432
+Bellenguez2022_AD_loci_nearest_gene	microglia_bothregions	1.22832990123201	0.28062439368551
+Bellenguez2022_AD_loci_nearest_gene	BAM_bothregions	1.00900809453302	0.547643020594966
+Bellenguez2022_AD_loci_nearest_gene	interaction_bothregions	1.05322047485774	0.642199488491049
+Bellenguez2022_AD_loci_nearest_gene	microglia_hippocampus	0.789883260535294	0.877451907915484
+Bellenguez2022_AD_loci_nearest_gene	BAM_hippocampus	-0.931744627847884	0.654297872340425
+Bellenguez2022_AD_loci_nearest_gene	interaction_hippocampus	0.962955223161767	0.745223598572328
+MGnD_up (Krasemann17)	microglia_bothregions	1.4374885504984	0.156299503643468
+MGnD_up (Krasemann17)	BAM_bothregions	1.15208434962199	0.448235974551764
+MGnD_up (Krasemann17)	interaction_bothregions	-0.816585461602206	0.802569169960474
+MGnD_up (Krasemann17)	microglia_hippocampus	1.19707478598896	0.323352076417587
+MGnD_up (Krasemann17)	BAM_hippocampus	1.47150620596199	0.220797720797721
+MGnD_up (Krasemann17)	interaction_hippocampus	0.875411086734761	0.758470824949698
+HAM_up (Srinivasan20)	microglia_bothregions	1.88971849311524	0.00367546474688153
+HAM_up (Srinivasan20)	BAM_bothregions		
+HAM_up (Srinivasan20)	interaction_bothregions		
+HAM_up (Srinivasan20)	microglia_hippocampus	1.65710037180369	0.0542772576343443
+HAM_up (Srinivasan20)	BAM_hippocampus		
+HAM_up (Srinivasan20)	interaction_hippocampus		
+Sun23 MG0 homeostatic	microglia_bothregions	2.39112931933065	1.2895090467834e-09
+Sun23 MG0 homeostatic	BAM_bothregions	2.30947121425275	1.44362572476947e-05
+Sun23 MG0 homeostatic	interaction_bothregions	2.24032359231558	0.000164040241420769
+Sun23 MG0 homeostatic	microglia_hippocampus	2.27535978356909	1.02412673155845e-07
+Sun23 MG0 homeostatic	BAM_hippocampus	2.24747650934934	3.0913159698829e-05
+Sun23 MG0 homeostatic	interaction_hippocampus	2.17338473702955	0.000349893292727727
+Sun23 MG4 lipid-processing	microglia_bothregions	2.72952691539809	7.43269498356569e-19
+Sun23 MG4 lipid-processing	BAM_bothregions	0.981584424906421	0.616050955414013
+Sun23 MG4 lipid-processing	interaction_bothregions	-1.6247223088427	0.00851293700007119
+Sun23 MG4 lipid-processing	microglia_hippocampus	2.54772358712219	2.51940231862796e-14
+Sun23 MG4 lipid-processing	BAM_hippocampus	1.14520968081594	0.363055629491616
+Sun23 MG4 lipid-processing	interaction_hippocampus	-1.64352432319029	0.0140292100579617
